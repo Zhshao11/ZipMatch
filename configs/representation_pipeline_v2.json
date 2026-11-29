@@ -1,0 +1,116 @@
+{
+  "protocol": "ZipMatch-representation-pipeline-v2",
+  "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+  "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+  "source_revision": "622aec2",
+  "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+  "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+  "validation_plan": "reports/t05_frozen_v1/validation_plan.json",
+  "validation_plan_sha256": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+  "subsets": "reports/t05_frozen_v1/subsets.json",
+  "subsets_sha256": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+  "training_plan": "reports/t03_setup_v1/full_data_plan.json",
+  "training_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+  "historical_validation": "reports/t05_results_v1/K1024_validation.json",
+  "representation": "identity",
+  "coarse_queries": 1024,
+  "precision": "bf16",
+  "batch_size": 1,
+  "seed": 20261125,
+  "threads": 4,
+  "tolerances": {
+    "prediction_atol": 0,
+    "prediction_rtol": 0,
+    "matrix_atol": 0,
+    "metric_atol": 0,
+    "coordinate_fp64_atol_px": 1e-12,
+    "coordinate_fp64_rtol": 0,
+    "integer_input_coordinate_fp32_atol": 1e-06,
+    "integer_input_coordinate_fp32_rtol": 0
+  },
+  "evaluation": "UNCHANGED checkpoint config: independent 16x16 probes; strict pair RMSE < 3/5px; all failed fits remain in denominator; quantiles over all solved pairs",
+  "timing": {
+    "inherited_from": "configs/light_fine_v1.json and configs/fhreg_result_audit_v1.json",
+    "pairs": 24,
+    "rounds": 3,
+    "warmup_per_pair": 3,
+    "repeats_per_pair_per_round": 5,
+    "boundary": "CPU uint8 paired images+masks -> copy/normalize/H2D -> uncached backbone/identity/association/localization -> D2H -> unchanged score filter and affine RANSAC; CUDA synchronized wall time",
+    "exclude": [
+      "disk IO",
+      "synthetic SAR generation",
+      "model loading",
+      "offline GT evaluation"
+    ],
+    "memory": "fresh single-model process per method/round; reset peak after each pair warmup; include resident model/input/workspace; report max allocated and reserved separately",
+    "gpu_exclusive": true,
+    "threads": 4,
+    "batch_size": 1,
+    "precision": "bf16",
+    "round_order": [
+      [
+        "legacy",
+        "frozen",
+        "strict",
+        "normal"
+      ],
+      [
+        "normal",
+        "strict",
+        "frozen",
+        "legacy"
+      ],
+      [
+        "strict",
+        "legacy",
+        "normal",
+        "frozen"
+      ]
+    ],
+    "methods": [
+      "legacy",
+      "frozen",
+      "strict",
+      "normal"
+    ]
+  },
+  "training_check": {
+    "steps": 2,
+    "maximum_allowed_steps": 2,
+    "batch_size": 4,
+    "split": "train",
+    "optimizer": "unchanged checkpoint AdamW hyperparameters; fresh optimizer for disposable smoke check",
+    "use_for_validation": false,
+    "loss": "identity_interface_loss only; legacy b0_loss is frozen comparator, no compressed supervision"
+  },
+  "disabled": [
+    "semantic prediction",
+    "aggregation/compression",
+    "query selection",
+    "new localization",
+    "new uncertainty/geometric verification",
+    "teacher/pseudo-labels",
+    "hyperparameter search"
+  ],
+  "frozen_reference_revision": "b5d91edf413d4304247a8b675316facbbf775633",
+  "representative_budgets": [
+    1024,
+    1024
+  ],
+  "check_modes": [
+    "normal",
+    "strict"
+  ],
+  "result_directory": "reports/representation_pipeline_v2",
+  "frozen_source_sha256": {
+    "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+    "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/t05.py": "ec6783ab569ad619bec0c70467da482e96b36c835a1dcd63e4fb59ca7aba664f",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+    "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+    "scripts/identity_foundation.py": "f81608bc12e6d25d1e04939a3b7a5fe503d84c6318aaf22ce622285bb1a385f0",
+    "configs/identity_foundation_v1.json": "9ab099342a8daaebbcb0127948f6059bfb01f23e557f37ada1a2ceec6239e534"
+  }
+}

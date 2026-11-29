@@ -1,5 +1,9 @@
 # Semantically Guided Lightweight Matching
 
+## 表示匹配接口修正 v2（2026-11-29）
+
+新增[表示驱动的关联与检查模式](docs/REPRESENTATION_PIPELINE_V2_zh.md)：实际关联读取两侧代表特征，直接输出整数代表ID，使用各侧实际数量；固定预算和成员CSR契约明确。正常/严格模式分开，identity监督桥经可替换定位接口；[压缩代表监督设计稿](docs/REPRESENTATIVE_SUPERVISION_DESIGN_zh.md)单独列明一对多质量分配，尚未实现压缩训练。冻结v1与旧loss保持原样，结果另见 `reports/representation_pipeline_v2/`。
+
 ## ZipMatch identity 基座（2026-11-29）
 
 当前基座工作区为zzvr `/mnt/sda/zhushihao/ZipMatch`，同步目标为[ZipMatch](https://github.com/Zhshao11/ZipMatch)，分支 `codex/identity-foundation-v1`。本轮保持原T05全量B0的骨干、关联、定位、过滤与仿射协议，只增加identity代表/支持域接口及可追溯出口。入口、坐标/数据/权重约定与运行命令见[复现说明](docs/IDENTITY_FOUNDATION_zh.md)，验收结果见[本轮报告](reports/identity_foundation_v1/report.md)。下方历史方法和实验记录保留；语义、压缩和新定位/几何模块未接入本轮基座。

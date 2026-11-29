@@ -18,7 +18,7 @@
   "batch_size": 1,
   "seed": 20261125,
   "threads": 4,
-  "tolerances": {"prediction_atol": 0, "prediction_rtol": 0, "matrix_atol": 0, "metric_atol": 0, "coordinate_fp64_atol_px": 1e-12, "coordinate_fp64_rtol": 0},
+  "tolerances": {"prediction_atol": 0, "prediction_rtol": 0, "matrix_atol": 0, "metric_atol": 0, "coordinate_fp64_atol_px": 1e-12, "coordinate_fp64_rtol": 0, "integer_input_coordinate_fp32_atol": 1e-6, "integer_input_coordinate_fp32_rtol": 0},
   "evaluation": "UNCHANGED checkpoint config: independent 16x16 probes; strict pair RMSE < 3/5px; all failed fits remain in denominator; quantiles over all solved pairs",
   "timing": {
     "inherited_from": "configs/light_fine_v1.json and configs/fhreg_result_audit_v1.json",

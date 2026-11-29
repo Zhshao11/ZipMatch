@@ -61,9 +61,14 @@ def test_crop_resize_asymmetric_padding_independent_values():
     p=torch.tensor([[11.,7.],[30.,20.],[90.,46.]],dtype=torch.float64)
     expected=torch.tensor([[3.25,5.25],[31.75,24.75],[121.75,63.75]],dtype=torch.float64)
     assert torch.allclose(c.original_to_image(p),expected,atol=1e-12,rtol=0)
+    assert torch.equal(c.original_to_image(p.long()),expected.float())
     assert torch.allclose(c.image_to_original(expected),p,atol=1e-12,rtol=0)
     f=c.image_to_feature(expected)
     assert torch.allclose(c.image_to_original(c.feature_to_image(f)),p,atol=1e-12,rtol=0)
+    assert torch.equal(c.feature_to_image(torch.tensor([[0,0]])),torch.tensor([[5.5,3.5]]))
+    assert torch.allclose(c.image_to_feature(torch.tensor([[6,4]])),torch.tensor([[(6+.5)/12-.5,(4+.5)/8-.5]]),atol=1e-6,rtol=0)
+    expected_original=torch.tensor([[(3-3+.5)/1.5-.5+11,(5-5+.5)/1.5-.5+7]])
+    assert torch.allclose(c.image_to_original(torch.tensor([[3,5]])),expected_original,atol=1e-6,rtol=0)
     with pytest.raises(ValueError):replace(c,image_hw=(72,133))
     with pytest.raises(ValueError):replace(c,crop_xy=(150,7))
 
@@ -89,6 +94,7 @@ def test_localization_provenance_masks_empty_and_gradients():
     empty=localize_identity(head,a,p,q)
     assert empty.source_points.shape==(0,2) and empty.valid_mask.shape==(0,)
     with pytest.raises(ValueError,match='batch'):localize_identity(head,replace(a,batch_index=2),p,q)
+    with pytest.raises(ValueError,match='mask'):localize_identity(head,replace(a,valid_mask=a.valid_mask.long()),p,q)
     with pytest.raises(ValueError,match='ID'):localize_identity(head,replace(a,source_ids=torch.tensor([15]),target_ids=torch.tensor([0]),scores=torch.ones(1),valid_mask=torch.ones(1,dtype=torch.bool),association_ids=torch.tensor([0])),p,q)
 
 

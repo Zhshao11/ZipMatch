@@ -40,18 +40,22 @@ class Coordinates:
 
     def feature_to_image(self, xy):
         # All sizes are (H,W); coordinates are (x,y), zero-origin pixel centers.
+        xy=xy if xy.is_floating_point() else xy.float()
         scale=xy.new_tensor([self.image_hw[1]/self.feature_hw[1],self.image_hw[0]/self.feature_hw[0]])
         return (xy+.5)*scale-.5
 
     def image_to_feature(self, xy):
+        xy=xy if xy.is_floating_point() else xy.float()
         scale=xy.new_tensor([self.image_hw[1]/self.feature_hw[1],self.image_hw[0]/self.feature_hw[0]])
         return (xy+.5)/scale-.5
 
     def original_to_image(self, xy):
+        xy=xy if xy.is_floating_point() else xy.float()
         scale=xy.new_tensor([self.resized_hw[1]/self.crop_hw[1],self.resized_hw[0]/self.crop_hw[0]])
         return (xy-xy.new_tensor(self.crop_xy)+.5)*scale-.5+xy.new_tensor(self.padding_ltrb[:2])
 
     def image_to_original(self, xy):
+        xy=xy if xy.is_floating_point() else xy.float()
         scale=xy.new_tensor([self.resized_hw[1]/self.crop_hw[1],self.resized_hw[0]/self.crop_hw[0]])
         return (xy-xy.new_tensor(self.padding_ltrb[:2])+.5)/scale-.5+xy.new_tensor(self.crop_xy)
 
@@ -150,6 +154,8 @@ def localize_identity(local_head, associations, optical, sar):
     count=len(a.source_ids)
     if any(x.shape != (count,) for x in (a.target_ids,a.scores,a.valid_mask,a.association_ids)):
         raise ValueError('Association shape mismatch')
+    if a.valid_mask.dtype != torch.bool or a.association_ids.dtype != torch.long:
+        raise ValueError('Association mask must be boolean and provenance IDs int64')
     for ids,rep in ((a.source_ids,optical),(a.target_ids,sar)):
         if ids.dtype != torch.long or bool((ids<0).any() or (ids>=rep.representative_features.shape[1]).any()):
             raise ValueError('Representative ID out of range')

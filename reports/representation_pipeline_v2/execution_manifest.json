@@ -1,0 +1,84 @@
+{
+  "code_revision": "66548db665ba1611bd0b40bd7b7e7ef733ca1324",
+  "frozen_reference_revision": "b5d91edf413d4304247a8b675316facbbf775633",
+  "date": "2026-11-29",
+  "seed": 20261125,
+  "execution_root": "/mnt/sda/zhushihao/ZipMatch",
+  "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+  "python_executable": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching/.venv/bin/python",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "numpy": "2.2.6",
+    "opencv": "5.0.0",
+    "pillow": "12.3.0",
+    "pytest": "9.2.0"
+  },
+  "source_sha256": {
+    "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+    "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+    "tests/test_representation_matching.py": "5be5ff1e7a556f16646eaa3fdaaa92071811e8854639fac5d928e53820478937",
+    "scripts/representation_pipeline_v2.py": "94ff5cbfe962b35bc85f9ea13e704b889993bc1ff17730e752b8781007ec4934",
+    "configs/representation_pipeline_v2.json": "4405c5d1f29ea0056c351b5b608dc96beea6f608f9af39f302aed897069e7995",
+    "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+    "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/t05.py": "ec6783ab569ad619bec0c70467da482e96b36c835a1dcd63e4fb59ca7aba664f",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+    "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95"
+  },
+  "input_artifact_sha256": {
+    "checkpoint": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+    "validation_plan": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+    "training_plan": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+    "subsets": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+    "historical_validation": "db0d0a1041880c0e7255c593ca12c3299fcbda3d3aa774a8ea807b1b3d7a9e01"
+  },
+  "config_sha256": "4405c5d1f29ea0056c351b5b608dc96beea6f608f9af39f302aed897069e7995",
+  "phases": [
+    "full_pytest",
+    "check24_four_methods",
+    "validation952_four_methods",
+    "identity_bridge_train2",
+    "legacy_r1",
+    "frozen_r1",
+    "strict_r1",
+    "normal_r1",
+    "normal_r2",
+    "strict_r2",
+    "frozen_r2",
+    "legacy_r2",
+    "strict_r3",
+    "legacy_r3",
+    "normal_r3",
+    "frozen_r3",
+    "independent_summary"
+  ],
+  "comparison_tolerances": {
+    "predictions": 0,
+    "ids": 0,
+    "matrices": 0,
+    "metrics": 0,
+    "identity_training_loss": 0,
+    "identity_training_gradients": 0,
+    "updated_states": 0
+  },
+  "prechecks": {
+    "check24": "runs/representation_pipeline_v2/preflight24",
+    "failed_gradient_check": "runs/representation_pipeline_v2/preflight_train (temperature gradient mismatch before updates)",
+    "successful_gradient_check": "runs/representation_pipeline_v2/preflight_train_temperature_fix (independent 2 steps)"
+  },
+  "compressed_model_implemented": false,
+  "compressed_training": false,
+  "production_budgets": [
+    1024,
+    1024
+  ],
+  "test_used": false,
+  "teacher_used": false,
+  "original_loss_modified": false,
+  "original_identity_modified": false,
+  "git_transport": "identical server Git objects relayed via local bare repository and existing proxy/keychain; no force push; no credential copied"
+}

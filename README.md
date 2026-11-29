@@ -1,5 +1,9 @@
 # Semantically Guided Lightweight Matching
 
+## ZipMatch identity 基座（2026-11-29）
+
+当前基座工作区为zzvr `/mnt/sda/zhushihao/ZipMatch`，同步目标为[ZipMatch](https://github.com/Zhshao11/ZipMatch)，分支 `codex/identity-foundation-v1`。本轮保持原T05全量B0的骨干、关联、定位、过滤与仿射协议，只增加identity代表/支持域接口及可追溯出口。入口、坐标/数据/权重约定与运行命令见[复现说明](docs/IDENTITY_FOUNDATION_zh.md)，验收结果见[本轮报告](reports/identity_foundation_v1/report.md)。下方历史方法和实验记录保留；语义、压缩和新定位/几何模块未接入本轮基座。
+
 面向光学–SAR 影像配准的轻量稀疏匹配网络，按当前 **v0.1 设计材料**建立的首版 PyTorch 实现。
 
 **当前状态：已完成MINIMA-RoMa、XoFTR官方预训练权重的零样本参照，不微调、不重训。** 同952对，SR@5为T05 54.62%、MINIMA-RoMa 17.33%、XoFTR 1.37%；统一CPU原图到仿射边界的5090单卡中位延迟分别10.14/405.00/36.74ms，独立进程峰值allocated显存53.90/7183.18/1237.58MiB。原生内部尺寸、精度、训练域不同，不能宣称同域公平架构对比或泛化SOTA。122项测试通过。见[外部对比表](reports/external_references_v1/外部对比表.md)、[开发预算v1](reports/external_references_v1/开发预算_v1.md)、[复现说明](docs/EXTERNAL_REFERENCES_REPRODUCTION_zh.md)。此前[稀疏精化](reports/sparse_refinement_v1/report.md)与[T10审计](reports/t10_common_support_v1/审计报告.md)保留。

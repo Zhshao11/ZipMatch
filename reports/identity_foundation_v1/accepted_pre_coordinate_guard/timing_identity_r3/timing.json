@@ -1,0 +1,1747 @@
+{
+  "summary": {
+    "method": "identity",
+    "round": 3,
+    "pairs": 24,
+    "runs": 120,
+    "median_ms": 10.48361451830715,
+    "p90_ms": 12.79695441480726,
+    "peak_allocated_MiB": 53.96142578125,
+    "peak_reserved_MiB": 80.0,
+    "hashes": [
+      {
+        "index": 2,
+        "pair_id": "osdataset/256/val/3",
+        "sha256": "2177516e062d0c66a46d6912e1bfbd5c9ff31d34473b7ca91e16b6dff5630489"
+      },
+      {
+        "index": 23,
+        "pair_id": "osdataset/256/val/24",
+        "sha256": "6c9862fba1ed22ebbc49ec054f049722a6ff29049166dd596808de4ef8100bb4"
+      },
+      {
+        "index": 103,
+        "pair_id": "osdataset/256/val/104",
+        "sha256": "39624fbf41b3a7a7ee4f5d996c1287094ad04b50a6bc2d0a7f5252ae8fcbc5ee"
+      },
+      {
+        "index": 146,
+        "pair_id": "osdataset/256/val/147",
+        "sha256": "0ac954fd21cf01f9eff14442e3789a6e27a21d138eea0be84de793486184ee4b"
+      },
+      {
+        "index": 172,
+        "pair_id": "osdataset/256/val/173",
+        "sha256": "c1fdaca3bed52d14ac9042e4e6f7fefec5430d3660ee17aa422202a4cd126e16"
+      },
+      {
+        "index": 220,
+        "pair_id": "osdataset/256/val/221",
+        "sha256": "adee288e6f395686c62768cd083da212b738198cc405a916396c937ff246ddec"
+      },
+      {
+        "index": 243,
+        "pair_id": "osdataset/256/val/244",
+        "sha256": "a86c417b6caa213025eb33c31031459e3bd1bedd6e48ea47bebbc5b0965efb90"
+      },
+      {
+        "index": 306,
+        "pair_id": "osdataset/256/val/307",
+        "sha256": "de3803f70f71b2789e7f5c80f12ca1c0ed07330abcbd18f8c90fafe5b742dfd0"
+      },
+      {
+        "index": 313,
+        "pair_id": "osdataset/256/val/314",
+        "sha256": "9a297e78df1066b6bb1ce004310fb5176604efe0bbc3aa456fc9ea86fc0d1b1c"
+      },
+      {
+        "index": 405,
+        "pair_id": "osdataset/256/val/406",
+        "sha256": "84c6a7ee0ffec705dedb88bf3ceb0cfc09e1dbdf7858bc17f7b5554bef1a159b"
+      },
+      {
+        "index": 426,
+        "pair_id": "osdataset/256/val/427",
+        "sha256": "a4cafc7d953496503e64e0f3941a13cf01a0ba4db894499fc4f09f031ca7683c"
+      },
+      {
+        "index": 591,
+        "pair_id": "osdataset/256/val/592",
+        "sha256": "639c3f6ba1d92463bae637da9f83ce1bfef1e9367610aa70e16e3d61e11dfbde"
+      },
+      {
+        "index": 644,
+        "pair_id": "osdataset/256/val/645",
+        "sha256": "b6112bb89c62a605d16353a638f060c197b813915b5791c17028f24358a5ac18"
+      },
+      {
+        "index": 714,
+        "pair_id": "osdataset/256/val/715",
+        "sha256": "4e5c4e6a099d4db3e70bc119f046ddbeb6a459d1464ad1b116537dfce88ac5a4"
+      },
+      {
+        "index": 725,
+        "pair_id": "osdataset/256/val/726",
+        "sha256": "1d1e4d056e88ae5a96d64e894e813e9b2046fe1727cd2d0c2e3811a7c0adf2cb"
+      },
+      {
+        "index": 733,
+        "pair_id": "osdataset/256/val/734",
+        "sha256": "4173af59fbbe75f3d8a260a15560e06b4438a92bbd6fc398a32e5e7c384c4029"
+      },
+      {
+        "index": 755,
+        "pair_id": "osdataset/256/val/756",
+        "sha256": "f73569f6774e05f8d6cc18caef2471cad6991fe375a77e6b461f79aa3ff1e8cb"
+      },
+      {
+        "index": 792,
+        "pair_id": "osdataset/256/val/793",
+        "sha256": "9038d95253b9f1cd8c01a2677178cea78e9b8704655d33d6b3774f1f137c73fe"
+      },
+      {
+        "index": 819,
+        "pair_id": "osdataset/256/val/820",
+        "sha256": "86a7f772f6e5db7245210f91a654b765fe59f90387b5e1d880c6737e3845636c"
+      },
+      {
+        "index": 822,
+        "pair_id": "osdataset/256/val/823",
+        "sha256": "e01a6ddd65cba8af2f947cde16b7130f6cb24aad97267b8b4c963e0f3365c684"
+      },
+      {
+        "index": 843,
+        "pair_id": "osdataset/256/val/844",
+        "sha256": "db55a41f50a54694436fa5cf686ac53c1b5b7d316bb260e0e7c6f54e6a5c0c4c"
+      },
+      {
+        "index": 850,
+        "pair_id": "osdataset/256/val/851",
+        "sha256": "1b553f6ee910921a89e5d570bc80b53a629aa08260ab0dc7009d8b768aa41996"
+      },
+      {
+        "index": 905,
+        "pair_id": "osdataset/256/val/906",
+        "sha256": "79a6b2006550ce0a5b62bd0c604997e6d86a4b6db688fbfeee2b07d32b3c1eab"
+      },
+      {
+        "index": 936,
+        "pair_id": "osdataset/256/val/937",
+        "sha256": "2cc07eaf5b5952be8343845e5548f41bf57fb188f172a1b387fb65ca4a0ef14f"
+      }
+    ],
+    "protocol": {
+      "inherited_from": "configs/light_fine_v1.json and configs/fhreg_result_audit_v1.json",
+      "pairs": 24,
+      "rounds": 3,
+      "warmup_per_pair": 3,
+      "repeats_per_pair_per_round": 5,
+      "boundary": "CPU uint8 paired images+masks -> copy/normalize/H2D -> uncached backbone/identity/association/localization -> D2H -> unchanged score filter and affine RANSAC; CUDA synchronized wall time",
+      "exclude": [
+        "disk IO",
+        "synthetic SAR generation",
+        "model loading",
+        "offline GT evaluation"
+      ],
+      "memory": "fresh single-model process per method/round; reset peak after each pair warmup; include resident model/input/workspace; report max allocated and reserved separately",
+      "gpu_exclusive": true,
+      "threads": 4,
+      "batch_size": 1,
+      "precision": "bf16",
+      "round_order": [
+        [
+          "legacy",
+          "identity"
+        ],
+        [
+          "identity",
+          "legacy"
+        ],
+        [
+          "legacy",
+          "identity"
+        ]
+      ]
+    },
+    "fresh_single_model_process": true,
+    "hardware": "0, GPU-6bd47ac9-8cc0-93ed-65dc-793f08f37981, NVIDIA GeForce RTX 5090, 580.178.04, 4145 MiB, 81 %\n1, GPU-b7f6c419-e4fd-a708-fe7f-345b684b5d30, NVIDIA GeForce RTX 5090, 580.178.04, 9863 MiB, 0 %\n2, GPU-0987694d-cce0-fc32-daa7-1967e1d37f55, NVIDIA GeForce RTX 5090, 580.178.04, 8513 MiB, 0 %\n3, GPU-f9bb936e-507e-1808-bdc2-b522996093cc, NVIDIA GeForce RTX 5090, 580.178.04, 5591 MiB, 81 %\n4, GPU-cb2b0088-8405-6617-efa1-a749f688608a, NVIDIA GeForce RTX 5090, 580.178.04, 523 MiB, 0 %\n5, GPU-97d1be50-3546-2fe2-a8c8-bfafd2ef1fdb, NVIDIA GeForce RTX 5090, 580.178.04, 15 MiB, 0 %\n6, GPU-c32175d3-7e65-83aa-a3f6-fb85fe6a6c17, NVIDIA GeForce RTX 5090, 580.178.04, 15 MiB, 0 %\n7, GPU-e0ef04e8-e8b6-4435-c3e7-c8827ae9e45b, NVIDIA GeForce RTX 5090, 580.178.04, 15 MiB, 0 %\n",
+    "exclusive": true,
+    "torch_threads": 4,
+    "opencv_threads": 192,
+    "gpu_uuid": "GPU-cb2b0088-8405-6617-efa1-a749f688608a"
+  },
+  "records": [
+    {
+      "index": 2,
+      "pair_id": "osdataset/256/val/3",
+      "repeat": 0,
+      "latency_ms": 10.329275974072516,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 113
+    },
+    {
+      "index": 2,
+      "pair_id": "osdataset/256/val/3",
+      "repeat": 1,
+      "latency_ms": 10.319108958356082,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 113
+    },
+    {
+      "index": 2,
+      "pair_id": "osdataset/256/val/3",
+      "repeat": 2,
+      "latency_ms": 10.257303016260266,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 113
+    },
+    {
+      "index": 2,
+      "pair_id": "osdataset/256/val/3",
+      "repeat": 3,
+      "latency_ms": 10.291371028870344,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 113
+    },
+    {
+      "index": 2,
+      "pair_id": "osdataset/256/val/3",
+      "repeat": 4,
+      "latency_ms": 10.315717896446586,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 113
+    },
+    {
+      "index": 23,
+      "pair_id": "osdataset/256/val/24",
+      "repeat": 0,
+      "latency_ms": 12.55024503916502,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 413,
+      "status": "estimated",
+      "inliers": 166
+    },
+    {
+      "index": 23,
+      "pair_id": "osdataset/256/val/24",
+      "repeat": 1,
+      "latency_ms": 10.9775549499318,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 413,
+      "status": "estimated",
+      "inliers": 166
+    },
+    {
+      "index": 23,
+      "pair_id": "osdataset/256/val/24",
+      "repeat": 2,
+      "latency_ms": 9.58971690852195,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 413,
+      "status": "estimated",
+      "inliers": 166
+    },
+    {
+      "index": 23,
+      "pair_id": "osdataset/256/val/24",
+      "repeat": 3,
+      "latency_ms": 8.838839014060795,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 413,
+      "status": "estimated",
+      "inliers": 166
+    },
+    {
+      "index": 23,
+      "pair_id": "osdataset/256/val/24",
+      "repeat": 4,
+      "latency_ms": 8.716266020201147,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 413,
+      "status": "estimated",
+      "inliers": 166
+    },
+    {
+      "index": 103,
+      "pair_id": "osdataset/256/val/104",
+      "repeat": 0,
+      "latency_ms": 13.187160016968846,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 325,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 103,
+      "pair_id": "osdataset/256/val/104",
+      "repeat": 1,
+      "latency_ms": 11.205701972357929,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 325,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 103,
+      "pair_id": "osdataset/256/val/104",
+      "repeat": 2,
+      "latency_ms": 9.905615006573498,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 325,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 103,
+      "pair_id": "osdataset/256/val/104",
+      "repeat": 3,
+      "latency_ms": 9.048836072906852,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 325,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 103,
+      "pair_id": "osdataset/256/val/104",
+      "repeat": 4,
+      "latency_ms": 8.711021044291556,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 325,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 146,
+      "pair_id": "osdataset/256/val/147",
+      "repeat": 0,
+      "latency_ms": 12.796220020391047,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 185,
+      "status": "estimated",
+      "inliers": 71
+    },
+    {
+      "index": 146,
+      "pair_id": "osdataset/256/val/147",
+      "repeat": 1,
+      "latency_ms": 10.807784041389823,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 185,
+      "status": "estimated",
+      "inliers": 71
+    },
+    {
+      "index": 146,
+      "pair_id": "osdataset/256/val/147",
+      "repeat": 2,
+      "latency_ms": 10.384456953033805,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 185,
+      "status": "estimated",
+      "inliers": 71
+    },
+    {
+      "index": 146,
+      "pair_id": "osdataset/256/val/147",
+      "repeat": 3,
+      "latency_ms": 10.426247026771307,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 185,
+      "status": "estimated",
+      "inliers": 71
+    },
+    {
+      "index": 146,
+      "pair_id": "osdataset/256/val/147",
+      "repeat": 4,
+      "latency_ms": 10.43137302622199,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 185,
+      "status": "estimated",
+      "inliers": 71
+    },
+    {
+      "index": 172,
+      "pair_id": "osdataset/256/val/173",
+      "repeat": 0,
+      "latency_ms": 12.804596917703748,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 282,
+      "status": "estimated",
+      "inliers": 95
+    },
+    {
+      "index": 172,
+      "pair_id": "osdataset/256/val/173",
+      "repeat": 1,
+      "latency_ms": 10.79243200365454,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 282,
+      "status": "estimated",
+      "inliers": 95
+    },
+    {
+      "index": 172,
+      "pair_id": "osdataset/256/val/173",
+      "repeat": 2,
+      "latency_ms": 10.347474948503077,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 282,
+      "status": "estimated",
+      "inliers": 95
+    },
+    {
+      "index": 172,
+      "pair_id": "osdataset/256/val/173",
+      "repeat": 3,
+      "latency_ms": 10.50531305372715,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 282,
+      "status": "estimated",
+      "inliers": 95
+    },
+    {
+      "index": 172,
+      "pair_id": "osdataset/256/val/173",
+      "repeat": 4,
+      "latency_ms": 10.535386041738093,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 282,
+      "status": "estimated",
+      "inliers": 95
+    },
+    {
+      "index": 220,
+      "pair_id": "osdataset/256/val/221",
+      "repeat": 0,
+      "latency_ms": 13.097467017360032,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 44
+    },
+    {
+      "index": 220,
+      "pair_id": "osdataset/256/val/221",
+      "repeat": 1,
+      "latency_ms": 11.111406027339399,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 44
+    },
+    {
+      "index": 220,
+      "pair_id": "osdataset/256/val/221",
+      "repeat": 2,
+      "latency_ms": 10.665146983228624,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 44
+    },
+    {
+      "index": 220,
+      "pair_id": "osdataset/256/val/221",
+      "repeat": 3,
+      "latency_ms": 11.069975094869733,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 44
+    },
+    {
+      "index": 220,
+      "pair_id": "osdataset/256/val/221",
+      "repeat": 4,
+      "latency_ms": 10.832799947820604,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 44
+    },
+    {
+      "index": 243,
+      "pair_id": "osdataset/256/val/244",
+      "repeat": 0,
+      "latency_ms": 12.63516303151846,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 186,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 243,
+      "pair_id": "osdataset/256/val/244",
+      "repeat": 1,
+      "latency_ms": 10.748925036750734,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 186,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 243,
+      "pair_id": "osdataset/256/val/244",
+      "repeat": 2,
+      "latency_ms": 10.778368101455271,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 186,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 243,
+      "pair_id": "osdataset/256/val/244",
+      "repeat": 3,
+      "latency_ms": 10.668167029507458,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 186,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 243,
+      "pair_id": "osdataset/256/val/244",
+      "repeat": 4,
+      "latency_ms": 11.029588989913464,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 186,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 306,
+      "pair_id": "osdataset/256/val/307",
+      "repeat": 0,
+      "latency_ms": 12.787995976395905,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 233,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 306,
+      "pair_id": "osdataset/256/val/307",
+      "repeat": 1,
+      "latency_ms": 10.739014018326998,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 233,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 306,
+      "pair_id": "osdataset/256/val/307",
+      "repeat": 2,
+      "latency_ms": 10.187747073359787,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 233,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 306,
+      "pair_id": "osdataset/256/val/307",
+      "repeat": 3,
+      "latency_ms": 10.295123094692826,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 233,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 306,
+      "pair_id": "osdataset/256/val/307",
+      "repeat": 4,
+      "latency_ms": 10.364864952862263,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 233,
+      "status": "estimated",
+      "inliers": 77
+    },
+    {
+      "index": 313,
+      "pair_id": "osdataset/256/val/314",
+      "repeat": 0,
+      "latency_ms": 14.022135990671813,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 358,
+      "status": "estimated",
+      "inliers": 94
+    },
+    {
+      "index": 313,
+      "pair_id": "osdataset/256/val/314",
+      "repeat": 1,
+      "latency_ms": 11.974317021667957,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 358,
+      "status": "estimated",
+      "inliers": 94
+    },
+    {
+      "index": 313,
+      "pair_id": "osdataset/256/val/314",
+      "repeat": 2,
+      "latency_ms": 10.378676932305098,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 358,
+      "status": "estimated",
+      "inliers": 94
+    },
+    {
+      "index": 313,
+      "pair_id": "osdataset/256/val/314",
+      "repeat": 3,
+      "latency_ms": 10.19257097505033,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 358,
+      "status": "estimated",
+      "inliers": 94
+    },
+    {
+      "index": 313,
+      "pair_id": "osdataset/256/val/314",
+      "repeat": 4,
+      "latency_ms": 10.342973051592708,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 358,
+      "status": "estimated",
+      "inliers": 94
+    },
+    {
+      "index": 405,
+      "pair_id": "osdataset/256/val/406",
+      "repeat": 0,
+      "latency_ms": 12.596057029440999,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 310,
+      "status": "estimated",
+      "inliers": 80
+    },
+    {
+      "index": 405,
+      "pair_id": "osdataset/256/val/406",
+      "repeat": 1,
+      "latency_ms": 10.821975069120526,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 310,
+      "status": "estimated",
+      "inliers": 80
+    },
+    {
+      "index": 405,
+      "pair_id": "osdataset/256/val/406",
+      "repeat": 2,
+      "latency_ms": 10.20390901248902,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 310,
+      "status": "estimated",
+      "inliers": 80
+    },
+    {
+      "index": 405,
+      "pair_id": "osdataset/256/val/406",
+      "repeat": 3,
+      "latency_ms": 10.405965032987297,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 310,
+      "status": "estimated",
+      "inliers": 80
+    },
+    {
+      "index": 405,
+      "pair_id": "osdataset/256/val/406",
+      "repeat": 4,
+      "latency_ms": 10.286839911714196,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 310,
+      "status": "estimated",
+      "inliers": 80
+    },
+    {
+      "index": 426,
+      "pair_id": "osdataset/256/val/427",
+      "repeat": 0,
+      "latency_ms": 12.919247965328395,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 238,
+      "status": "estimated",
+      "inliers": 59
+    },
+    {
+      "index": 426,
+      "pair_id": "osdataset/256/val/427",
+      "repeat": 1,
+      "latency_ms": 10.875383974052966,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 238,
+      "status": "estimated",
+      "inliers": 59
+    },
+    {
+      "index": 426,
+      "pair_id": "osdataset/256/val/427",
+      "repeat": 2,
+      "latency_ms": 10.211620014160872,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 238,
+      "status": "estimated",
+      "inliers": 59
+    },
+    {
+      "index": 426,
+      "pair_id": "osdataset/256/val/427",
+      "repeat": 3,
+      "latency_ms": 10.321443900465965,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 238,
+      "status": "estimated",
+      "inliers": 59
+    },
+    {
+      "index": 426,
+      "pair_id": "osdataset/256/val/427",
+      "repeat": 4,
+      "latency_ms": 10.33654494676739,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 238,
+      "status": "estimated",
+      "inliers": 59
+    },
+    {
+      "index": 591,
+      "pair_id": "osdataset/256/val/592",
+      "repeat": 0,
+      "latency_ms": 12.803563964553177,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 258,
+      "status": "estimated",
+      "inliers": 64
+    },
+    {
+      "index": 591,
+      "pair_id": "osdataset/256/val/592",
+      "repeat": 1,
+      "latency_ms": 10.890830075368285,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 258,
+      "status": "estimated",
+      "inliers": 64
+    },
+    {
+      "index": 591,
+      "pair_id": "osdataset/256/val/592",
+      "repeat": 2,
+      "latency_ms": 10.17894595861435,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 258,
+      "status": "estimated",
+      "inliers": 64
+    },
+    {
+      "index": 591,
+      "pair_id": "osdataset/256/val/592",
+      "repeat": 3,
+      "latency_ms": 10.381357045844197,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 258,
+      "status": "estimated",
+      "inliers": 64
+    },
+    {
+      "index": 591,
+      "pair_id": "osdataset/256/val/592",
+      "repeat": 4,
+      "latency_ms": 10.303296032361686,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 258,
+      "status": "estimated",
+      "inliers": 64
+    },
+    {
+      "index": 644,
+      "pair_id": "osdataset/256/val/645",
+      "repeat": 0,
+      "latency_ms": 12.940253945998847,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 263,
+      "status": "estimated",
+      "inliers": 58
+    },
+    {
+      "index": 644,
+      "pair_id": "osdataset/256/val/645",
+      "repeat": 1,
+      "latency_ms": 10.853357962332666,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 263,
+      "status": "estimated",
+      "inliers": 58
+    },
+    {
+      "index": 644,
+      "pair_id": "osdataset/256/val/645",
+      "repeat": 2,
+      "latency_ms": 10.74048806913197,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 263,
+      "status": "estimated",
+      "inliers": 58
+    },
+    {
+      "index": 644,
+      "pair_id": "osdataset/256/val/645",
+      "repeat": 3,
+      "latency_ms": 10.443883948028088,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 263,
+      "status": "estimated",
+      "inliers": 58
+    },
+    {
+      "index": 644,
+      "pair_id": "osdataset/256/val/645",
+      "repeat": 4,
+      "latency_ms": 10.461915982887149,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 263,
+      "status": "estimated",
+      "inliers": 58
+    },
+    {
+      "index": 714,
+      "pair_id": "osdataset/256/val/715",
+      "repeat": 0,
+      "latency_ms": 12.369866948574781,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 227,
+      "status": "estimated",
+      "inliers": 54
+    },
+    {
+      "index": 714,
+      "pair_id": "osdataset/256/val/715",
+      "repeat": 1,
+      "latency_ms": 10.435456992127001,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 227,
+      "status": "estimated",
+      "inliers": 54
+    },
+    {
+      "index": 714,
+      "pair_id": "osdataset/256/val/715",
+      "repeat": 2,
+      "latency_ms": 10.112519026733935,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 227,
+      "status": "estimated",
+      "inliers": 54
+    },
+    {
+      "index": 714,
+      "pair_id": "osdataset/256/val/715",
+      "repeat": 3,
+      "latency_ms": 10.116828954778612,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 227,
+      "status": "estimated",
+      "inliers": 54
+    },
+    {
+      "index": 714,
+      "pair_id": "osdataset/256/val/715",
+      "repeat": 4,
+      "latency_ms": 10.296980966813862,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 227,
+      "status": "estimated",
+      "inliers": 54
+    },
+    {
+      "index": 725,
+      "pair_id": "osdataset/256/val/726",
+      "repeat": 0,
+      "latency_ms": 12.79305701609701,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 269,
+      "status": "estimated",
+      "inliers": 67
+    },
+    {
+      "index": 725,
+      "pair_id": "osdataset/256/val/726",
+      "repeat": 1,
+      "latency_ms": 11.113662971183658,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 269,
+      "status": "estimated",
+      "inliers": 67
+    },
+    {
+      "index": 725,
+      "pair_id": "osdataset/256/val/726",
+      "repeat": 2,
+      "latency_ms": 10.131496004760265,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 269,
+      "status": "estimated",
+      "inliers": 67
+    },
+    {
+      "index": 725,
+      "pair_id": "osdataset/256/val/726",
+      "repeat": 3,
+      "latency_ms": 10.302247013896704,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 269,
+      "status": "estimated",
+      "inliers": 67
+    },
+    {
+      "index": 725,
+      "pair_id": "osdataset/256/val/726",
+      "repeat": 4,
+      "latency_ms": 10.314909042790532,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 269,
+      "status": "estimated",
+      "inliers": 67
+    },
+    {
+      "index": 733,
+      "pair_id": "osdataset/256/val/734",
+      "repeat": 0,
+      "latency_ms": 12.887388002127409,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 357,
+      "status": "estimated",
+      "inliers": 116
+    },
+    {
+      "index": 733,
+      "pair_id": "osdataset/256/val/734",
+      "repeat": 1,
+      "latency_ms": 11.026400025002658,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 357,
+      "status": "estimated",
+      "inliers": 116
+    },
+    {
+      "index": 733,
+      "pair_id": "osdataset/256/val/734",
+      "repeat": 2,
+      "latency_ms": 10.135745978914201,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 357,
+      "status": "estimated",
+      "inliers": 116
+    },
+    {
+      "index": 733,
+      "pair_id": "osdataset/256/val/734",
+      "repeat": 3,
+      "latency_ms": 10.272997082211077,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 357,
+      "status": "estimated",
+      "inliers": 116
+    },
+    {
+      "index": 733,
+      "pair_id": "osdataset/256/val/734",
+      "repeat": 4,
+      "latency_ms": 10.22845203988254,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 357,
+      "status": "estimated",
+      "inliers": 116
+    },
+    {
+      "index": 755,
+      "pair_id": "osdataset/256/val/756",
+      "repeat": 0,
+      "latency_ms": 12.335929088294506,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 313,
+      "status": "estimated",
+      "inliers": 93
+    },
+    {
+      "index": 755,
+      "pair_id": "osdataset/256/val/756",
+      "repeat": 1,
+      "latency_ms": 10.61896700412035,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 313,
+      "status": "estimated",
+      "inliers": 93
+    },
+    {
+      "index": 755,
+      "pair_id": "osdataset/256/val/756",
+      "repeat": 2,
+      "latency_ms": 10.251299012452364,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 313,
+      "status": "estimated",
+      "inliers": 93
+    },
+    {
+      "index": 755,
+      "pair_id": "osdataset/256/val/756",
+      "repeat": 3,
+      "latency_ms": 10.613847058266401,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 313,
+      "status": "estimated",
+      "inliers": 93
+    },
+    {
+      "index": 755,
+      "pair_id": "osdataset/256/val/756",
+      "repeat": 4,
+      "latency_ms": 10.320162051357329,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 313,
+      "status": "estimated",
+      "inliers": 93
+    },
+    {
+      "index": 792,
+      "pair_id": "osdataset/256/val/793",
+      "repeat": 0,
+      "latency_ms": 12.778508942574263,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 166,
+      "status": "estimated",
+      "inliers": 47
+    },
+    {
+      "index": 792,
+      "pair_id": "osdataset/256/val/793",
+      "repeat": 1,
+      "latency_ms": 10.905207018367946,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 166,
+      "status": "estimated",
+      "inliers": 47
+    },
+    {
+      "index": 792,
+      "pair_id": "osdataset/256/val/793",
+      "repeat": 2,
+      "latency_ms": 10.038366075605154,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 166,
+      "status": "estimated",
+      "inliers": 47
+    },
+    {
+      "index": 792,
+      "pair_id": "osdataset/256/val/793",
+      "repeat": 3,
+      "latency_ms": 10.21441794000566,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 166,
+      "status": "estimated",
+      "inliers": 47
+    },
+    {
+      "index": 792,
+      "pair_id": "osdataset/256/val/793",
+      "repeat": 4,
+      "latency_ms": 10.278165922500193,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 166,
+      "status": "estimated",
+      "inliers": 47
+    },
+    {
+      "index": 819,
+      "pair_id": "osdataset/256/val/820",
+      "repeat": 0,
+      "latency_ms": 12.988390983082354,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 131
+    },
+    {
+      "index": 819,
+      "pair_id": "osdataset/256/val/820",
+      "repeat": 1,
+      "latency_ms": 11.002329993061721,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 131
+    },
+    {
+      "index": 819,
+      "pair_id": "osdataset/256/val/820",
+      "repeat": 2,
+      "latency_ms": 10.113882017321885,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 131
+    },
+    {
+      "index": 819,
+      "pair_id": "osdataset/256/val/820",
+      "repeat": 3,
+      "latency_ms": 10.24447602685541,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 131
+    },
+    {
+      "index": 819,
+      "pair_id": "osdataset/256/val/820",
+      "repeat": 4,
+      "latency_ms": 10.28431800659746,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 351,
+      "status": "estimated",
+      "inliers": 131
+    },
+    {
+      "index": 822,
+      "pair_id": "osdataset/256/val/823",
+      "repeat": 0,
+      "latency_ms": 13.129450962878764,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 228,
+      "status": "estimated",
+      "inliers": 37
+    },
+    {
+      "index": 822,
+      "pair_id": "osdataset/256/val/823",
+      "repeat": 1,
+      "latency_ms": 11.03367900941521,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 228,
+      "status": "estimated",
+      "inliers": 37
+    },
+    {
+      "index": 822,
+      "pair_id": "osdataset/256/val/823",
+      "repeat": 2,
+      "latency_ms": 10.62706799712032,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 228,
+      "status": "estimated",
+      "inliers": 37
+    },
+    {
+      "index": 822,
+      "pair_id": "osdataset/256/val/823",
+      "repeat": 3,
+      "latency_ms": 10.863659088499844,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 228,
+      "status": "estimated",
+      "inliers": 37
+    },
+    {
+      "index": 822,
+      "pair_id": "osdataset/256/val/823",
+      "repeat": 4,
+      "latency_ms": 10.89382404461503,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 228,
+      "status": "estimated",
+      "inliers": 37
+    },
+    {
+      "index": 843,
+      "pair_id": "osdataset/256/val/844",
+      "repeat": 0,
+      "latency_ms": 12.915221974253654,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 207,
+      "status": "estimated",
+      "inliers": 41
+    },
+    {
+      "index": 843,
+      "pair_id": "osdataset/256/val/844",
+      "repeat": 1,
+      "latency_ms": 10.904185008257627,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 207,
+      "status": "estimated",
+      "inliers": 41
+    },
+    {
+      "index": 843,
+      "pair_id": "osdataset/256/val/844",
+      "repeat": 2,
+      "latency_ms": 10.316730942577124,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 207,
+      "status": "estimated",
+      "inliers": 41
+    },
+    {
+      "index": 843,
+      "pair_id": "osdataset/256/val/844",
+      "repeat": 3,
+      "latency_ms": 10.520445997826755,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 207,
+      "status": "estimated",
+      "inliers": 41
+    },
+    {
+      "index": 843,
+      "pair_id": "osdataset/256/val/844",
+      "repeat": 4,
+      "latency_ms": 10.91924705542624,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 207,
+      "status": "estimated",
+      "inliers": 41
+    },
+    {
+      "index": 850,
+      "pair_id": "osdataset/256/val/851",
+      "repeat": 0,
+      "latency_ms": 12.533731991425157,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 152,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 850,
+      "pair_id": "osdataset/256/val/851",
+      "repeat": 1,
+      "latency_ms": 10.725236032158136,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 152,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 850,
+      "pair_id": "osdataset/256/val/851",
+      "repeat": 2,
+      "latency_ms": 10.201029013842344,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 152,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 850,
+      "pair_id": "osdataset/256/val/851",
+      "repeat": 3,
+      "latency_ms": 10.300536989234388,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 152,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 850,
+      "pair_id": "osdataset/256/val/851",
+      "repeat": 4,
+      "latency_ms": 10.282297967933118,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 152,
+      "status": "estimated",
+      "inliers": 36
+    },
+    {
+      "index": 905,
+      "pair_id": "osdataset/256/val/906",
+      "repeat": 0,
+      "latency_ms": 12.439389945939183,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 65
+    },
+    {
+      "index": 905,
+      "pair_id": "osdataset/256/val/906",
+      "repeat": 1,
+      "latency_ms": 10.55468199774623,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 65
+    },
+    {
+      "index": 905,
+      "pair_id": "osdataset/256/val/906",
+      "repeat": 2,
+      "latency_ms": 10.334467981010675,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 65
+    },
+    {
+      "index": 905,
+      "pair_id": "osdataset/256/val/906",
+      "repeat": 3,
+      "latency_ms": 10.138484998606145,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 65
+    },
+    {
+      "index": 905,
+      "pair_id": "osdataset/256/val/906",
+      "repeat": 4,
+      "latency_ms": 10.171084082685411,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 218,
+      "status": "estimated",
+      "inliers": 65
+    },
+    {
+      "index": 936,
+      "pair_id": "osdataset/256/val/937",
+      "repeat": 0,
+      "latency_ms": 12.86484394222498,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 242,
+      "status": "estimated",
+      "inliers": 56
+    },
+    {
+      "index": 936,
+      "pair_id": "osdataset/256/val/937",
+      "repeat": 1,
+      "latency_ms": 10.749852051958442,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 242,
+      "status": "estimated",
+      "inliers": 56
+    },
+    {
+      "index": 936,
+      "pair_id": "osdataset/256/val/937",
+      "repeat": 2,
+      "latency_ms": 10.18891902640462,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 242,
+      "status": "estimated",
+      "inliers": 56
+    },
+    {
+      "index": 936,
+      "pair_id": "osdataset/256/val/937",
+      "repeat": 3,
+      "latency_ms": 10.331329074688256,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 242,
+      "status": "estimated",
+      "inliers": 56
+    },
+    {
+      "index": 936,
+      "pair_id": "osdataset/256/val/937",
+      "repeat": 4,
+      "latency_ms": 10.282272938638926,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0,
+      "matches": 242,
+      "status": "estimated",
+      "inliers": 56
+    }
+  ],
+  "provenance": {
+    "protocol": {
+      "protocol": "ZipMatch-identity-foundation-v1",
+      "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+      "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "source_revision": "622aec2",
+      "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+      "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "validation_plan": "reports/t05_frozen_v1/validation_plan.json",
+      "validation_plan_sha256": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+      "subsets": "reports/t05_frozen_v1/subsets.json",
+      "subsets_sha256": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+      "training_plan": "reports/t03_setup_v1/full_data_plan.json",
+      "training_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+      "historical_validation": "reports/t05_results_v1/K1024_validation.json",
+      "representation": "identity",
+      "coarse_queries": 1024,
+      "precision": "bf16",
+      "batch_size": 1,
+      "seed": 20261125,
+      "threads": 4,
+      "tolerances": {
+        "prediction_atol": 0,
+        "prediction_rtol": 0,
+        "matrix_atol": 0,
+        "metric_atol": 0,
+        "coordinate_fp64_atol_px": 1e-12,
+        "coordinate_fp64_rtol": 0
+      },
+      "evaluation": "UNCHANGED checkpoint config: independent 16x16 probes; strict pair RMSE < 3/5px; all failed fits remain in denominator; quantiles over all solved pairs",
+      "timing": {
+        "inherited_from": "configs/light_fine_v1.json and configs/fhreg_result_audit_v1.json",
+        "pairs": 24,
+        "rounds": 3,
+        "warmup_per_pair": 3,
+        "repeats_per_pair_per_round": 5,
+        "boundary": "CPU uint8 paired images+masks -> copy/normalize/H2D -> uncached backbone/identity/association/localization -> D2H -> unchanged score filter and affine RANSAC; CUDA synchronized wall time",
+        "exclude": [
+          "disk IO",
+          "synthetic SAR generation",
+          "model loading",
+          "offline GT evaluation"
+        ],
+        "memory": "fresh single-model process per method/round; reset peak after each pair warmup; include resident model/input/workspace; report max allocated and reserved separately",
+        "gpu_exclusive": true,
+        "threads": 4,
+        "batch_size": 1,
+        "precision": "bf16",
+        "round_order": [
+          [
+            "legacy",
+            "identity"
+          ],
+          [
+            "identity",
+            "legacy"
+          ],
+          [
+            "legacy",
+            "identity"
+          ]
+        ]
+      },
+      "training_check": {
+        "steps": 2,
+        "maximum_allowed_steps": 32,
+        "batch_size": 4,
+        "split": "train",
+        "optimizer": "unchanged checkpoint AdamW hyperparameters; fresh optimizer for disposable smoke check",
+        "use_for_validation": false
+      },
+      "disabled": [
+        "semantic prediction",
+        "aggregation/compression",
+        "query selection",
+        "new localization",
+        "new uncertainty/geometric verification",
+        "teacher/pseudo-labels",
+        "hyperparameter search"
+      ]
+    },
+    "checkpoint_config": {
+      "protocol": "T03-B0-Full-online20-v1",
+      "seed": 20261125,
+      "input_size": 256,
+      "training_manifest": "reports/metadata_finalize_v1/train_256_dedup_v1.jsonl",
+      "reference_manifest": "reports/data_geometry_v1/dataset_manifest.jsonl",
+      "sampling": {
+        "train_pairs": 7912,
+        "val_pairs": 952,
+        "mode": "fresh_online_per_presentation",
+        "seed_namespace": "T03-online-v1"
+      },
+      "augmentation": {
+        "rotation_deg": [
+          -10,
+          10
+        ],
+        "uniform_scale": [
+          0.9,
+          1.1
+        ],
+        "translation_px_each_axis": [
+          -16,
+          16
+        ],
+        "shear_deg_each_axis": [
+          -5,
+          5
+        ],
+        "shear_coefficients": "tan(degrees*pi/180)",
+        "matrix_order_rightmost_first": "T_translation @ T_center @ R_rotation @ H_shear_xy @ S_uniform @ T_minus_center",
+        "H_shear_xy": "[[1,tan(shear_x)],[tan(shear_y),1]]",
+        "center_xy": [
+          127.5,
+          127.5
+        ],
+        "forward_direction": "SAR_original_to_SAR_augmented",
+        "image_sampling": "I_aug(y)=I_original(inverse(A_forward)*y); OpenCV forward-matrix API",
+        "valid_mask_min_weight": 0.999,
+        "normalization": "raw_uint8_divide_255_no_log_transform"
+      },
+      "model": {
+        "name": "B0-Full",
+        "coarse_stride": 8,
+        "fine_stride": 2,
+        "descriptor_dim": 32,
+        "local_radius_fine_cells": 3,
+        "coarse_min_probability": 0.01,
+        "mutual_nearest": true
+      },
+      "disabled": [
+        "semantics",
+        "joint_score",
+        "query_selection",
+        "dynamic_budget",
+        "local_cross_attention"
+      ],
+      "training": {
+        "precision": "bf16",
+        "batch_size": 4,
+        "total_steps": 39560,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "gradient_clip_norm": 5,
+        "checkpoint_interval": 100,
+        "fine_gt_bootstrap_steps": 400,
+        "fine_training_samples_per_pair": 256,
+        "fine_loss_weight": 0.2,
+        "no_match_loss_weight": 0.25,
+        "epochs": 20,
+        "num_workers": 4
+      },
+      "evaluation": {
+        "probe_grid": [
+          16,
+          16
+        ],
+        "probe_rule": "fixed cell centers independent of fitted correspondences",
+        "success_thresholds_px": [
+          1,
+          3,
+          5
+        ],
+        "ransac_threshold_px": 3,
+        "ransac_min_inliers": 6,
+        "ransac_max_iterations": 5000,
+        "ransac_confidence": 0.999,
+        "minimum_match_score": 0.0
+      },
+      "notes": [
+        "Same B0-Full architecture, distribution, losses, batch and evaluator as T02.",
+        "20 epochs are an observation budget, not a convergence claim.",
+        "No test images or scene controls used for model selection."
+      ],
+      "initialization": "from_scratch_same_seed_no_T02_weights",
+      "validation": {
+        "epochs": [
+          1,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "pairs": 952,
+        "batch_size": 1,
+        "best_metric": "success_rate@5px",
+        "best_direction": "maximize",
+        "tie_rule": "keep_earlier",
+        "test_used": false,
+        "all_affines_saved": true
+      },
+      "comparison": {
+        "only_variable": "training.learning_rate",
+        "main": 0.001,
+        "control": 0.0002,
+        "sample_order": "torch randperm(seed+epoch)",
+        "augmentation_token": "epoch*7912+position_in_epoch"
+      }
+    },
+    "source_sha256": {
+      "sglm/identity.py": "f5c2e67123ceb9a8cebad1ecee1572d6a657cf615b7e37b48651ad151a5ce7e6",
+      "scripts/identity_foundation.py": "f81608bc12e6d25d1e04939a3b7a5fe503d84c6318aaf22ce622285bb1a385f0",
+      "tests/test_identity.py": "0faefb918b995dfb02917dc50add1486dde34dd730fd2079bcb60aba51749179",
+      "configs/identity_foundation_v1.json": "c47b2e2bb3341de6cd0493bd59919e0f903ef9b741c0ea3f2370bbd404e572dd",
+      "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+      "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+      "sglm/t05.py": "ec6783ab569ad619bec0c70467da482e96b36c835a1dcd63e4fb59ca7aba664f",
+      "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+      "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+      "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+      "sglm/t02/data.py": "70142a56030672c359688fd8dfe25a36a59ad5cf520a2694673b9cad13f8dd74",
+      "sglm/t03/data.py": "6fa15ce48d3c981c2efc80ed836b3ff79fb405b0eef7a2d13e18aff044bb8e47"
+    },
+    "input_artifact_sha256": {
+      "checkpoint": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "validation_plan": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+      "training_plan": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+      "subsets": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+      "historical_validation": "db0d0a1041880c0e7255c593ca12c3299fcbda3d3aa774a8ea807b1b3d7a9e01"
+    },
+    "git_revision": "7d3ab1f05a3266d15f46b6d3b94850db839662ec",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command_arguments": {
+      "mode": "benchmark",
+      "config": "configs/identity_foundation_v1.json",
+      "source_root": null,
+      "root": null,
+      "output": "reports/identity_foundation_v1/accepted/timing_identity_r3",
+      "device": "cuda",
+      "method": "identity",
+      "gpu_uuid": "GPU-cb2b0088-8405-6617-efa1-a749f688608a",
+      "round": 3,
+      "steps": 2,
+      "optical": null,
+      "sar": null,
+      "optical_mask": null,
+      "sar_mask": null
+    },
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "opencv": "5.0.0",
+    "device": "NVIDIA GeForce RTX 5090",
+    "actual_precision": "bf16",
+    "test_used": false
+  }
+}

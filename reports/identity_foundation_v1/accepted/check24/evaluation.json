@@ -1,0 +1,4202 @@
+{
+  "summary": {
+    "image_pairs": 24,
+    "solved_pairs": 24,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 5.53782590832563,
+    "solved_median_rmse_px": 5.135342879807265,
+    "success_rate@1px": 0.041666666666666664,
+    "registration_failure_rate@1px": 0.9583333333333334,
+    "successful_mean_rmse@1px": 0.4928333838286432,
+    "success_rate@3px": 0.3333333333333333,
+    "registration_failure_rate@3px": 0.6666666666666667,
+    "successful_mean_rmse@3px": 1.6365063889140528,
+    "success_rate@5px": 0.5,
+    "registration_failure_rate@5px": 0.5,
+    "successful_mean_rmse@5px": 2.44383652373652,
+    "solved_p90_rmse_px": 11.429821881969328,
+    "fit_successes": 24,
+    "fit_failures": 0,
+    "matches_median": 250.0,
+    "matches_mean": 264.5833333333333,
+    "median_source_hull_fraction": 0.8068280912956367,
+    "median_source_4x4_occupied": 16.0,
+    "all_predictions_bitwise_equal": true,
+    "all_historical_exact": true,
+    "BN_unchanged": true,
+    "wall_seconds": 1.612206710036844,
+    "formal_timing": false,
+    "quantile_scope": "all solved image pairs, including RMSE>=5; not only SR successes",
+    "subset": "original frozen 24 timing indices; smoke only"
+  },
+  "pairs": [
+    {
+      "index": 2,
+      "pair_id": "osdataset/256/val/3",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 351,
+      "attempted": 351,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9599351234504783,
+            -0.018229840278220652,
+            7.541513647131318
+          ],
+          [
+            0.014196295737354304,
+            0.9618189873572434,
+            3.0937177237880875
+          ]
+        ],
+        "inliers": 113,
+        "matches": 351,
+        "inlier_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          69,
+          70,
+          71,
+          72,
+          73,
+          87,
+          88,
+          89,
+          90,
+          92,
+          105,
+          123,
+          134,
+          144,
+          145,
+          155,
+          157,
+          158,
+          162,
+          194,
+          195,
+          196,
+          201,
+          207,
+          208,
+          215,
+          216,
+          217,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          243,
+          246,
+          252,
+          253,
+          262,
+          264,
+          280,
+          281,
+          283,
+          284,
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          315,
+          324,
+          325,
+          326,
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349,
+          350
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 256,
+        "rmse_px": 0.4928333838286432,
+        "median_px": 0.45271000060621663,
+        "success": {
+          "1": true,
+          "3": true,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 351,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9255645108351619,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9725490196078432,
+          0.9725490196078432
+        ],
+        "hull_area_fraction": 0.9045135942099195,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 351,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9478351515918675,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9298406862745098,
+          0.926531862745098
+        ],
+        "hull_area_fraction": 0.8380716560961471,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 113,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7937381709561298,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9725490196078432,
+          0.9725490196078432
+        ],
+        "hull_area_fraction": 0.8956554627553731,
+        "grid_4x4_occupied": 10
+      },
+      "inlier_target_coverage": {
+        "count": 113,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7974305574641488,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9258578431372548,
+          0.9235294117647058
+        ],
+        "hull_area_fraction": 0.8302804933299202,
+        "grid_4x4_occupied": 10
+      }
+    },
+    {
+      "index": 23,
+      "pair_id": "osdataset/256/val/24",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 413,
+      "attempted": 413,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.8865062901607735,
+            0.0540722886496044,
+            1.5419667634227463
+          ],
+          [
+            -0.045282507396364774,
+            0.8791194165023908,
+            15.467257864705612
+          ]
+        ],
+        "inliers": 166,
+        "matches": 413,
+        "inlier_indices": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31,
+          33,
+          34,
+          35,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          45,
+          46,
+          47,
+          50,
+          51,
+          52,
+          53,
+          54,
+          63,
+          64,
+          68,
+          69,
+          70,
+          73,
+          74,
+          75,
+          84,
+          85,
+          86,
+          88,
+          89,
+          93,
+          102,
+          105,
+          107,
+          108,
+          114,
+          119,
+          120,
+          121,
+          122,
+          124,
+          125,
+          126,
+          133,
+          134,
+          135,
+          139,
+          140,
+          141,
+          152,
+          153,
+          154,
+          155,
+          157,
+          163,
+          164,
+          165,
+          181,
+          182,
+          183,
+          184,
+          185,
+          200,
+          201,
+          213,
+          214,
+          215,
+          216,
+          217,
+          219,
+          220,
+          227,
+          228,
+          229,
+          230,
+          232,
+          233,
+          235,
+          236,
+          238,
+          243,
+          249,
+          257,
+          258,
+          261,
+          274,
+          275,
+          281,
+          282,
+          285,
+          286,
+          289,
+          290,
+          291,
+          292,
+          295,
+          303,
+          304,
+          305,
+          309,
+          314,
+          315,
+          316,
+          318,
+          320,
+          323,
+          325,
+          326,
+          327,
+          328,
+          335,
+          336,
+          337,
+          338,
+          339,
+          345,
+          346,
+          347,
+          348,
+          349,
+          351,
+          354,
+          355,
+          356,
+          364,
+          365,
+          370,
+          371,
+          379,
+          380,
+          381,
+          382,
+          386,
+          387,
+          395,
+          396,
+          397,
+          398,
+          410
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 256,
+        "rmse_px": 3.04337636922802,
+        "median_px": 2.2994603559579643,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 413,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9329018910888416,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9725490196078432
+        ],
+        "hull_area_fraction": 0.884336738593817,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 413,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9450726870898548,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8993872549019608,
+          0.894515931372549
+        ],
+        "hull_area_fraction": 0.7153002843163205,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 166,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.851675460253408,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9725490196078432
+        ],
+        "hull_area_fraction": 0.7824682377063973,
+        "grid_4x4_occupied": 15
+      },
+      "inlier_target_coverage": {
+        "count": 166,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8557368392856632,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8619025735294117,
+          0.8934129901960784
+        ],
+        "hull_area_fraction": 0.6249286645555447,
+        "grid_4x4_occupied": 13
+      }
+    },
+    {
+      "index": 103,
+      "pair_id": "osdataset/256/val/104",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 325,
+      "attempted": 325,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9547741836739951,
+            -0.055270965042488344,
+            -5.232017986913092
+          ],
+          [
+            0.04158558925464527,
+            1.074084255895814,
+            -21.565977623140217
+          ]
+        ],
+        "inliers": 77,
+        "matches": 325,
+        "inlier_indices": [
+          56,
+          65,
+          75,
+          76,
+          85,
+          87,
+          88,
+          95,
+          96,
+          97,
+          98,
+          104,
+          105,
+          107,
+          108,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          158,
+          159,
+          160,
+          161,
+          162,
+          173,
+          174,
+          175,
+          176,
+          177,
+          189,
+          201,
+          240,
+          244,
+          253,
+          254,
+          255,
+          256,
+          257,
+          262,
+          263,
+          264,
+          265,
+          266,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          293,
+          305,
+          314
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 239,
+        "rmse_px": 12.03440341261236,
+        "median_px": 8.989563070303902,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 325,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9282442856916407,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490196,
+          0.9098039215686275
+        ],
+        "hull_area_fraction": 0.7741022169248556,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 325,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8810795021685465,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9401348039215687,
+          0.9263786764705882
+        ],
+        "hull_area_fraction": 0.7823567350460322,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 77,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.32401636656276334,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.5333333333333334,
+          0.6901960784313725
+        ],
+        "hull_area_fraction": 0.24113800350586712,
+        "grid_4x4_occupied": 8
+      },
+      "inlier_target_coverage": {
+        "count": 77,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.3152737613039408,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.49758252910539225,
+          0.733578431372549
+        ],
+        "hull_area_fraction": 0.25097094034373524,
+        "grid_4x4_occupied": 9
+      }
+    },
+    {
+      "index": 146,
+      "pair_id": "osdataset/256/val/147",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 185,
+      "attempted": 185,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9177844244701069,
+            -0.08534732256707428,
+            8.34972310129209
+          ],
+          [
+            0.03321484725637832,
+            0.9211691085080276,
+            0.8131659711048984
+          ]
+        ],
+        "inliers": 71,
+        "matches": 185,
+        "inlier_indices": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          19,
+          20,
+          21,
+          22,
+          23,
+          26,
+          27,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          61,
+          62,
+          63,
+          65,
+          72,
+          84,
+          118,
+          120,
+          128,
+          129,
+          130,
+          131,
+          142,
+          143,
+          144,
+          145,
+          146,
+          155,
+          156,
+          157,
+          158,
+          159,
+          161,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          178,
+          179,
+          180,
+          181
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 249,
+        "rmse_px": 1.9713331539437973,
+        "median_px": 1.5652009623229541,
+        "success": {
+          "1": false,
+          "3": true,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 185,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9275071121906434,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9725490196078432
+        ],
+        "hull_area_fraction": 0.8710495399510993,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 185,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9499778815320198,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9237745098039216,
+          0.8943627450980391
+        ],
+        "hull_area_fraction": 0.7474580526232479,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 71,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.807878689793611,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8331564251950212,
+        "grid_4x4_occupied": 7
+      },
+      "inlier_target_coverage": {
+        "count": 71,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8546752797126076,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9237745098039216,
+          0.8745098039215686
+        ],
+        "hull_area_fraction": 0.7110434783886506,
+        "grid_4x4_occupied": 8
+      }
+    },
+    {
+      "index": 172,
+      "pair_id": "osdataset/256/val/173",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 282,
+      "attempted": 282,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.0019443511442092,
+            0.0035877719103097126,
+            -7.943325500392789
+          ],
+          [
+            0.027989413289653355,
+            1.0707996700317213,
+            2.9716126028254752
+          ]
+        ],
+        "inliers": 95,
+        "matches": 282,
+        "inlier_indices": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          11,
+          15,
+          16,
+          17,
+          18,
+          20,
+          21,
+          27,
+          28,
+          29,
+          31,
+          34,
+          35,
+          37,
+          38,
+          43,
+          44,
+          45,
+          49,
+          56,
+          60,
+          76,
+          77,
+          88,
+          89,
+          90,
+          93,
+          100,
+          101,
+          114,
+          115,
+          116,
+          117,
+          122,
+          124,
+          125,
+          129,
+          130,
+          131,
+          135,
+          136,
+          137,
+          138,
+          146,
+          147,
+          150,
+          151,
+          152,
+          153,
+          154,
+          172,
+          178,
+          179,
+          180,
+          187,
+          188,
+          195,
+          199,
+          203,
+          204,
+          205,
+          206,
+          224,
+          225,
+          226,
+          229,
+          230,
+          231,
+          232,
+          233,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 219,
+        "rmse_px": 7.545897075593068,
+        "median_px": 5.859015978440273,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 282,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8169178474872683,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8011687326991006,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 282,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.798292390675963,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9493106617647059,
+          0.9463848039215687
+        ],
+        "hull_area_fraction": 0.8646378078585834,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 95,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.39620503942549223,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490196,
+          0.8470588235294119
+        ],
+        "hull_area_fraction": 0.5004844031062715,
+        "grid_4x4_occupied": 11
+      },
+      "inlier_target_coverage": {
+        "count": 95,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.3888220179583327,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8888633578431373,
+          0.9129442401960784
+        ],
+        "hull_area_fraction": 0.5381041295511757,
+        "grid_4x4_occupied": 9
+      }
+    },
+    {
+      "index": 220,
+      "pair_id": "osdataset/256/val/221",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 218,
+      "attempted": 218,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.019723042163066,
+            -0.08740112980834071,
+            16.372177592306596
+          ],
+          [
+            0.15285299366086666,
+            0.965770541367256,
+            -13.936277239702353
+          ]
+        ],
+        "inliers": 44,
+        "matches": 218,
+        "inlier_indices": [
+          5,
+          6,
+          11,
+          12,
+          18,
+          19,
+          25,
+          37,
+          38,
+          48,
+          55,
+          60,
+          62,
+          72,
+          92,
+          99,
+          110,
+          111,
+          122,
+          123,
+          124,
+          125,
+          133,
+          134,
+          135,
+          136,
+          149,
+          150,
+          151,
+          160,
+          161,
+          162,
+          163,
+          164,
+          177,
+          186,
+          187,
+          188,
+          189,
+          197,
+          206,
+          207,
+          208,
+          216
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 228,
+        "rmse_px": 5.638293198269979,
+        "median_px": 4.736915322698269,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 218,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8244284962080216,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490197,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.7706573918128379,
+        "grid_4x4_occupied": 15
+      },
+      "target_coverage": {
+        "count": 218,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9466803386345676,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9315716911764707,
+          0.9398858762254902
+        ],
+        "hull_area_fraction": 0.7768298739303366,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 44,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.5785490654344908,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490197,
+          0.8784313725490196
+        ],
+        "hull_area_fraction": 0.42125333713091906,
+        "grid_4x4_occupied": 7
+      },
+      "inlier_target_coverage": {
+        "count": 44,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.5434166853129916,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9094362745098039,
+          0.9397135416666667
+        ],
+        "hull_area_fraction": 0.4299784650594187,
+        "grid_4x4_occupied": 6
+      }
+    },
+    {
+      "index": 243,
+      "pair_id": "osdataset/256/val/244",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 186,
+      "attempted": 186,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9112831341851434,
+            0.1454177509422316,
+            -6.4100138410309
+          ],
+          [
+            -0.15158626178165024,
+            0.9116786296303286,
+            33.825256735538375
+          ]
+        ],
+        "inliers": 36,
+        "matches": 186,
+        "inlier_indices": [
+          0,
+          1,
+          3,
+          8,
+          10,
+          13,
+          16,
+          24,
+          25,
+          26,
+          34,
+          35,
+          46,
+          47,
+          48,
+          49,
+          54,
+          56,
+          65,
+          136,
+          137,
+          141,
+          145,
+          147,
+          148,
+          149,
+          150,
+          155,
+          157,
+          158,
+          164,
+          165,
+          166,
+          176,
+          177,
+          178
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 247,
+        "rmse_px": 2.804489892693738,
+        "median_px": 2.5186000080496886,
+        "success": {
+          "1": false,
+          "3": true,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 186,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8481526672251793,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8267588880398634,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 186,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9035151852082226,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9207107843137254,
+          0.9416973039215686
+        ],
+        "hull_area_fraction": 0.7235290701424331,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 36,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8450023153944293,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490196,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.7868972969472829,
+        "grid_4x4_occupied": 6
+      },
+      "inlier_target_coverage": {
+        "count": 36,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8408908622225357,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9114889705882353,
+          0.9416973039215686
+        ],
+        "hull_area_fraction": 0.6785869589292468,
+        "grid_4x4_occupied": 9
+      }
+    },
+    {
+      "index": 306,
+      "pair_id": "osdataset/256/val/307",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 233,
+      "attempted": 233,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.923997621300177,
+            0.08728152854961153,
+            -16.803037545402404
+          ],
+          [
+            0.039005183627525405,
+            0.9153761631612065,
+            -5.355911851842642
+          ]
+        ],
+        "inliers": 77,
+        "matches": 233,
+        "inlier_indices": [
+          6,
+          7,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          25,
+          26,
+          27,
+          28,
+          35,
+          36,
+          37,
+          38,
+          47,
+          48,
+          49,
+          50,
+          79,
+          80,
+          81,
+          89,
+          90,
+          110,
+          111,
+          115,
+          116,
+          120,
+          121,
+          122,
+          123,
+          126,
+          127,
+          130,
+          131,
+          137,
+          154,
+          159,
+          160,
+          166,
+          167,
+          168,
+          169,
+          170,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          226,
+          227,
+          228,
+          229
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 246,
+        "rmse_px": 1.6726422565848855,
+        "median_px": 1.2891836113523651,
+        "success": {
+          "1": false,
+          "3": true,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 233,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9151919258230006,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9725490196078432,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8823682635429051,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 233,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9133409474342508,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9208486519607842,
+          0.8829963235294118
+        ],
+        "hull_area_fraction": 0.7408117434517539,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 77,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7047042895505141,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9098039215686275
+        ],
+        "hull_area_fraction": 0.8080583867360801,
+        "grid_4x4_occupied": 7
+      },
+      "inlier_target_coverage": {
+        "count": 77,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7881506784366797,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9143075980392157,
+          0.8456495098039215
+        ],
+        "hull_area_fraction": 0.6883662884749524,
+        "grid_4x4_occupied": 7
+      }
+    },
+    {
+      "index": 313,
+      "pair_id": "osdataset/256/val/314",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 358,
+      "attempted": 358,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9975611369341826,
+            -0.0007631383331350277,
+            -7.5605111528672175
+          ],
+          [
+            0.026834066032728796,
+            1.0804253763643201,
+            2.024408301536178
+          ]
+        ],
+        "inliers": 94,
+        "matches": 358,
+        "inlier_indices": [
+          3,
+          4,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          49,
+          53,
+          54,
+          55,
+          56,
+          57,
+          59,
+          64,
+          65,
+          66,
+          67,
+          77,
+          78,
+          87,
+          143,
+          156,
+          161,
+          164,
+          165,
+          166,
+          173,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          198,
+          199,
+          201,
+          202,
+          214,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          226,
+          231,
+          232,
+          233,
+          242,
+          243,
+          244,
+          245,
+          254,
+          255,
+          266,
+          267,
+          268,
+          269,
+          276,
+          277,
+          278,
+          279,
+          281,
+          282,
+          283,
+          284,
+          285,
+          287,
+          294,
+          296,
+          297,
+          298,
+          301,
+          307,
+          336
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 220,
+        "rmse_px": 6.454336693190484,
+        "median_px": 4.695275516908868,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 358,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.944495556797409,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9098039215686275
+        ],
+        "hull_area_fraction": 0.799200257414445,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 358,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9784474283363249,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9436580882352942,
+          0.9203661151960784
+        ],
+        "hull_area_fraction": 0.8209296265717085,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 94,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.5706239117641309,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490196,
+          0.8470588235294119
+        ],
+        "hull_area_fraction": 0.6131795108059382,
+        "grid_4x4_occupied": 14
+      },
+      "inlier_target_coverage": {
+        "count": 94,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.5896410193973102,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8815104166666667,
+          0.9072457107843137
+        ],
+        "hull_area_fraction": 0.6549672406154765,
+        "grid_4x4_occupied": 13
+      }
+    },
+    {
+      "index": 405,
+      "pair_id": "osdataset/256/val/406",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 310,
+      "attempted": 310,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.000991920024783,
+            0.007068001961771289,
+            6.376976356575501
+          ],
+          [
+            0.07495242233291438,
+            1.0215862604747223,
+            -19.722663398677305
+          ]
+        ],
+        "inliers": 80,
+        "matches": 310,
+        "inlier_indices": [
+          20,
+          21,
+          25,
+          29,
+          30,
+          31,
+          32,
+          47,
+          48,
+          50,
+          55,
+          56,
+          57,
+          58,
+          60,
+          62,
+          64,
+          66,
+          67,
+          75,
+          76,
+          85,
+          90,
+          91,
+          99,
+          111,
+          112,
+          123,
+          133,
+          146,
+          160,
+          161,
+          171,
+          175,
+          181,
+          182,
+          183,
+          184,
+          194,
+          195,
+          196,
+          198,
+          202,
+          203,
+          210,
+          216,
+          221,
+          222,
+          227,
+          228,
+          230,
+          234,
+          235,
+          236,
+          241,
+          246,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264,
+          265,
+          267,
+          273,
+          274,
+          275,
+          288,
+          289,
+          290,
+          291,
+          299,
+          300,
+          301,
+          302,
+          303,
+          304,
+          309
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 229,
+        "rmse_px": 4.9989814268734465,
+        "median_px": 4.064368208532988,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 310,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8929794469401636,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.7977239055710434,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 310,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9696355722631638,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.949578737745098,
+          0.936795343137255
+        ],
+        "hull_area_fraction": 0.8264192448670153,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 80,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.6935795091591789,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.8470588235294119
+        ],
+        "hull_area_fraction": 0.6550095683155228,
+        "grid_4x4_occupied": 14
+      },
+      "inlier_target_coverage": {
+        "count": 80,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7472849254091712,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.915625,
+          0.8568943397671568
+        ],
+        "hull_area_fraction": 0.6699890851930383,
+        "grid_4x4_occupied": 15
+      }
+    },
+    {
+      "index": 426,
+      "pair_id": "osdataset/256/val/427",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 238,
+      "attempted": 238,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.0825622832728072,
+            -0.005203109233095914,
+            -8.92107380705458
+          ],
+          [
+            0.07718014302222122,
+            1.1417907325498051,
+            -12.179196654218016
+          ]
+        ],
+        "inliers": 59,
+        "matches": 238,
+        "inlier_indices": [
+          6,
+          7,
+          8,
+          17,
+          20,
+          24,
+          25,
+          26,
+          27,
+          29,
+          30,
+          32,
+          33,
+          34,
+          38,
+          39,
+          43,
+          44,
+          45,
+          47,
+          58,
+          60,
+          63,
+          64,
+          65,
+          66,
+          69,
+          74,
+          75,
+          81,
+          82,
+          91,
+          95,
+          96,
+          101,
+          102,
+          106,
+          107,
+          110,
+          113,
+          114,
+          120,
+          122,
+          123,
+          130,
+          132,
+          133,
+          142,
+          143,
+          145,
+          146,
+          167,
+          170,
+          172,
+          173,
+          184,
+          185,
+          190,
+          198
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 211,
+        "rmse_px": 6.794706723081865,
+        "median_px": 5.833464148000569,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 238,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7907030315385746,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8470588235294119,
+          0.8784313725490197
+        ],
+        "hull_area_fraction": 0.701760818689707,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 238,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9453296212467613,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9139942842371322,
+          0.9212086397058824
+        ],
+        "hull_area_fraction": 0.7898184465767731,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 59,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.6329925058831795,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8156862745098039,
+          0.6901960784313725
+        ],
+        "hull_area_fraction": 0.48473661352423086,
+        "grid_4x4_occupied": 12
+      },
+      "inlier_target_coverage": {
+        "count": 59,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.6695204914732333,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8764744178921569,
+          0.7812117034313726
+        ],
+        "hull_area_fraction": 0.583529942137462,
+        "grid_4x4_occupied": 11
+      }
+    },
+    {
+      "index": 591,
+      "pair_id": "osdataset/256/val/592",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 258,
+      "attempted": 258,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.0287900952577589,
+            0.09909015786007802,
+            -21.71163622233377
+          ],
+          [
+            -0.039597980082829616,
+            1.0223026534117092,
+            -5.298882435206601
+          ]
+        ],
+        "inliers": 64,
+        "matches": 258,
+        "inlier_indices": [
+          5,
+          6,
+          7,
+          11,
+          15,
+          16,
+          17,
+          18,
+          57,
+          121,
+          122,
+          129,
+          130,
+          135,
+          141,
+          150,
+          151,
+          157,
+          158,
+          159,
+          160,
+          165,
+          166,
+          187,
+          189,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          224,
+          225,
+          226,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          240,
+          241,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          252,
+          255,
+          256,
+          257
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 230,
+        "rmse_px": 3.460126886756698,
+        "median_px": 3.4078513156056345,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 258,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8685828867791514,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.8784313725490196
+        ],
+        "hull_area_fraction": 0.7755785702437641,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 258,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9612333494373028,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9262254901960784,
+          0.9041590073529411
+        ],
+        "hull_area_fraction": 0.7898146555814729,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 64,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8665334870897158,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490197,
+          0.8470588235294119
+        ],
+        "hull_area_fraction": 0.45914645058679787,
+        "grid_4x4_occupied": 8
+      },
+      "inlier_target_coverage": {
+        "count": 64,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8456584354199627,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9020756740196078,
+          0.874188112745098
+        ],
+        "hull_area_fraction": 0.4810589383412429,
+        "grid_4x4_occupied": 9
+      }
+    },
+    {
+      "index": 644,
+      "pair_id": "osdataset/256/val/645",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 263,
+      "attempted": 263,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.0595505851536295,
+            -0.13519769512458096,
+            6.663496566842649
+          ],
+          [
+            0.10597926255841082,
+            1.000986983911649,
+            -16.960555272616126
+          ]
+        ],
+        "inliers": 58,
+        "matches": 263,
+        "inlier_indices": [
+          5,
+          6,
+          24,
+          25,
+          39,
+          48,
+          49,
+          50,
+          57,
+          58,
+          59,
+          60,
+          61,
+          73,
+          74,
+          75,
+          82,
+          90,
+          109,
+          115,
+          117,
+          118,
+          130,
+          131,
+          132,
+          133,
+          134,
+          139,
+          140,
+          141,
+          142,
+          146,
+          149,
+          158,
+          159,
+          160,
+          165,
+          168,
+          169,
+          170,
+          171,
+          172,
+          184,
+          185,
+          194,
+          195,
+          204,
+          205,
+          209,
+          210,
+          211,
+          236,
+          237,
+          247,
+          248,
+          249,
+          255,
+          256
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 224,
+        "rmse_px": 6.465174464849459,
+        "median_px": 4.844143599697274,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 263,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8215411832841495,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9725490196078432,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8055977953877058,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 263,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8236590356644643,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9692401960784314,
+          0.9130591299019608
+        ],
+        "hull_area_fraction": 0.8379732973729557,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 58,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.26289392563203806,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9725490196078432,
+          0.8156862745098039
+        ],
+        "hull_area_fraction": 0.3804075051747307,
+        "grid_4x4_occupied": 8
+      },
+      "inlier_target_coverage": {
+        "count": 58,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.26131826753918697,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9611213235294117,
+          0.9080978094362745
+        ],
+        "hull_area_fraction": 0.4134688069315721,
+        "grid_4x4_occupied": 7
+      }
+    },
+    {
+      "index": 714,
+      "pair_id": "osdataset/256/val/715",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 227,
+      "attempted": 227,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9060492122580367,
+            0.19132511842455785,
+            -24.770561449132586
+          ],
+          [
+            -0.18259945208024753,
+            0.9085155902776685,
+            46.363916555116646
+          ]
+        ],
+        "inliers": 54,
+        "matches": 227,
+        "inlier_indices": [
+          5,
+          7,
+          9,
+          11,
+          14,
+          18,
+          19,
+          20,
+          21,
+          29,
+          30,
+          31,
+          32,
+          40,
+          41,
+          42,
+          43,
+          53,
+          54,
+          55,
+          56,
+          70,
+          72,
+          90,
+          92,
+          93,
+          94,
+          95,
+          109,
+          111,
+          119,
+          121,
+          127,
+          131,
+          138,
+          139,
+          142,
+          163,
+          190,
+          201,
+          202,
+          203,
+          209,
+          210,
+          211,
+          212,
+          216,
+          217,
+          218,
+          219,
+          223,
+          224,
+          225,
+          226
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 242,
+        "rmse_px": 1.3287910277903914,
+        "median_px": 1.0485062268996108,
+        "success": {
+          "1": false,
+          "3": true,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 227,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9480238662322046,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8341406641010258,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 227,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8674991706131585,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9385110294117647,
+          0.9108149509803922
+        ],
+        "hull_area_fraction": 0.7003041978877614,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 54,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.950822315782092,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9098039215686275
+        ],
+        "hull_area_fraction": 0.7627834952906533,
+        "grid_4x4_occupied": 12
+      },
+      "inlier_target_coverage": {
+        "count": 54,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9462569040645855,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9140931372549019,
+          0.8997319240196079
+        ],
+        "hull_area_fraction": 0.6573132779721053,
+        "grid_4x4_occupied": 9
+      }
+    },
+    {
+      "index": 725,
+      "pair_id": "osdataset/256/val/726",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 269,
+      "attempted": 269,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.0585831367093252,
+            -0.08182902653550965,
+            0.9658911374412267
+          ],
+          [
+            -0.014023846211498627,
+            1.0939046272198008,
+            -11.319828821300888
+          ]
+        ],
+        "inliers": 67,
+        "matches": 269,
+        "inlier_indices": [
+          13,
+          22,
+          40,
+          45,
+          58,
+          59,
+          69,
+          70,
+          71,
+          72,
+          77,
+          85,
+          86,
+          87,
+          94,
+          95,
+          96,
+          101,
+          103,
+          104,
+          105,
+          106,
+          108,
+          110,
+          112,
+          113,
+          114,
+          115,
+          117,
+          120,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          130,
+          131,
+          132,
+          134,
+          135,
+          136,
+          139,
+          140,
+          141,
+          142,
+          155,
+          156,
+          157,
+          216,
+          230,
+          234,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          255,
+          257,
+          264
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 203,
+        "rmse_px": 4.731502490667656,
+        "median_px": 3.7283917573252108,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 269,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8566545970446766,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.8784313725490196
+        ],
+        "hull_area_fraction": 0.7652440860254504,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 269,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.891646703953605,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9663756127450981,
+          0.9354396446078431
+        ],
+        "hull_area_fraction": 0.8595311434771147,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 67,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.5931062019045307,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490196,
+          0.7843137254901962
+        ],
+        "hull_area_fraction": 0.5757785013321508,
+        "grid_4x4_occupied": 13
+      },
+      "inlier_target_coverage": {
+        "count": 67,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.6328333307565738,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9347426470588235,
+          0.846042049632353
+        ],
+        "hull_area_fraction": 0.6597869844533972,
+        "grid_4x4_occupied": 12
+      }
+    },
+    {
+      "index": 733,
+      "pair_id": "osdataset/256/val/734",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 357,
+      "attempted": 357,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.0216640582901713,
+            0.1485552718391959,
+            -25.55402873862193
+          ],
+          [
+            -0.04274329239541849,
+            1.0064296620079265,
+            -5.728453422729598
+          ]
+        ],
+        "inliers": 116,
+        "matches": 357,
+        "inlier_indices": [
+          17,
+          26,
+          27,
+          28,
+          29,
+          41,
+          42,
+          43,
+          60,
+          61,
+          62,
+          71,
+          72,
+          73,
+          74,
+          86,
+          87,
+          88,
+          89,
+          91,
+          96,
+          97,
+          98,
+          101,
+          110,
+          112,
+          115,
+          116,
+          118,
+          128,
+          142,
+          152,
+          154,
+          155,
+          156,
+          159,
+          170,
+          171,
+          173,
+          174,
+          175,
+          183,
+          184,
+          185,
+          186,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          218,
+          220,
+          221,
+          222,
+          225,
+          226,
+          232,
+          233,
+          235,
+          241,
+          242,
+          258,
+          272,
+          275,
+          276,
+          277,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          300,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          315,
+          316,
+          317,
+          324,
+          325,
+          326,
+          327,
+          328,
+          335,
+          336,
+          339,
+          340,
+          341,
+          342,
+          343,
+          350,
+          351,
+          352,
+          353,
+          354
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 229,
+        "rmse_px": 1.7747659767649462,
+        "median_px": 1.5969664513651634,
+        "success": {
+          "1": false,
+          "3": true,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 357,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7722323706793913,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8218377008581574,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 357,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8038850294950484,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9272365196078431,
+          0.9426164215686275
+        ],
+        "hull_area_fraction": 0.8020666602216109,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 116,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.41886415666338217,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.8784313725490196
+        ],
+        "hull_area_fraction": 0.6131794996446767,
+        "grid_4x4_occupied": 11
+      },
+      "inlier_target_coverage": {
+        "count": 116,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.4615918009257796,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8928921568627451,
+          0.9162071078431373
+        ],
+        "hull_area_fraction": 0.6325753072836283,
+        "grid_4x4_occupied": 11
+      }
+    },
+    {
+      "index": 755,
+      "pair_id": "osdataset/256/val/756",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 313,
+      "attempted": 313,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9733656094243245,
+            -0.05048413464565108,
+            3.415783867710679
+          ],
+          [
+            0.07106034514110128,
+            0.9716410301581915,
+            1.3210742746063662
+          ]
+        ],
+        "inliers": 93,
+        "matches": 313,
+        "inlier_indices": [
+          0,
+          1,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          74,
+          113,
+          133,
+          161,
+          162,
+          169,
+          170,
+          172,
+          176,
+          177,
+          178,
+          185,
+          186,
+          187,
+          188,
+          189,
+          199,
+          200,
+          201,
+          203,
+          206,
+          207,
+          208,
+          209,
+          211,
+          216,
+          217,
+          218,
+          220,
+          228,
+          229,
+          230,
+          232,
+          246,
+          248,
+          258,
+          269,
+          270,
+          271,
+          272,
+          287,
+          288,
+          295,
+          296,
+          297
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 244,
+        "rmse_px": 6.178967475167554,
+        "median_px": 4.783971048087249,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 313,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8918372128286978,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8331564254725918,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 313,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8757236769358905,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9459865196078431,
+          0.9151348039215685
+        ],
+        "hull_area_fraction": 0.7770271524734595,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 93,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.6250180162773219,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.8784313725490197
+        ],
+        "hull_area_fraction": 0.5191849013421685,
+        "grid_4x4_occupied": 7
+      },
+      "inlier_target_coverage": {
+        "count": 93,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.6378319175237526,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9224877450980392,
+          0.8602328431372549
+        ],
+        "hull_area_fraction": 0.4882293439845107,
+        "grid_4x4_occupied": 8
+      }
+    },
+    {
+      "index": 792,
+      "pair_id": "osdataset/256/val/793",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 166,
+      "attempted": 166,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9274786518070196,
+            -0.0363088262534905,
+            27.794780039304307
+          ],
+          [
+            -0.004776616973688494,
+            0.9316584024671408,
+            23.82178638589498
+          ]
+        ],
+        "inliers": 47,
+        "matches": 166,
+        "inlier_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12,
+          13,
+          14,
+          19,
+          20,
+          21,
+          22,
+          23,
+          28,
+          29,
+          30,
+          31,
+          32,
+          39,
+          42,
+          43,
+          44,
+          53,
+          56,
+          79,
+          91,
+          92,
+          93,
+          95,
+          98,
+          131,
+          132,
+          133,
+          134,
+          135,
+          141,
+          146,
+          147,
+          153,
+          156,
+          161,
+          162,
+          164,
+          165
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 238,
+        "rmse_px": 1.9167862289856727,
+        "median_px": 1.4922069694634907,
+        "success": {
+          "1": false,
+          "3": true,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 166,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8578675297661549,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.7829603537555071,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 166,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9027195974688837,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8669730392156862,
+          0.8790134803921568
+        ],
+        "hull_area_fraction": 0.7107176521482462,
+        "grid_4x4_occupied": 15
+      },
+      "inlier_source_coverage": {
+        "count": 47,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7632668753083255,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.6973317545548128,
+        "grid_4x4_occupied": 7
+      },
+      "inlier_target_coverage": {
+        "count": 47,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7815674364129304,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8660845588235294,
+          0.8790134803921568
+        ],
+        "hull_area_fraction": 0.6091955231589615,
+        "grid_4x4_occupied": 9
+      }
+    },
+    {
+      "index": 819,
+      "pair_id": "osdataset/256/val/820",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 351,
+      "attempted": 351,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.997265865534568,
+            -0.04375608334068441,
+            -5.6536127751983205
+          ],
+          [
+            0.002381781033038179,
+            0.9929954833114705,
+            -7.678543833541908
+          ]
+        ],
+        "inliers": 131,
+        "matches": 351,
+        "inlier_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          24,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          40,
+          41,
+          42,
+          46,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          59,
+          62,
+          63,
+          64,
+          68,
+          69,
+          70,
+          75,
+          76,
+          77,
+          79,
+          80,
+          81,
+          82,
+          90,
+          93,
+          94,
+          95,
+          109,
+          117,
+          122,
+          195,
+          245,
+          251,
+          254,
+          258,
+          259,
+          262,
+          272,
+          276,
+          277,
+          278,
+          279,
+          280,
+          281,
+          282,
+          283,
+          284,
+          286,
+          287,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299,
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          316,
+          317,
+          318,
+          319,
+          320,
+          321,
+          324,
+          325,
+          326,
+          327,
+          328,
+          330,
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          339,
+          340,
+          341,
+          342,
+          344,
+          347,
+          348,
+          349,
+          350
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 228,
+        "rmse_px": 1.130409190720348,
+        "median_px": 1.108440171063004,
+        "success": {
+          "1": false,
+          "3": true,
+          "5": true
+        }
+      },
+      "source_coverage": {
+        "count": 351,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9094469611533021,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9098039215686275
+        ],
+        "hull_area_fraction": 0.8183928718309328,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 351,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9736613748042781,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9401654411764706,
+          0.8970588235294117
+        ],
+        "hull_area_fraction": 0.801007664270326,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 131,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7640626395383291,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9098039215686275
+        ],
+        "hull_area_fraction": 0.8110110962372576,
+        "grid_4x4_occupied": 11
+      },
+      "inlier_target_coverage": {
+        "count": 131,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7731697303435223,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9401654411764706,
+          0.8970588235294117
+        ],
+        "hull_area_fraction": 0.7940510747109853,
+        "grid_4x4_occupied": 13
+      }
+    },
+    {
+      "index": 822,
+      "pair_id": "osdataset/256/val/823",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 228,
+      "attempted": 228,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.059212248147668,
+            0.0013497215919540942,
+            -9.567319983087291
+          ],
+          [
+            0.03715109851364127,
+            1.1554764511758606,
+            -38.700038169309465
+          ]
+        ],
+        "inliers": 37,
+        "matches": 228,
+        "inlier_indices": [
+          52,
+          53,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          69,
+          70,
+          72,
+          76,
+          77,
+          78,
+          82,
+          92,
+          141,
+          142,
+          158,
+          159,
+          160,
+          167,
+          168,
+          176,
+          177,
+          178,
+          179,
+          188,
+          189,
+          190,
+          198,
+          199,
+          209,
+          211,
+          212,
+          217,
+          224
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 219,
+        "rmse_px": 10.019131643802261,
+        "median_px": 9.424439224949342,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 228,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8916360443206724,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490197,
+          0.8784313725490196
+        ],
+        "hull_area_fraction": 0.7194770753461559,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 228,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8920674081025624,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9385900160845588,
+          0.915640318627451
+        ],
+        "hull_area_fraction": 0.8149730918947373,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 37,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.676059279863421,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490197,
+          0.5960784313725491
+        ],
+        "hull_area_fraction": 0.4876893063711698,
+        "grid_4x4_occupied": 6
+      },
+      "inlier_target_coverage": {
+        "count": 37,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7414622635656585,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9352481617647059,
+          0.714077818627451
+        ],
+        "hull_area_fraction": 0.5935141551531973,
+        "grid_4x4_occupied": 7
+      }
+    },
+    {
+      "index": 843,
+      "pair_id": "osdataset/256/val/844",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 207,
+      "attempted": 207,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.007598313856305,
+            -0.0034560063324035302,
+            7.146231448125576
+          ],
+          [
+            -0.07901283820153704,
+            1.0547260393298936,
+            -2.2428897152022103
+          ]
+        ],
+        "inliers": 41,
+        "matches": 207,
+        "inlier_indices": [
+          2,
+          3,
+          4,
+          10,
+          11,
+          12,
+          13,
+          17,
+          18,
+          19,
+          24,
+          52,
+          53,
+          111,
+          128,
+          136,
+          137,
+          146,
+          147,
+          150,
+          151,
+          152,
+          158,
+          159,
+          162,
+          163,
+          164,
+          165,
+          173,
+          177,
+          178,
+          187,
+          188,
+          191,
+          195,
+          196,
+          198,
+          199,
+          204,
+          205,
+          206
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 207,
+        "rmse_px": 12.045813907978863,
+        "median_px": 11.421012130739895,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 207,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9080735194750974,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9098039215686275
+        ],
+        "hull_area_fraction": 0.7868972963337055,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 207,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8522692232727298,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9176393995098039,
+          0.9424632352941177
+        ],
+        "hull_area_fraction": 0.837373427840405,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 41,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7910336943329136,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8470588235294119,
+          0.9098039215686275
+        ],
+        "hull_area_fraction": 0.5969395912816469,
+        "grid_4x4_occupied": 7
+      },
+      "inlier_target_coverage": {
+        "count": 41,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.7364274869527296,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8576176662071079,
+          0.9375919117647059
+        ],
+        "hull_area_fraction": 0.6289779175679223,
+        "grid_4x4_occupied": 7
+      }
+    },
+    {
+      "index": 850,
+      "pair_id": "osdataset/256/val/851",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 152,
+      "attempted": 152,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9313300234409984,
+            0.12264435059564054,
+            -4.624105368616704
+          ],
+          [
+            -0.1746616255989955,
+            0.9760267193448471,
+            13.612684233436928
+          ]
+        ],
+        "inliers": 36,
+        "matches": 152,
+        "inlier_indices": [
+          0,
+          1,
+          6,
+          7,
+          8,
+          12,
+          13,
+          14,
+          15,
+          16,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          29,
+          30,
+          31,
+          32,
+          33,
+          35,
+          119,
+          125,
+          126,
+          130,
+          131,
+          132,
+          133,
+          136,
+          138,
+          143,
+          144,
+          145,
+          146,
+          151
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 236,
+        "rmse_px": 5.271704332741084,
+        "median_px": 4.160359036225198,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 152,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8989093121594417,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8252825329970951,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 152,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9469975116398345,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9534620098039216,
+          0.9476026348039215
+        ],
+        "hull_area_fraction": 0.7667561289124566,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 36,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.4503514852093432,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8470588235294119,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.5177085460656567,
+        "grid_4x4_occupied": 5
+      },
+      "inlier_target_coverage": {
+        "count": 36,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.4442984430253951,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.888357843137255,
+          0.9134727328431372
+        ],
+        "hull_area_fraction": 0.48304403483731034,
+        "grid_4x4_occupied": 6
+      }
+    },
+    {
+      "index": 905,
+      "pair_id": "osdataset/256/val/906",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 218,
+      "attempted": 218,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            0.9870910089038301,
+            -0.003260736177013808,
+            11.22111777497953
+          ],
+          [
+            0.14416927128752868,
+            1.0382484650973964,
+            -45.87164870592412
+          ]
+        ],
+        "inliers": 65,
+        "matches": 218,
+        "inlier_indices": [
+          50,
+          59,
+          60,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          105,
+          106,
+          107,
+          112,
+          113,
+          121,
+          122,
+          123,
+          124,
+          126,
+          131,
+          132,
+          133,
+          137,
+          138,
+          143,
+          144,
+          152,
+          157,
+          159,
+          165,
+          166,
+          167,
+          172,
+          173,
+          174,
+          176,
+          177,
+          178,
+          179,
+          180,
+          182,
+          186,
+          187,
+          188,
+          190,
+          191,
+          192,
+          196,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          208,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 244,
+        "rmse_px": 9.276497145589122,
+        "median_px": 7.757845821297299,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 218,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8493519815009732,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9098039215686275,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8080583872035676,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 218,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.820362164136902,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8829963235294118,
+          0.9456495098039216
+        ],
+        "hull_area_fraction": 0.7314908912209663,
+        "grid_4x4_occupied": 15
+      },
+      "inlier_source_coverage": {
+        "count": 65,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.5921738116825757,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8784313725490196,
+          0.6901960784313725
+        ],
+        "hull_area_fraction": 0.40156858834565945,
+        "grid_4x4_occupied": 7
+      },
+      "inlier_target_coverage": {
+        "count": 65,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.6762464044339871,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.8665441176470589,
+          0.7037837009803922
+        ],
+        "hull_area_fraction": 0.40081547869771317,
+        "grid_4x4_occupied": 7
+      }
+    },
+    {
+      "index": 936,
+      "pair_id": "osdataset/256/val/937",
+      "bitwise_equal": true,
+      "repeat_equal": true,
+      "historical_exact": true,
+      "matches": 242,
+      "attempted": 242,
+      "estimation": {
+        "success": true,
+        "status": "estimated",
+        "matrix": [
+          [
+            1.0487401003237662,
+            0.173921691100454,
+            -21.107543280025737
+          ],
+          [
+            -0.04590380965852367,
+            1.001532661987258,
+            25.359198628757714
+          ]
+        ],
+        "inliers": 56,
+        "matches": 242,
+        "inlier_indices": [
+          2,
+          11,
+          12,
+          66,
+          68,
+          77,
+          78,
+          79,
+          84,
+          85,
+          86,
+          87,
+          91,
+          92,
+          93,
+          94,
+          101,
+          102,
+          118,
+          127,
+          128,
+          132,
+          133,
+          134,
+          135,
+          136,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          149,
+          150,
+          154,
+          155,
+          156,
+          157,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          171,
+          172,
+          173,
+          174,
+          235
+        ]
+      },
+      "evaluation": {
+        "solved": true,
+        "status": "evaluated",
+        "evaluation_points": 231,
+        "rmse_px": 15.856857442100765,
+        "median_px": 12.997030208426063,
+        "success": {
+          "1": false,
+          "3": false,
+          "5": false
+        }
+      },
+      "source_coverage": {
+        "count": 242,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.9511867696036188,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9411764705882354,
+          0.9411764705882354
+        ],
+        "hull_area_fraction": 0.8149480468650048,
+        "grid_4x4_occupied": 16
+      },
+      "target_coverage": {
+        "count": 242,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.8768561129860871,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.9500957414215686,
+          0.9487898284313726
+        ],
+        "hull_area_fraction": 0.7965884281496569,
+        "grid_4x4_occupied": 16
+      },
+      "inlier_source_coverage": {
+        "count": 56,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.3704080348603642,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.40784313725490196,
+          0.8470588235294119
+        ],
+        "hull_area_fraction": 0.17322567685619306,
+        "grid_4x4_occupied": 4
+      },
+      "inlier_target_coverage": {
+        "count": 56,
+        "rank": 2,
+        "minor_major_singular_ratio": 0.3763183015963062,
+        "near_collinear": false,
+        "bbox_span_fraction_xy": [
+          0.5318359374999999,
+          0.8156901041666667
+        ],
+        "hull_area_fraction": 0.18341315810418807,
+        "grid_4x4_occupied": 6
+      }
+    }
+  ],
+  "provenance": {
+    "protocol": {
+      "protocol": "ZipMatch-identity-foundation-v1",
+      "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+      "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "source_revision": "622aec2",
+      "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+      "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "validation_plan": "reports/t05_frozen_v1/validation_plan.json",
+      "validation_plan_sha256": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+      "subsets": "reports/t05_frozen_v1/subsets.json",
+      "subsets_sha256": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+      "training_plan": "reports/t03_setup_v1/full_data_plan.json",
+      "training_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+      "historical_validation": "reports/t05_results_v1/K1024_validation.json",
+      "representation": "identity",
+      "coarse_queries": 1024,
+      "precision": "bf16",
+      "batch_size": 1,
+      "seed": 20261125,
+      "threads": 4,
+      "tolerances": {
+        "prediction_atol": 0,
+        "prediction_rtol": 0,
+        "matrix_atol": 0,
+        "metric_atol": 0,
+        "coordinate_fp64_atol_px": 1e-12,
+        "coordinate_fp64_rtol": 0,
+        "integer_input_coordinate_fp32_atol": 1e-06,
+        "integer_input_coordinate_fp32_rtol": 0
+      },
+      "evaluation": "UNCHANGED checkpoint config: independent 16x16 probes; strict pair RMSE < 3/5px; all failed fits remain in denominator; quantiles over all solved pairs",
+      "timing": {
+        "inherited_from": "configs/light_fine_v1.json and configs/fhreg_result_audit_v1.json",
+        "pairs": 24,
+        "rounds": 3,
+        "warmup_per_pair": 3,
+        "repeats_per_pair_per_round": 5,
+        "boundary": "CPU uint8 paired images+masks -> copy/normalize/H2D -> uncached backbone/identity/association/localization -> D2H -> unchanged score filter and affine RANSAC; CUDA synchronized wall time",
+        "exclude": [
+          "disk IO",
+          "synthetic SAR generation",
+          "model loading",
+          "offline GT evaluation"
+        ],
+        "memory": "fresh single-model process per method/round; reset peak after each pair warmup; include resident model/input/workspace; report max allocated and reserved separately",
+        "gpu_exclusive": true,
+        "threads": 4,
+        "batch_size": 1,
+        "precision": "bf16",
+        "round_order": [
+          [
+            "legacy",
+            "identity"
+          ],
+          [
+            "identity",
+            "legacy"
+          ],
+          [
+            "legacy",
+            "identity"
+          ]
+        ]
+      },
+      "training_check": {
+        "steps": 2,
+        "maximum_allowed_steps": 32,
+        "batch_size": 4,
+        "split": "train",
+        "optimizer": "unchanged checkpoint AdamW hyperparameters; fresh optimizer for disposable smoke check",
+        "use_for_validation": false
+      },
+      "disabled": [
+        "semantic prediction",
+        "aggregation/compression",
+        "query selection",
+        "new localization",
+        "new uncertainty/geometric verification",
+        "teacher/pseudo-labels",
+        "hyperparameter search"
+      ]
+    },
+    "checkpoint_config": {
+      "protocol": "T03-B0-Full-online20-v1",
+      "seed": 20261125,
+      "input_size": 256,
+      "training_manifest": "reports/metadata_finalize_v1/train_256_dedup_v1.jsonl",
+      "reference_manifest": "reports/data_geometry_v1/dataset_manifest.jsonl",
+      "sampling": {
+        "train_pairs": 7912,
+        "val_pairs": 952,
+        "mode": "fresh_online_per_presentation",
+        "seed_namespace": "T03-online-v1"
+      },
+      "augmentation": {
+        "rotation_deg": [
+          -10,
+          10
+        ],
+        "uniform_scale": [
+          0.9,
+          1.1
+        ],
+        "translation_px_each_axis": [
+          -16,
+          16
+        ],
+        "shear_deg_each_axis": [
+          -5,
+          5
+        ],
+        "shear_coefficients": "tan(degrees*pi/180)",
+        "matrix_order_rightmost_first": "T_translation @ T_center @ R_rotation @ H_shear_xy @ S_uniform @ T_minus_center",
+        "H_shear_xy": "[[1,tan(shear_x)],[tan(shear_y),1]]",
+        "center_xy": [
+          127.5,
+          127.5
+        ],
+        "forward_direction": "SAR_original_to_SAR_augmented",
+        "image_sampling": "I_aug(y)=I_original(inverse(A_forward)*y); OpenCV forward-matrix API",
+        "valid_mask_min_weight": 0.999,
+        "normalization": "raw_uint8_divide_255_no_log_transform"
+      },
+      "model": {
+        "name": "B0-Full",
+        "coarse_stride": 8,
+        "fine_stride": 2,
+        "descriptor_dim": 32,
+        "local_radius_fine_cells": 3,
+        "coarse_min_probability": 0.01,
+        "mutual_nearest": true
+      },
+      "disabled": [
+        "semantics",
+        "joint_score",
+        "query_selection",
+        "dynamic_budget",
+        "local_cross_attention"
+      ],
+      "training": {
+        "precision": "bf16",
+        "batch_size": 4,
+        "total_steps": 39560,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "gradient_clip_norm": 5,
+        "checkpoint_interval": 100,
+        "fine_gt_bootstrap_steps": 400,
+        "fine_training_samples_per_pair": 256,
+        "fine_loss_weight": 0.2,
+        "no_match_loss_weight": 0.25,
+        "epochs": 20,
+        "num_workers": 4
+      },
+      "evaluation": {
+        "probe_grid": [
+          16,
+          16
+        ],
+        "probe_rule": "fixed cell centers independent of fitted correspondences",
+        "success_thresholds_px": [
+          1,
+          3,
+          5
+        ],
+        "ransac_threshold_px": 3,
+        "ransac_min_inliers": 6,
+        "ransac_max_iterations": 5000,
+        "ransac_confidence": 0.999,
+        "minimum_match_score": 0.0
+      },
+      "notes": [
+        "Same B0-Full architecture, distribution, losses, batch and evaluator as T02.",
+        "20 epochs are an observation budget, not a convergence claim.",
+        "No test images or scene controls used for model selection."
+      ],
+      "initialization": "from_scratch_same_seed_no_T02_weights",
+      "validation": {
+        "epochs": [
+          1,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "pairs": 952,
+        "batch_size": 1,
+        "best_metric": "success_rate@5px",
+        "best_direction": "maximize",
+        "tie_rule": "keep_earlier",
+        "test_used": false,
+        "all_affines_saved": true
+      },
+      "comparison": {
+        "only_variable": "training.learning_rate",
+        "main": 0.001,
+        "control": 0.0002,
+        "sample_order": "torch randperm(seed+epoch)",
+        "augmentation_token": "epoch*7912+position_in_epoch"
+      }
+    },
+    "source_sha256": {
+      "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+      "scripts/identity_foundation.py": "f81608bc12e6d25d1e04939a3b7a5fe503d84c6318aaf22ce622285bb1a385f0",
+      "tests/test_identity.py": "870cdb79094d0e3edc10921f8851c2bcc20bc7016a3b093aad1912fa5b557409",
+      "configs/identity_foundation_v1.json": "9ab099342a8daaebbcb0127948f6059bfb01f23e557f37ada1a2ceec6239e534",
+      "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+      "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+      "sglm/t05.py": "ec6783ab569ad619bec0c70467da482e96b36c835a1dcd63e4fb59ca7aba664f",
+      "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+      "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+      "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+      "sglm/t02/data.py": "70142a56030672c359688fd8dfe25a36a59ad5cf520a2694673b9cad13f8dd74",
+      "sglm/t03/data.py": "6fa15ce48d3c981c2efc80ed836b3ff79fb405b0eef7a2d13e18aff044bb8e47"
+    },
+    "input_artifact_sha256": {
+      "checkpoint": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "validation_plan": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+      "training_plan": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+      "subsets": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+      "historical_validation": "db0d0a1041880c0e7255c593ca12c3299fcbda3d3aa774a8ea807b1b3d7a9e01"
+    },
+    "git_revision": "9cc070246a24fdfe0acebaf0de57efab7b60dd5e",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command_arguments": {
+      "mode": "check",
+      "config": "configs/identity_foundation_v1.json",
+      "source_root": null,
+      "root": null,
+      "output": "reports/identity_foundation_v1/accepted/check24",
+      "device": "cuda",
+      "method": "identity",
+      "gpu_uuid": null,
+      "round": 1,
+      "steps": 2,
+      "optical": null,
+      "sar": null,
+      "optical_mask": null,
+      "sar_mask": null
+    },
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "opencv": "5.0.0",
+    "device": "NVIDIA GeForce RTX 5090",
+    "actual_precision": "bf16",
+    "test_used": false
+  }
+}

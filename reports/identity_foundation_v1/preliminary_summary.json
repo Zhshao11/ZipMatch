@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "code_revision": "7d3ab1f05a3266d15f46b6d3b94850db839662ec",
+  "validation": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 5.994600093880608,
+    "solved_median_rmse_px": 4.36490064496164,
+    "success_rate@1px": 0.032563025210084036,
+    "registration_failure_rate@1px": 0.967436974789916,
+    "successful_mean_rmse@1px": 0.7612405044560757,
+    "success_rate@3px": 0.3487394957983193,
+    "registration_failure_rate@3px": 0.6512605042016807,
+    "successful_mean_rmse@3px": 1.821832187080198,
+    "success_rate@5px": 0.5462184873949579,
+    "registration_failure_rate@5px": 0.45378151260504207,
+    "successful_mean_rmse@5px": 2.5696870231214635,
+    "solved_p90_rmse_px": 12.886038916343756,
+    "fit_successes": 952,
+    "fit_failures": 0,
+    "matches_median": 270.5,
+    "matches_mean": 272.70168067226894,
+    "median_source_hull_fraction": 0.8105189800639715,
+    "median_source_4x4_occupied": 16.0,
+    "all_predictions_bitwise_equal": true,
+    "all_historical_exact": true,
+    "BN_unchanged": true,
+    "wall_seconds": 19.208034916082397,
+    "formal_timing": false,
+    "quantile_scope": "all solved image pairs, including RMSE>=5; not only SR successes",
+    "subset": "all original 952 validation pairs"
+  },
+  "success_counts": {
+    "SR1_successes": 31,
+    "SR3_successes": 332,
+    "SR5_successes": 520
+  },
+  "timing": {
+    "legacy": {
+      "measurements": 360,
+      "pairs": 24,
+      "rounds": [
+        {
+          "round": 1,
+          "median_ms": 9.075272537302226,
+          "p90_ms": 12.204749311786145
+        },
+        {
+          "round": 2,
+          "median_ms": 9.095005050767213,
+          "p90_ms": 12.182669760659337
+        },
+        {
+          "round": 3,
+          "median_ms": 9.165242954622954,
+          "p90_ms": 12.118837609887123
+        }
+      ],
+      "median_ms": 9.132478502579033,
+      "p90_ms": 12.175365223083645,
+      "peak_allocated_MiB": 53.90478515625,
+      "peak_reserved_MiB": 80.0
+    },
+    "identity": {
+      "measurements": 360,
+      "pairs": 24,
+      "rounds": [
+        {
+          "round": 1,
+          "median_ms": 10.522467026021332,
+          "p90_ms": 12.9267304437235
+        },
+        {
+          "round": 2,
+          "median_ms": 10.500462492927909,
+          "p90_ms": 12.72986507974565
+        },
+        {
+          "round": 3,
+          "median_ms": 10.48361451830715,
+          "p90_ms": 12.79695441480726
+        }
+      ],
+      "median_ms": 10.503319033887237,
+      "p90_ms": 12.826420203782618,
+      "peak_allocated_MiB": 53.96142578125,
+      "peak_reserved_MiB": 80.0
+    }
+  },
+  "latency_delta_ms": 1.370840531308204,
+  "tests": {
+    "passed": 186,
+    "skipped": 1,
+    "failures": 0
+  },
+  "training": {
+    "steps": 2,
+    "batch": 4,
+    "gradient_parameter_tensors": 147,
+    "all_finite_and_nonzero": true,
+    "losses": [
+      3.6159629821777344,
+      3.588864326477051
+    ]
+  },
+  "artifact_hashes": {
+    "checkpoint": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+    "validation_plan": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+    "training_plan": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+    "subsets": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+    "historical_validation": "db0d0a1041880c0e7255c593ca12c3299fcbda3d3aa774a8ea807b1b3d7a9e01"
+  },
+  "source_hashes": {
+    "sglm/identity.py": "f5c2e67123ceb9a8cebad1ecee1572d6a657cf615b7e37b48651ad151a5ce7e6",
+    "scripts/identity_foundation.py": "f81608bc12e6d25d1e04939a3b7a5fe503d84c6318aaf22ce622285bb1a385f0",
+    "tests/test_identity.py": "0faefb918b995dfb02917dc50add1486dde34dd730fd2079bcb60aba51749179",
+    "configs/identity_foundation_v1.json": "c47b2e2bb3341de6cd0493bd59919e0f903ef9b741c0ea3f2370bbd404e572dd",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+    "sglm/t05.py": "ec6783ab569ad619bec0c70467da482e96b36c835a1dcd63e4fb59ca7aba664f",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+    "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+    "sglm/t02/data.py": "70142a56030672c359688fd8dfe25a36a59ad5cf520a2694673b9cad13f8dd74",
+    "sglm/t03/data.py": "6fa15ce48d3c981c2efc80ed836b3ff79fb405b0eef7a2d13e18aff044bb8e47"
+  },
+  "report_script_sha256": "89a68b0e14dc7f1560e39c7402fdf2141a8b9114decfec2b821cee92235f1844",
+  "caveats": [
+    "pooled timing repeats are correlated, not 360 independent image pairs",
+    "nominal synthetic GT; residual real misregistration not measured",
+    "validation repeatedly used in historical development; no final test used",
+    "scene provenance unresolved; no claim of geography-level split independence"
+  ]
+}

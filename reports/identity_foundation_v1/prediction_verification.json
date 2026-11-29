@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "prediction_path": "runs/identity_foundation_v1/predict_final/prediction.json",
+  "sha256": "9384a4aac84d00c74d3ac0d2140875e5d70a2f8cd563369a58ed8874b200b99c",
+  "code_revision": "9cc070246a24fdfe0acebaf0de57efab7b60dd5e",
+  "matches": 246,
+  "inliers": 59,
+  "source_anchor_id_trace_exact": true,
+  "unchanged_from_precheck": true,
+  "GT_input": false
+}

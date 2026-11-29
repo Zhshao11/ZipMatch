@@ -1,0 +1,1749 @@
+{
+  "passed": true,
+  "steps": 2,
+  "changed_parameters": [
+    "log_temperature",
+    "no_match",
+    "backbone.adapters.0.0.weight",
+    "backbone.adapters.0.1.weight",
+    "backbone.adapters.0.1.bias",
+    "backbone.adapters.1.0.weight",
+    "backbone.adapters.1.1.weight",
+    "backbone.adapters.1.1.bias",
+    "backbone.stages.0.0.dw.conv.weight",
+    "backbone.stages.0.0.dw.bn.norms.0.weight",
+    "backbone.stages.0.0.dw.bn.norms.0.bias",
+    "backbone.stages.0.0.dw.bn.norms.1.weight",
+    "backbone.stages.0.0.dw.bn.norms.1.bias",
+    "backbone.stages.0.0.pw.conv.weight",
+    "backbone.stages.0.0.pw.bn.norms.0.weight",
+    "backbone.stages.0.0.pw.bn.norms.0.bias",
+    "backbone.stages.0.0.pw.bn.norms.1.weight",
+    "backbone.stages.0.0.pw.bn.norms.1.bias",
+    "backbone.stages.0.1.dw.conv.weight",
+    "backbone.stages.0.1.dw.bn.norms.0.weight",
+    "backbone.stages.0.1.dw.bn.norms.0.bias",
+    "backbone.stages.0.1.dw.bn.norms.1.weight",
+    "backbone.stages.0.1.dw.bn.norms.1.bias",
+    "backbone.stages.0.1.pw.conv.weight",
+    "backbone.stages.0.1.pw.bn.norms.0.weight",
+    "backbone.stages.0.1.pw.bn.norms.0.bias",
+    "backbone.stages.0.1.pw.bn.norms.1.weight",
+    "backbone.stages.0.1.pw.bn.norms.1.bias",
+    "backbone.stages.1.0.dw.conv.weight",
+    "backbone.stages.1.0.dw.bn.norms.0.weight",
+    "backbone.stages.1.0.dw.bn.norms.0.bias",
+    "backbone.stages.1.0.dw.bn.norms.1.weight",
+    "backbone.stages.1.0.dw.bn.norms.1.bias",
+    "backbone.stages.1.0.pw.conv.weight",
+    "backbone.stages.1.0.pw.bn.norms.0.weight",
+    "backbone.stages.1.0.pw.bn.norms.0.bias",
+    "backbone.stages.1.0.pw.bn.norms.1.weight",
+    "backbone.stages.1.0.pw.bn.norms.1.bias",
+    "backbone.stages.1.1.dw.conv.weight",
+    "backbone.stages.1.1.dw.bn.norms.0.weight",
+    "backbone.stages.1.1.dw.bn.norms.0.bias",
+    "backbone.stages.1.1.dw.bn.norms.1.weight",
+    "backbone.stages.1.1.dw.bn.norms.1.bias",
+    "backbone.stages.1.1.pw.conv.weight",
+    "backbone.stages.1.1.pw.bn.norms.0.weight",
+    "backbone.stages.1.1.pw.bn.norms.0.bias",
+    "backbone.stages.1.1.pw.bn.norms.1.weight",
+    "backbone.stages.1.1.pw.bn.norms.1.bias",
+    "backbone.stages.2.0.dw.conv.weight",
+    "backbone.stages.2.0.dw.bn.norms.0.weight",
+    "backbone.stages.2.0.dw.bn.norms.0.bias",
+    "backbone.stages.2.0.dw.bn.norms.1.weight",
+    "backbone.stages.2.0.dw.bn.norms.1.bias",
+    "backbone.stages.2.0.pw.conv.weight",
+    "backbone.stages.2.0.pw.bn.norms.0.weight",
+    "backbone.stages.2.0.pw.bn.norms.0.bias",
+    "backbone.stages.2.0.pw.bn.norms.1.weight",
+    "backbone.stages.2.0.pw.bn.norms.1.bias",
+    "backbone.stages.2.1.dw.conv.weight",
+    "backbone.stages.2.1.dw.bn.norms.0.weight",
+    "backbone.stages.2.1.dw.bn.norms.0.bias",
+    "backbone.stages.2.1.dw.bn.norms.1.weight",
+    "backbone.stages.2.1.dw.bn.norms.1.bias",
+    "backbone.stages.2.1.pw.conv.weight",
+    "backbone.stages.2.1.pw.bn.norms.0.weight",
+    "backbone.stages.2.1.pw.bn.norms.0.bias",
+    "backbone.stages.2.1.pw.bn.norms.1.weight",
+    "backbone.stages.2.1.pw.bn.norms.1.bias",
+    "backbone.stages.2.2.dw.conv.weight",
+    "backbone.stages.2.2.dw.bn.norms.0.weight",
+    "backbone.stages.2.2.dw.bn.norms.0.bias",
+    "backbone.stages.2.2.dw.bn.norms.1.weight",
+    "backbone.stages.2.2.dw.bn.norms.1.bias",
+    "backbone.stages.2.2.pw.conv.weight",
+    "backbone.stages.2.2.pw.bn.norms.0.weight",
+    "backbone.stages.2.2.pw.bn.norms.0.bias",
+    "backbone.stages.2.2.pw.bn.norms.1.weight",
+    "backbone.stages.2.2.pw.bn.norms.1.bias",
+    "backbone.down.0.0.conv.weight",
+    "backbone.down.0.0.bn.norms.0.weight",
+    "backbone.down.0.0.bn.norms.0.bias",
+    "backbone.down.0.0.bn.norms.1.weight",
+    "backbone.down.0.0.bn.norms.1.bias",
+    "backbone.down.0.1.conv.weight",
+    "backbone.down.0.1.bn.norms.0.weight",
+    "backbone.down.0.1.bn.norms.0.bias",
+    "backbone.down.0.1.bn.norms.1.weight",
+    "backbone.down.0.1.bn.norms.1.bias",
+    "backbone.down.1.0.conv.weight",
+    "backbone.down.1.0.bn.norms.0.weight",
+    "backbone.down.1.0.bn.norms.0.bias",
+    "backbone.down.1.0.bn.norms.1.weight",
+    "backbone.down.1.0.bn.norms.1.bias",
+    "backbone.down.1.1.conv.weight",
+    "backbone.down.1.1.bn.norms.0.weight",
+    "backbone.down.1.1.bn.norms.0.bias",
+    "backbone.down.1.1.bn.norms.1.weight",
+    "backbone.down.1.1.bn.norms.1.bias",
+    "backbone.lateral.0.conv.weight",
+    "backbone.lateral.0.bn.norms.0.weight",
+    "backbone.lateral.0.bn.norms.0.bias",
+    "backbone.lateral.0.bn.norms.1.weight",
+    "backbone.lateral.0.bn.norms.1.bias",
+    "backbone.lateral.1.conv.weight",
+    "backbone.lateral.1.bn.norms.0.weight",
+    "backbone.lateral.1.bn.norms.0.bias",
+    "backbone.lateral.1.bn.norms.1.weight",
+    "backbone.lateral.1.bn.norms.1.bias",
+    "backbone.lateral.2.conv.weight",
+    "backbone.lateral.2.bn.norms.0.weight",
+    "backbone.lateral.2.bn.norms.0.bias",
+    "backbone.lateral.2.bn.norms.1.weight",
+    "backbone.lateral.2.bn.norms.1.bias",
+    "backbone.up.0.conv.weight",
+    "backbone.up.0.bn.norms.0.weight",
+    "backbone.up.0.bn.norms.0.bias",
+    "backbone.up.0.bn.norms.1.weight",
+    "backbone.up.0.bn.norms.1.bias",
+    "backbone.up.1.conv.weight",
+    "backbone.up.1.bn.norms.0.weight",
+    "backbone.up.1.bn.norms.0.bias",
+    "backbone.up.1.bn.norms.1.weight",
+    "backbone.up.1.bn.norms.1.bias",
+    "backbone.fuse.0.dw.conv.weight",
+    "backbone.fuse.0.dw.bn.norms.0.weight",
+    "backbone.fuse.0.dw.bn.norms.0.bias",
+    "backbone.fuse.0.dw.bn.norms.1.weight",
+    "backbone.fuse.0.dw.bn.norms.1.bias",
+    "backbone.fuse.0.pw.conv.weight",
+    "backbone.fuse.0.pw.bn.norms.0.weight",
+    "backbone.fuse.0.pw.bn.norms.0.bias",
+    "backbone.fuse.0.pw.bn.norms.1.weight",
+    "backbone.fuse.0.pw.bn.norms.1.bias",
+    "backbone.fuse.1.dw.conv.weight",
+    "backbone.fuse.1.dw.bn.norms.0.weight",
+    "backbone.fuse.1.dw.bn.norms.0.bias",
+    "backbone.fuse.1.dw.bn.norms.1.weight",
+    "backbone.fuse.1.dw.bn.norms.1.bias",
+    "backbone.fuse.1.pw.conv.weight",
+    "backbone.fuse.1.pw.bn.norms.0.weight",
+    "backbone.fuse.1.pw.bn.norms.0.bias",
+    "backbone.fuse.1.pw.bn.norms.1.weight",
+    "backbone.fuse.1.pw.bn.norms.1.bias",
+    "backbone.descriptor.weight",
+    "backbone.descriptor.bias",
+    "local.log_temperature",
+    "local.project.weight"
+  ],
+  "records": [
+    {
+      "step": 0,
+      "loss": 3.6159629821777344,
+      "gradient_norm": 2.30275821685791,
+      "gradients": {
+        "log_temperature": {
+          "norm": 0.009399905800819397,
+          "nonzero": 1
+        },
+        "no_match": {
+          "norm": 0.005505045875906944,
+          "nonzero": 1
+        },
+        "backbone.adapters.0.0.weight": {
+          "norm": 0.5627971291542053,
+          "nonzero": 432
+        },
+        "backbone.adapters.0.1.weight": {
+          "norm": 0.24373561143875122,
+          "nonzero": 16
+        },
+        "backbone.adapters.0.1.bias": {
+          "norm": 0.06237810105085373,
+          "nonzero": 16
+        },
+        "backbone.adapters.1.0.weight": {
+          "norm": 0.16094310581684113,
+          "nonzero": 144
+        },
+        "backbone.adapters.1.1.weight": {
+          "norm": 0.14656490087509155,
+          "nonzero": 16
+        },
+        "backbone.adapters.1.1.bias": {
+          "norm": 0.15972749888896942,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.dw.conv.weight": {
+          "norm": 0.5388989448547363,
+          "nonzero": 144
+        },
+        "backbone.stages.0.0.dw.bn.norms.0.weight": {
+          "norm": 0.06740519404411316,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.dw.bn.norms.0.bias": {
+          "norm": 0.04792705550789833,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.dw.bn.norms.1.weight": {
+          "norm": 0.09936549514532089,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.dw.bn.norms.1.bias": {
+          "norm": 0.05495801195502281,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.pw.conv.weight": {
+          "norm": 0.48037073016166687,
+          "nonzero": 256
+        },
+        "backbone.stages.0.0.pw.bn.norms.0.weight": {
+          "norm": 0.09378339350223541,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.pw.bn.norms.0.bias": {
+          "norm": 0.048153508454561234,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.pw.bn.norms.1.weight": {
+          "norm": 0.11890604346990585,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.pw.bn.norms.1.bias": {
+          "norm": 0.10586373507976532,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.dw.conv.weight": {
+          "norm": 0.8105686902999878,
+          "nonzero": 144
+        },
+        "backbone.stages.0.1.dw.bn.norms.0.weight": {
+          "norm": 0.07712322473526001,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.dw.bn.norms.0.bias": {
+          "norm": 0.06640887260437012,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.dw.bn.norms.1.weight": {
+          "norm": 0.07868741452693939,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.dw.bn.norms.1.bias": {
+          "norm": 0.04098673537373543,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.pw.conv.weight": {
+          "norm": 0.4299573004245758,
+          "nonzero": 256
+        },
+        "backbone.stages.0.1.pw.bn.norms.0.weight": {
+          "norm": 0.05074974521994591,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.pw.bn.norms.0.bias": {
+          "norm": 0.028883323073387146,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.pw.bn.norms.1.weight": {
+          "norm": 0.05362182855606079,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.pw.bn.norms.1.bias": {
+          "norm": 0.034687429666519165,
+          "nonzero": 16
+        },
+        "backbone.stages.1.0.dw.conv.weight": {
+          "norm": 1.1156398057937622,
+          "nonzero": 288
+        },
+        "backbone.stages.1.0.dw.bn.norms.0.weight": {
+          "norm": 0.0741652399301529,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.dw.bn.norms.0.bias": {
+          "norm": 0.08980485796928406,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.dw.bn.norms.1.weight": {
+          "norm": 0.12038300186395645,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.dw.bn.norms.1.bias": {
+          "norm": 0.11264529079198837,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.pw.conv.weight": {
+          "norm": 0.46871572732925415,
+          "nonzero": 1021
+        },
+        "backbone.stages.1.0.pw.bn.norms.0.weight": {
+          "norm": 0.03491131588816643,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.pw.bn.norms.0.bias": {
+          "norm": 0.0605178028345108,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.pw.bn.norms.1.weight": {
+          "norm": 0.04317992553114891,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.pw.bn.norms.1.bias": {
+          "norm": 0.05649576708674431,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.dw.conv.weight": {
+          "norm": 0.19370906054973602,
+          "nonzero": 287
+        },
+        "backbone.stages.1.1.dw.bn.norms.0.weight": {
+          "norm": 0.06335578858852386,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.dw.bn.norms.0.bias": {
+          "norm": 0.06745345890522003,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.dw.bn.norms.1.weight": {
+          "norm": 0.08200037479400635,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.dw.bn.norms.1.bias": {
+          "norm": 0.08621204644441605,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.pw.conv.weight": {
+          "norm": 0.3651605248451233,
+          "nonzero": 1024
+        },
+        "backbone.stages.1.1.pw.bn.norms.0.weight": {
+          "norm": 0.02727922797203064,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.pw.bn.norms.0.bias": {
+          "norm": 0.01176817063242197,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.pw.bn.norms.1.weight": {
+          "norm": 0.033898673951625824,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.pw.bn.norms.1.bias": {
+          "norm": 0.015087675303220749,
+          "nonzero": 32
+        },
+        "backbone.stages.2.0.dw.conv.weight": {
+          "norm": 0.1952306032180786,
+          "nonzero": 574
+        },
+        "backbone.stages.2.0.dw.bn.norms.0.weight": {
+          "norm": 0.06968285143375397,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.dw.bn.norms.0.bias": {
+          "norm": 0.0477520152926445,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.dw.bn.norms.1.weight": {
+          "norm": 0.10071177035570145,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.dw.bn.norms.1.bias": {
+          "norm": 0.05845736712217331,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.pw.conv.weight": {
+          "norm": 0.34076982736587524,
+          "nonzero": 4094
+        },
+        "backbone.stages.2.0.pw.bn.norms.0.weight": {
+          "norm": 0.05645328387618065,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.pw.bn.norms.0.bias": {
+          "norm": 0.034823767840862274,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.pw.bn.norms.1.weight": {
+          "norm": 0.046308647841215134,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.pw.bn.norms.1.bias": {
+          "norm": 0.06338436901569366,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.dw.conv.weight": {
+          "norm": 0.2161695808172226,
+          "nonzero": 574
+        },
+        "backbone.stages.2.1.dw.bn.norms.0.weight": {
+          "norm": 0.05965122953057289,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.dw.bn.norms.0.bias": {
+          "norm": 0.020547395572066307,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.dw.bn.norms.1.weight": {
+          "norm": 0.07893472909927368,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.dw.bn.norms.1.bias": {
+          "norm": 0.0365215539932251,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.pw.conv.weight": {
+          "norm": 0.30259621143341064,
+          "nonzero": 4092
+        },
+        "backbone.stages.2.1.pw.bn.norms.0.weight": {
+          "norm": 0.04576588794589043,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.pw.bn.norms.0.bias": {
+          "norm": 0.019321894273161888,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.pw.bn.norms.1.weight": {
+          "norm": 0.042545102536678314,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.pw.bn.norms.1.bias": {
+          "norm": 0.026223689317703247,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.dw.conv.weight": {
+          "norm": 0.18523737788200378,
+          "nonzero": 574
+        },
+        "backbone.stages.2.2.dw.bn.norms.0.weight": {
+          "norm": 0.06259334832429886,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.dw.bn.norms.0.bias": {
+          "norm": 0.017549511045217514,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.dw.bn.norms.1.weight": {
+          "norm": 0.0768398866057396,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.dw.bn.norms.1.bias": {
+          "norm": 0.029451146721839905,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.pw.conv.weight": {
+          "norm": 0.24204321205615997,
+          "nonzero": 4092
+        },
+        "backbone.stages.2.2.pw.bn.norms.0.weight": {
+          "norm": 0.033435892313718796,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.pw.bn.norms.0.bias": {
+          "norm": 0.009543242864310741,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.pw.bn.norms.1.weight": {
+          "norm": 0.03292269632220268,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.pw.bn.norms.1.bias": {
+          "norm": 0.011534562334418297,
+          "nonzero": 64
+        },
+        "backbone.down.0.0.conv.weight": {
+          "norm": 0.13847437500953674,
+          "nonzero": 144
+        },
+        "backbone.down.0.0.bn.norms.0.weight": {
+          "norm": 0.12523186206817627,
+          "nonzero": 16
+        },
+        "backbone.down.0.0.bn.norms.0.bias": {
+          "norm": 0.0798410102725029,
+          "nonzero": 16
+        },
+        "backbone.down.0.0.bn.norms.1.weight": {
+          "norm": 0.1354108452796936,
+          "nonzero": 16
+        },
+        "backbone.down.0.0.bn.norms.1.bias": {
+          "norm": 0.06345272064208984,
+          "nonzero": 16
+        },
+        "backbone.down.0.1.conv.weight": {
+          "norm": 0.6106430292129517,
+          "nonzero": 512
+        },
+        "backbone.down.0.1.bn.norms.0.weight": {
+          "norm": 0.08740584552288055,
+          "nonzero": 32
+        },
+        "backbone.down.0.1.bn.norms.0.bias": {
+          "norm": 0.1033526360988617,
+          "nonzero": 32
+        },
+        "backbone.down.0.1.bn.norms.1.weight": {
+          "norm": 0.1416136920452118,
+          "nonzero": 32
+        },
+        "backbone.down.0.1.bn.norms.1.bias": {
+          "norm": 0.16918131709098816,
+          "nonzero": 32
+        },
+        "backbone.down.1.0.conv.weight": {
+          "norm": 0.1607162356376648,
+          "nonzero": 288
+        },
+        "backbone.down.1.0.bn.norms.0.weight": {
+          "norm": 0.08817704021930695,
+          "nonzero": 32
+        },
+        "backbone.down.1.0.bn.norms.0.bias": {
+          "norm": 0.04243796318769455,
+          "nonzero": 32
+        },
+        "backbone.down.1.0.bn.norms.1.weight": {
+          "norm": 0.12776872515678406,
+          "nonzero": 32
+        },
+        "backbone.down.1.0.bn.norms.1.bias": {
+          "norm": 0.04701875522732735,
+          "nonzero": 32
+        },
+        "backbone.down.1.1.conv.weight": {
+          "norm": 0.4021318852901459,
+          "nonzero": 2047
+        },
+        "backbone.down.1.1.bn.norms.0.weight": {
+          "norm": 0.06480875611305237,
+          "nonzero": 64
+        },
+        "backbone.down.1.1.bn.norms.0.bias": {
+          "norm": 0.09351121634244919,
+          "nonzero": 64
+        },
+        "backbone.down.1.1.bn.norms.1.weight": {
+          "norm": 0.08832742273807526,
+          "nonzero": 64
+        },
+        "backbone.down.1.1.bn.norms.1.bias": {
+          "norm": 0.17261311411857605,
+          "nonzero": 64
+        },
+        "backbone.lateral.0.conv.weight": {
+          "norm": 0.0028370048385113478,
+          "nonzero": 224
+        },
+        "backbone.lateral.0.bn.norms.0.weight": {
+          "norm": 0.0028029822278767824,
+          "nonzero": 11
+        },
+        "backbone.lateral.0.bn.norms.0.bias": {
+          "norm": 0.004802048206329346,
+          "nonzero": 11
+        },
+        "backbone.lateral.0.bn.norms.1.weight": {
+          "norm": 0.0017953545320779085,
+          "nonzero": 13
+        },
+        "backbone.lateral.0.bn.norms.1.bias": {
+          "norm": 0.003977693151682615,
+          "nonzero": 13
+        },
+        "backbone.lateral.1.conv.weight": {
+          "norm": 0.013662205077707767,
+          "nonzero": 960
+        },
+        "backbone.lateral.1.bn.norms.0.weight": {
+          "norm": 0.004214606247842312,
+          "nonzero": 30
+        },
+        "backbone.lateral.1.bn.norms.0.bias": {
+          "norm": 0.0026233228854835033,
+          "nonzero": 30
+        },
+        "backbone.lateral.1.bn.norms.1.weight": {
+          "norm": 0.005776239559054375,
+          "nonzero": 30
+        },
+        "backbone.lateral.1.bn.norms.1.bias": {
+          "norm": 0.004423595033586025,
+          "nonzero": 30
+        },
+        "backbone.lateral.2.conv.weight": {
+          "norm": 0.36810633540153503,
+          "nonzero": 4092
+        },
+        "backbone.lateral.2.bn.norms.0.weight": {
+          "norm": 0.09521030634641647,
+          "nonzero": 63
+        },
+        "backbone.lateral.2.bn.norms.0.bias": {
+          "norm": 0.09789464622735977,
+          "nonzero": 63
+        },
+        "backbone.lateral.2.bn.norms.1.weight": {
+          "norm": 0.09595517069101334,
+          "nonzero": 64
+        },
+        "backbone.lateral.2.bn.norms.1.bias": {
+          "norm": 0.09744395315647125,
+          "nonzero": 64
+        },
+        "backbone.up.0.conv.weight": {
+          "norm": 0.028569241985678673,
+          "nonzero": 512
+        },
+        "backbone.up.0.bn.norms.0.weight": {
+          "norm": 0.005920409690588713,
+          "nonzero": 16
+        },
+        "backbone.up.0.bn.norms.0.bias": {
+          "norm": 0.009634762071073055,
+          "nonzero": 16
+        },
+        "backbone.up.0.bn.norms.1.weight": {
+          "norm": 0.002880105748772621,
+          "nonzero": 16
+        },
+        "backbone.up.0.bn.norms.1.bias": {
+          "norm": 0.008144323714077473,
+          "nonzero": 16
+        },
+        "backbone.up.1.conv.weight": {
+          "norm": 0.026268798857927322,
+          "nonzero": 2047
+        },
+        "backbone.up.1.bn.norms.0.weight": {
+          "norm": 0.004695218987762928,
+          "nonzero": 32
+        },
+        "backbone.up.1.bn.norms.0.bias": {
+          "norm": 0.00430965656414628,
+          "nonzero": 32
+        },
+        "backbone.up.1.bn.norms.1.weight": {
+          "norm": 0.004991187714040279,
+          "nonzero": 32
+        },
+        "backbone.up.1.bn.norms.1.bias": {
+          "norm": 0.004979181569069624,
+          "nonzero": 32
+        },
+        "backbone.fuse.0.dw.conv.weight": {
+          "norm": 0.046773556619882584,
+          "nonzero": 142
+        },
+        "backbone.fuse.0.dw.bn.norms.0.weight": {
+          "norm": 0.0056290230713784695,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.dw.bn.norms.0.bias": {
+          "norm": 0.004832153208553791,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.dw.bn.norms.1.weight": {
+          "norm": 0.008738500997424126,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.dw.bn.norms.1.bias": {
+          "norm": 0.004031040705740452,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.pw.conv.weight": {
+          "norm": 0.024411844089627266,
+          "nonzero": 255
+        },
+        "backbone.fuse.0.pw.bn.norms.0.weight": {
+          "norm": 0.0058279503136873245,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.pw.bn.norms.0.bias": {
+          "norm": 0.011690144427120686,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.pw.bn.norms.1.weight": {
+          "norm": 0.0069634877145290375,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.pw.bn.norms.1.bias": {
+          "norm": 0.008379333652555943,
+          "nonzero": 16
+        },
+        "backbone.fuse.1.dw.conv.weight": {
+          "norm": 0.0213912446051836,
+          "nonzero": 288
+        },
+        "backbone.fuse.1.dw.bn.norms.0.weight": {
+          "norm": 0.005155034828931093,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.dw.bn.norms.0.bias": {
+          "norm": 0.004086615517735481,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.dw.bn.norms.1.weight": {
+          "norm": 0.00659840926527977,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.dw.bn.norms.1.bias": {
+          "norm": 0.0033789221197366714,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.pw.conv.weight": {
+          "norm": 0.022096753120422363,
+          "nonzero": 1021
+        },
+        "backbone.fuse.1.pw.bn.norms.0.weight": {
+          "norm": 0.004726729355752468,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.pw.bn.norms.0.bias": {
+          "norm": 0.002585397567600012,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.pw.bn.norms.1.weight": {
+          "norm": 0.004387334454804659,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.pw.bn.norms.1.bias": {
+          "norm": 0.0035591141786426306,
+          "nonzero": 32
+        },
+        "backbone.descriptor.weight": {
+          "norm": 0.541519820690155,
+          "nonzero": 2041
+        },
+        "backbone.descriptor.bias": {
+          "norm": 0.06615028530359268,
+          "nonzero": 32
+        },
+        "local.log_temperature": {
+          "norm": 0.011695366352796555,
+          "nonzero": 1
+        },
+        "local.project.weight": {
+          "norm": 0.021200930699706078,
+          "nonzero": 512
+        }
+      },
+      "pair_ids": [
+        "osdataset/256/train/1",
+        "osdataset/256/train/2",
+        "osdataset/256/train/3",
+        "osdataset/256/train/4"
+      ],
+      "draw_tokens": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "augmentation_seeds": [
+        "7590687588386653232",
+        "13727518943896354220",
+        "5211632394088221066",
+        "15043795694868723130"
+      ],
+      "matrices": [
+        [
+          [
+            1.001137375831604,
+            0.0883249044418335,
+            -9.122672080993652
+          ],
+          [
+            -0.14300407469272614,
+            1.0072362422943115,
+            8.117169380187988
+          ]
+        ],
+        [
+          [
+            0.9802490472793579,
+            -0.032865557819604874,
+            -1.1005998849868774
+          ],
+          [
+            -0.018057366833090782,
+            0.9784353375434875,
+            17.165212631225586
+          ]
+        ],
+        [
+          [
+            0.9985640645027161,
+            -0.05766237527132034,
+            15.375242233276367
+          ],
+          [
+            0.06319836527109146,
+            0.9986551403999329,
+            -3.7214910984039307
+          ]
+        ],
+        [
+          [
+            0.9321445226669312,
+            -0.07971649616956711,
+            14.85479736328125
+          ],
+          [
+            0.10986662656068802,
+            0.9352850317955017,
+            3.2204182147979736
+          ]
+        ]
+      ],
+      "details": {
+        "coarse": 3.364574909210205,
+        "fine": 1.2569403648376465,
+        "positive_coarse_accuracy": 0.17688173055648804,
+        "fine_training_pairs": 1024,
+        "fine_window_mode": "GT_bootstrap_training_only"
+      }
+    },
+    {
+      "step": 1,
+      "loss": 3.588864326477051,
+      "gradient_norm": 2.3705010414123535,
+      "gradients": {
+        "log_temperature": {
+          "norm": 0.09834420680999756,
+          "nonzero": 1
+        },
+        "no_match": {
+          "norm": 0.010214293375611305,
+          "nonzero": 1
+        },
+        "backbone.adapters.0.0.weight": {
+          "norm": 0.5361872315406799,
+          "nonzero": 432
+        },
+        "backbone.adapters.0.1.weight": {
+          "norm": 0.0664086863398552,
+          "nonzero": 16
+        },
+        "backbone.adapters.0.1.bias": {
+          "norm": 0.0695279985666275,
+          "nonzero": 16
+        },
+        "backbone.adapters.1.0.weight": {
+          "norm": 0.4053798019886017,
+          "nonzero": 144
+        },
+        "backbone.adapters.1.1.weight": {
+          "norm": 0.14786295592784882,
+          "nonzero": 16
+        },
+        "backbone.adapters.1.1.bias": {
+          "norm": 0.15357881784439087,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.dw.conv.weight": {
+          "norm": 0.4825769066810608,
+          "nonzero": 144
+        },
+        "backbone.stages.0.0.dw.bn.norms.0.weight": {
+          "norm": 0.06999878585338593,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.dw.bn.norms.0.bias": {
+          "norm": 0.042108647525310516,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.dw.bn.norms.1.weight": {
+          "norm": 0.18652744591236115,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.dw.bn.norms.1.bias": {
+          "norm": 0.10851776599884033,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.pw.conv.weight": {
+          "norm": 0.5629503726959229,
+          "nonzero": 256
+        },
+        "backbone.stages.0.0.pw.bn.norms.0.weight": {
+          "norm": 0.05838406831026077,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.pw.bn.norms.0.bias": {
+          "norm": 0.03604639321565628,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.pw.bn.norms.1.weight": {
+          "norm": 0.1293569803237915,
+          "nonzero": 16
+        },
+        "backbone.stages.0.0.pw.bn.norms.1.bias": {
+          "norm": 0.10065343230962753,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.dw.conv.weight": {
+          "norm": 0.8202505111694336,
+          "nonzero": 144
+        },
+        "backbone.stages.0.1.dw.bn.norms.0.weight": {
+          "norm": 0.06481164693832397,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.dw.bn.norms.0.bias": {
+          "norm": 0.05827455595135689,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.dw.bn.norms.1.weight": {
+          "norm": 0.10089621692895889,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.dw.bn.norms.1.bias": {
+          "norm": 0.05249286815524101,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.pw.conv.weight": {
+          "norm": 0.42445874214172363,
+          "nonzero": 256
+        },
+        "backbone.stages.0.1.pw.bn.norms.0.weight": {
+          "norm": 0.03285804018378258,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.pw.bn.norms.0.bias": {
+          "norm": 0.02243366837501526,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.pw.bn.norms.1.weight": {
+          "norm": 0.09405723959207535,
+          "nonzero": 16
+        },
+        "backbone.stages.0.1.pw.bn.norms.1.bias": {
+          "norm": 0.035475000739097595,
+          "nonzero": 16
+        },
+        "backbone.stages.1.0.dw.conv.weight": {
+          "norm": 1.1822704076766968,
+          "nonzero": 288
+        },
+        "backbone.stages.1.0.dw.bn.norms.0.weight": {
+          "norm": 0.0893145352602005,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.dw.bn.norms.0.bias": {
+          "norm": 0.10789208114147186,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.dw.bn.norms.1.weight": {
+          "norm": 0.12572485208511353,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.dw.bn.norms.1.bias": {
+          "norm": 0.09265749901533127,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.pw.conv.weight": {
+          "norm": 0.47635963559150696,
+          "nonzero": 1022
+        },
+        "backbone.stages.1.0.pw.bn.norms.0.weight": {
+          "norm": 0.03254304453730583,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.pw.bn.norms.0.bias": {
+          "norm": 0.050368230789899826,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.pw.bn.norms.1.weight": {
+          "norm": 0.05701978877186775,
+          "nonzero": 32
+        },
+        "backbone.stages.1.0.pw.bn.norms.1.bias": {
+          "norm": 0.04385488107800484,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.dw.conv.weight": {
+          "norm": 0.2061435878276825,
+          "nonzero": 288
+        },
+        "backbone.stages.1.1.dw.bn.norms.0.weight": {
+          "norm": 0.06191335618495941,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.dw.bn.norms.0.bias": {
+          "norm": 0.06950482726097107,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.dw.bn.norms.1.weight": {
+          "norm": 0.08381997048854828,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.dw.bn.norms.1.bias": {
+          "norm": 0.08232083916664124,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.pw.conv.weight": {
+          "norm": 0.3692682087421417,
+          "nonzero": 1023
+        },
+        "backbone.stages.1.1.pw.bn.norms.0.weight": {
+          "norm": 0.020006628707051277,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.pw.bn.norms.0.bias": {
+          "norm": 0.009225957095623016,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.pw.bn.norms.1.weight": {
+          "norm": 0.03403318300843239,
+          "nonzero": 32
+        },
+        "backbone.stages.1.1.pw.bn.norms.1.bias": {
+          "norm": 0.011302921921014786,
+          "nonzero": 32
+        },
+        "backbone.stages.2.0.dw.conv.weight": {
+          "norm": 0.2146441638469696,
+          "nonzero": 576
+        },
+        "backbone.stages.2.0.dw.bn.norms.0.weight": {
+          "norm": 0.06892182677984238,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.dw.bn.norms.0.bias": {
+          "norm": 0.037730541080236435,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.dw.bn.norms.1.weight": {
+          "norm": 0.11329274624586105,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.dw.bn.norms.1.bias": {
+          "norm": 0.057537615299224854,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.pw.conv.weight": {
+          "norm": 0.3880154490470886,
+          "nonzero": 4092
+        },
+        "backbone.stages.2.0.pw.bn.norms.0.weight": {
+          "norm": 0.04659440368413925,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.pw.bn.norms.0.bias": {
+          "norm": 0.03891295567154884,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.pw.bn.norms.1.weight": {
+          "norm": 0.0529022179543972,
+          "nonzero": 64
+        },
+        "backbone.stages.2.0.pw.bn.norms.1.bias": {
+          "norm": 0.08740714937448502,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.dw.conv.weight": {
+          "norm": 0.20813919603824615,
+          "nonzero": 575
+        },
+        "backbone.stages.2.1.dw.bn.norms.0.weight": {
+          "norm": 0.0624578520655632,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.dw.bn.norms.0.bias": {
+          "norm": 0.026965897530317307,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.dw.bn.norms.1.weight": {
+          "norm": 0.0870140939950943,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.dw.bn.norms.1.bias": {
+          "norm": 0.039938315749168396,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.pw.conv.weight": {
+          "norm": 0.3338117301464081,
+          "nonzero": 4091
+        },
+        "backbone.stages.2.1.pw.bn.norms.0.weight": {
+          "norm": 0.03968650475144386,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.pw.bn.norms.0.bias": {
+          "norm": 0.02054748684167862,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.pw.bn.norms.1.weight": {
+          "norm": 0.0407613106071949,
+          "nonzero": 64
+        },
+        "backbone.stages.2.1.pw.bn.norms.1.bias": {
+          "norm": 0.02850797027349472,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.dw.conv.weight": {
+          "norm": 0.18628360331058502,
+          "nonzero": 575
+        },
+        "backbone.stages.2.2.dw.bn.norms.0.weight": {
+          "norm": 0.050798993557691574,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.dw.bn.norms.0.bias": {
+          "norm": 0.016640882939100266,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.dw.bn.norms.1.weight": {
+          "norm": 0.05970929190516472,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.dw.bn.norms.1.bias": {
+          "norm": 0.025929071009159088,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.pw.conv.weight": {
+          "norm": 0.2404622584581375,
+          "nonzero": 4086
+        },
+        "backbone.stages.2.2.pw.bn.norms.0.weight": {
+          "norm": 0.03771080821752548,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.pw.bn.norms.0.bias": {
+          "norm": 0.013578160665929317,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.pw.bn.norms.1.weight": {
+          "norm": 0.03965727984905243,
+          "nonzero": 64
+        },
+        "backbone.stages.2.2.pw.bn.norms.1.bias": {
+          "norm": 0.013621254824101925,
+          "nonzero": 64
+        },
+        "backbone.down.0.0.conv.weight": {
+          "norm": 0.15880432724952698,
+          "nonzero": 144
+        },
+        "backbone.down.0.0.bn.norms.0.weight": {
+          "norm": 0.11750414222478867,
+          "nonzero": 16
+        },
+        "backbone.down.0.0.bn.norms.0.bias": {
+          "norm": 0.08478260785341263,
+          "nonzero": 16
+        },
+        "backbone.down.0.0.bn.norms.1.weight": {
+          "norm": 0.11260616779327393,
+          "nonzero": 16
+        },
+        "backbone.down.0.0.bn.norms.1.bias": {
+          "norm": 0.06094543635845184,
+          "nonzero": 16
+        },
+        "backbone.down.0.1.conv.weight": {
+          "norm": 0.571294903755188,
+          "nonzero": 512
+        },
+        "backbone.down.0.1.bn.norms.0.weight": {
+          "norm": 0.09195416420698166,
+          "nonzero": 32
+        },
+        "backbone.down.0.1.bn.norms.0.bias": {
+          "norm": 0.10256591439247131,
+          "nonzero": 32
+        },
+        "backbone.down.0.1.bn.norms.1.weight": {
+          "norm": 0.12163310497999191,
+          "nonzero": 32
+        },
+        "backbone.down.0.1.bn.norms.1.bias": {
+          "norm": 0.15672090649604797,
+          "nonzero": 32
+        },
+        "backbone.down.1.0.conv.weight": {
+          "norm": 0.1707960069179535,
+          "nonzero": 287
+        },
+        "backbone.down.1.0.bn.norms.0.weight": {
+          "norm": 0.07862184196710587,
+          "nonzero": 32
+        },
+        "backbone.down.1.0.bn.norms.0.bias": {
+          "norm": 0.029316971078515053,
+          "nonzero": 32
+        },
+        "backbone.down.1.0.bn.norms.1.weight": {
+          "norm": 0.13700488209724426,
+          "nonzero": 32
+        },
+        "backbone.down.1.0.bn.norms.1.bias": {
+          "norm": 0.037756480276584625,
+          "nonzero": 32
+        },
+        "backbone.down.1.1.conv.weight": {
+          "norm": 0.3761625587940216,
+          "nonzero": 2048
+        },
+        "backbone.down.1.1.bn.norms.0.weight": {
+          "norm": 0.06420013308525085,
+          "nonzero": 64
+        },
+        "backbone.down.1.1.bn.norms.0.bias": {
+          "norm": 0.06735363602638245,
+          "nonzero": 64
+        },
+        "backbone.down.1.1.bn.norms.1.weight": {
+          "norm": 0.12981529533863068,
+          "nonzero": 64
+        },
+        "backbone.down.1.1.bn.norms.1.bias": {
+          "norm": 0.18021509051322937,
+          "nonzero": 64
+        },
+        "backbone.lateral.0.conv.weight": {
+          "norm": 0.0021718363277614117,
+          "nonzero": 223
+        },
+        "backbone.lateral.0.bn.norms.0.weight": {
+          "norm": 0.0015371579211205244,
+          "nonzero": 11
+        },
+        "backbone.lateral.0.bn.norms.0.bias": {
+          "norm": 0.0026262791361659765,
+          "nonzero": 11
+        },
+        "backbone.lateral.0.bn.norms.1.weight": {
+          "norm": 0.0034988655243068933,
+          "nonzero": 13
+        },
+        "backbone.lateral.0.bn.norms.1.bias": {
+          "norm": 0.004136132542043924,
+          "nonzero": 13
+        },
+        "backbone.lateral.1.conv.weight": {
+          "norm": 0.011057629249989986,
+          "nonzero": 991
+        },
+        "backbone.lateral.1.bn.norms.0.weight": {
+          "norm": 0.00344816199503839,
+          "nonzero": 30
+        },
+        "backbone.lateral.1.bn.norms.0.bias": {
+          "norm": 0.0029132289346307516,
+          "nonzero": 30
+        },
+        "backbone.lateral.1.bn.norms.1.weight": {
+          "norm": 0.005527618806809187,
+          "nonzero": 31
+        },
+        "backbone.lateral.1.bn.norms.1.bias": {
+          "norm": 0.005476765800267458,
+          "nonzero": 31
+        },
+        "backbone.lateral.2.conv.weight": {
+          "norm": 0.3669303357601166,
+          "nonzero": 4094
+        },
+        "backbone.lateral.2.bn.norms.0.weight": {
+          "norm": 0.0874018520116806,
+          "nonzero": 63
+        },
+        "backbone.lateral.2.bn.norms.0.bias": {
+          "norm": 0.08982770889997482,
+          "nonzero": 63
+        },
+        "backbone.lateral.2.bn.norms.1.weight": {
+          "norm": 0.10170091688632965,
+          "nonzero": 64
+        },
+        "backbone.lateral.2.bn.norms.1.bias": {
+          "norm": 0.08258067816495895,
+          "nonzero": 64
+        },
+        "backbone.up.0.conv.weight": {
+          "norm": 0.03100532852113247,
+          "nonzero": 510
+        },
+        "backbone.up.0.bn.norms.0.weight": {
+          "norm": 0.004568321630358696,
+          "nonzero": 16
+        },
+        "backbone.up.0.bn.norms.0.bias": {
+          "norm": 0.008201704360544682,
+          "nonzero": 16
+        },
+        "backbone.up.0.bn.norms.1.weight": {
+          "norm": 0.005141572095453739,
+          "nonzero": 16
+        },
+        "backbone.up.0.bn.norms.1.bias": {
+          "norm": 0.010090518742799759,
+          "nonzero": 16
+        },
+        "backbone.up.1.conv.weight": {
+          "norm": 0.03079485148191452,
+          "nonzero": 2047
+        },
+        "backbone.up.1.bn.norms.0.weight": {
+          "norm": 0.0030768474098294973,
+          "nonzero": 32
+        },
+        "backbone.up.1.bn.norms.0.bias": {
+          "norm": 0.0035574883222579956,
+          "nonzero": 32
+        },
+        "backbone.up.1.bn.norms.1.weight": {
+          "norm": 0.004662071354687214,
+          "nonzero": 32
+        },
+        "backbone.up.1.bn.norms.1.bias": {
+          "norm": 0.005238962825387716,
+          "nonzero": 32
+        },
+        "backbone.fuse.0.dw.conv.weight": {
+          "norm": 0.03253637254238129,
+          "nonzero": 144
+        },
+        "backbone.fuse.0.dw.bn.norms.0.weight": {
+          "norm": 0.006335373967885971,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.dw.bn.norms.0.bias": {
+          "norm": 0.0027473620139062405,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.dw.bn.norms.1.weight": {
+          "norm": 0.010961981490254402,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.dw.bn.norms.1.bias": {
+          "norm": 0.004204354248940945,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.pw.conv.weight": {
+          "norm": 0.030259493738412857,
+          "nonzero": 256
+        },
+        "backbone.fuse.0.pw.bn.norms.0.weight": {
+          "norm": 0.007880535908043385,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.pw.bn.norms.0.bias": {
+          "norm": 0.010765775106847286,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.pw.bn.norms.1.weight": {
+          "norm": 0.009716792032122612,
+          "nonzero": 16
+        },
+        "backbone.fuse.0.pw.bn.norms.1.bias": {
+          "norm": 0.011471861973404884,
+          "nonzero": 16
+        },
+        "backbone.fuse.1.dw.conv.weight": {
+          "norm": 0.033929210156202316,
+          "nonzero": 288
+        },
+        "backbone.fuse.1.dw.bn.norms.0.weight": {
+          "norm": 0.00529674394056201,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.dw.bn.norms.0.bias": {
+          "norm": 0.004289314150810242,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.dw.bn.norms.1.weight": {
+          "norm": 0.00674934359267354,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.dw.bn.norms.1.bias": {
+          "norm": 0.005541598424315453,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.pw.conv.weight": {
+          "norm": 0.023683372884988785,
+          "nonzero": 1022
+        },
+        "backbone.fuse.1.pw.bn.norms.0.weight": {
+          "norm": 0.00456796120852232,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.pw.bn.norms.0.bias": {
+          "norm": 0.0019441623007878661,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.pw.bn.norms.1.weight": {
+          "norm": 0.005854934453964233,
+          "nonzero": 32
+        },
+        "backbone.fuse.1.pw.bn.norms.1.bias": {
+          "norm": 0.0038213771767914295,
+          "nonzero": 32
+        },
+        "backbone.descriptor.weight": {
+          "norm": 0.5575938820838928,
+          "nonzero": 2047
+        },
+        "backbone.descriptor.bias": {
+          "norm": 0.053091950714588165,
+          "nonzero": 32
+        },
+        "local.log_temperature": {
+          "norm": 0.02687515690922737,
+          "nonzero": 1
+        },
+        "local.project.weight": {
+          "norm": 0.03815047815442085,
+          "nonzero": 511
+        }
+      },
+      "pair_ids": [
+        "osdataset/256/train/1",
+        "osdataset/256/train/2",
+        "osdataset/256/train/3",
+        "osdataset/256/train/4"
+      ],
+      "draw_tokens": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "augmentation_seeds": [
+        "3925903061423722891",
+        "15255818187887428807",
+        "1102445871698376184",
+        "12807593019594205674"
+      ],
+      "matrices": [
+        [
+          [
+            0.9265197515487671,
+            -0.06356172263622284,
+            8.56467056274414
+          ],
+          [
+            0.139169842004776,
+            0.9372363090515137,
+            -18.622943878173828
+          ]
+        ],
+        [
+          [
+            0.9337140321731567,
+            0.1943187415599823,
+            -31.0828914642334
+          ],
+          [
+            -0.18088820576667786,
+            0.9315367937088013,
+            21.051929473876953
+          ]
+        ],
+        [
+          [
+            1.0139896869659424,
+            0.008795537985861301,
+            -17.452486038208008
+          ],
+          [
+            -0.020724259316921234,
+            1.0148320198059082,
+            8.069367408752441
+          ]
+        ],
+        [
+          [
+            0.9051836133003235,
+            0.17994001507759094,
+            -2.6323375701904297
+          ],
+          [
+            -0.05872740224003792,
+            0.8915306329727173,
+            32.402950286865234
+          ]
+        ]
+      ],
+      "details": {
+        "coarse": 3.3490309715270996,
+        "fine": 1.199167013168335,
+        "positive_coarse_accuracy": 0.1715606451034546,
+        "fine_training_pairs": 1024,
+        "fine_window_mode": "GT_bootstrap_training_only"
+      }
+    }
+  ],
+  "provenance": {
+    "protocol": {
+      "protocol": "ZipMatch-identity-foundation-v1",
+      "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+      "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "source_revision": "622aec2",
+      "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+      "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "validation_plan": "reports/t05_frozen_v1/validation_plan.json",
+      "validation_plan_sha256": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+      "subsets": "reports/t05_frozen_v1/subsets.json",
+      "subsets_sha256": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+      "training_plan": "reports/t03_setup_v1/full_data_plan.json",
+      "training_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+      "historical_validation": "reports/t05_results_v1/K1024_validation.json",
+      "representation": "identity",
+      "coarse_queries": 1024,
+      "precision": "bf16",
+      "batch_size": 1,
+      "seed": 20261125,
+      "threads": 4,
+      "tolerances": {
+        "prediction_atol": 0,
+        "prediction_rtol": 0,
+        "matrix_atol": 0,
+        "metric_atol": 0,
+        "coordinate_fp64_atol_px": 1e-12,
+        "coordinate_fp64_rtol": 0,
+        "integer_input_coordinate_fp32_atol": 1e-06,
+        "integer_input_coordinate_fp32_rtol": 0
+      },
+      "evaluation": "UNCHANGED checkpoint config: independent 16x16 probes; strict pair RMSE < 3/5px; all failed fits remain in denominator; quantiles over all solved pairs",
+      "timing": {
+        "inherited_from": "configs/light_fine_v1.json and configs/fhreg_result_audit_v1.json",
+        "pairs": 24,
+        "rounds": 3,
+        "warmup_per_pair": 3,
+        "repeats_per_pair_per_round": 5,
+        "boundary": "CPU uint8 paired images+masks -> copy/normalize/H2D -> uncached backbone/identity/association/localization -> D2H -> unchanged score filter and affine RANSAC; CUDA synchronized wall time",
+        "exclude": [
+          "disk IO",
+          "synthetic SAR generation",
+          "model loading",
+          "offline GT evaluation"
+        ],
+        "memory": "fresh single-model process per method/round; reset peak after each pair warmup; include resident model/input/workspace; report max allocated and reserved separately",
+        "gpu_exclusive": true,
+        "threads": 4,
+        "batch_size": 1,
+        "precision": "bf16",
+        "round_order": [
+          [
+            "legacy",
+            "identity"
+          ],
+          [
+            "identity",
+            "legacy"
+          ],
+          [
+            "legacy",
+            "identity"
+          ]
+        ]
+      },
+      "training_check": {
+        "steps": 2,
+        "maximum_allowed_steps": 32,
+        "batch_size": 4,
+        "split": "train",
+        "optimizer": "unchanged checkpoint AdamW hyperparameters; fresh optimizer for disposable smoke check",
+        "use_for_validation": false
+      },
+      "disabled": [
+        "semantic prediction",
+        "aggregation/compression",
+        "query selection",
+        "new localization",
+        "new uncertainty/geometric verification",
+        "teacher/pseudo-labels",
+        "hyperparameter search"
+      ]
+    },
+    "checkpoint_config": {
+      "protocol": "T03-B0-Full-online20-v1",
+      "seed": 20261125,
+      "input_size": 256,
+      "training_manifest": "reports/metadata_finalize_v1/train_256_dedup_v1.jsonl",
+      "reference_manifest": "reports/data_geometry_v1/dataset_manifest.jsonl",
+      "sampling": {
+        "train_pairs": 7912,
+        "val_pairs": 952,
+        "mode": "fresh_online_per_presentation",
+        "seed_namespace": "T03-online-v1"
+      },
+      "augmentation": {
+        "rotation_deg": [
+          -10,
+          10
+        ],
+        "uniform_scale": [
+          0.9,
+          1.1
+        ],
+        "translation_px_each_axis": [
+          -16,
+          16
+        ],
+        "shear_deg_each_axis": [
+          -5,
+          5
+        ],
+        "shear_coefficients": "tan(degrees*pi/180)",
+        "matrix_order_rightmost_first": "T_translation @ T_center @ R_rotation @ H_shear_xy @ S_uniform @ T_minus_center",
+        "H_shear_xy": "[[1,tan(shear_x)],[tan(shear_y),1]]",
+        "center_xy": [
+          127.5,
+          127.5
+        ],
+        "forward_direction": "SAR_original_to_SAR_augmented",
+        "image_sampling": "I_aug(y)=I_original(inverse(A_forward)*y); OpenCV forward-matrix API",
+        "valid_mask_min_weight": 0.999,
+        "normalization": "raw_uint8_divide_255_no_log_transform"
+      },
+      "model": {
+        "name": "B0-Full",
+        "coarse_stride": 8,
+        "fine_stride": 2,
+        "descriptor_dim": 32,
+        "local_radius_fine_cells": 3,
+        "coarse_min_probability": 0.01,
+        "mutual_nearest": true
+      },
+      "disabled": [
+        "semantics",
+        "joint_score",
+        "query_selection",
+        "dynamic_budget",
+        "local_cross_attention"
+      ],
+      "training": {
+        "precision": "bf16",
+        "batch_size": 4,
+        "total_steps": 39560,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "gradient_clip_norm": 5,
+        "checkpoint_interval": 100,
+        "fine_gt_bootstrap_steps": 400,
+        "fine_training_samples_per_pair": 256,
+        "fine_loss_weight": 0.2,
+        "no_match_loss_weight": 0.25,
+        "epochs": 20,
+        "num_workers": 4
+      },
+      "evaluation": {
+        "probe_grid": [
+          16,
+          16
+        ],
+        "probe_rule": "fixed cell centers independent of fitted correspondences",
+        "success_thresholds_px": [
+          1,
+          3,
+          5
+        ],
+        "ransac_threshold_px": 3,
+        "ransac_min_inliers": 6,
+        "ransac_max_iterations": 5000,
+        "ransac_confidence": 0.999,
+        "minimum_match_score": 0.0
+      },
+      "notes": [
+        "Same B0-Full architecture, distribution, losses, batch and evaluator as T02.",
+        "20 epochs are an observation budget, not a convergence claim.",
+        "No test images or scene controls used for model selection."
+      ],
+      "initialization": "from_scratch_same_seed_no_T02_weights",
+      "validation": {
+        "epochs": [
+          1,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "pairs": 952,
+        "batch_size": 1,
+        "best_metric": "success_rate@5px",
+        "best_direction": "maximize",
+        "tie_rule": "keep_earlier",
+        "test_used": false,
+        "all_affines_saved": true
+      },
+      "comparison": {
+        "only_variable": "training.learning_rate",
+        "main": 0.001,
+        "control": 0.0002,
+        "sample_order": "torch randperm(seed+epoch)",
+        "augmentation_token": "epoch*7912+position_in_epoch"
+      }
+    },
+    "source_sha256": {
+      "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+      "scripts/identity_foundation.py": "f81608bc12e6d25d1e04939a3b7a5fe503d84c6318aaf22ce622285bb1a385f0",
+      "tests/test_identity.py": "870cdb79094d0e3edc10921f8851c2bcc20bc7016a3b093aad1912fa5b557409",
+      "configs/identity_foundation_v1.json": "9ab099342a8daaebbcb0127948f6059bfb01f23e557f37ada1a2ceec6239e534",
+      "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+      "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+      "sglm/t05.py": "ec6783ab569ad619bec0c70467da482e96b36c835a1dcd63e4fb59ca7aba664f",
+      "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+      "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+      "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+      "sglm/t02/data.py": "70142a56030672c359688fd8dfe25a36a59ad5cf520a2694673b9cad13f8dd74",
+      "sglm/t03/data.py": "6fa15ce48d3c981c2efc80ed836b3ff79fb405b0eef7a2d13e18aff044bb8e47"
+    },
+    "input_artifact_sha256": {
+      "checkpoint": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "validation_plan": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+      "training_plan": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+      "subsets": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+      "historical_validation": "db0d0a1041880c0e7255c593ca12c3299fcbda3d3aa774a8ea807b1b3d7a9e01"
+    },
+    "git_revision": "9cc070246a24fdfe0acebaf0de57efab7b60dd5e",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command_arguments": {
+      "mode": "train-check",
+      "config": "configs/identity_foundation_v1.json",
+      "source_root": null,
+      "root": null,
+      "output": "runs/identity_foundation_v1/accepted_train_smoke_final",
+      "device": "cuda",
+      "method": "identity",
+      "gpu_uuid": null,
+      "round": 1,
+      "steps": 2,
+      "optical": null,
+      "sar": null,
+      "optical_mask": null,
+      "sar_mask": null
+    },
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "opencv": "5.0.0",
+    "device": "NVIDIA GeForce RTX 5090",
+    "actual_precision": "bf16",
+    "test_used": false
+  }
+}

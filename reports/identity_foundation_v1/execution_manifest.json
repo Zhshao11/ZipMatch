@@ -1,0 +1,48 @@
+{
+  "code_revision": "9cc070246a24fdfe0acebaf0de57efab7b60dd5e",
+  "date": "2026-11-29",
+  "seed": 20261125,
+  "execution_root": "/mnt/sda/zhushihao/ZipMatch",
+  "python_executable": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching/.venv/bin/python",
+  "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "numpy": "2.2.6",
+    "opencv": "5.0.0",
+    "pillow": "12.3.0",
+    "pytest": "9.2.0"
+  },
+  "final_run_environment": {
+    "PYTHONPATH": ".",
+    "OMP_NUM_THREADS": "4",
+    "validation_CUDA_VISIBLE_DEVICES": "4",
+    "benchmark_CUDA_VISIBLE_DEVICES": "GPU-cb2b0088-8405-6617-efa1-a749f688608a",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "timing_thread_policy": {
+    "torch": 4,
+    "opencv": 192,
+    "additional_CPU_pinning": false
+  },
+  "test_command": "OMP_NUM_THREADS=4 CUDA_VISIBLE_DEVICES=4 python -m pytest -q -rs --junitxml=reports/identity_foundation_v1/accepted/tests.xml",
+  "phases": [
+    "check24",
+    "validation952",
+    "train-only2",
+    "legacy_r1",
+    "identity_r1",
+    "identity_r2",
+    "legacy_r2",
+    "legacy_r3",
+    "identity_r3",
+    "independent_report",
+    "GT-free_prediction"
+  ],
+  "no_long_training": true,
+  "no_final_test": true,
+  "private_smoke_checkpoint": "runs/identity_foundation_v1/accepted_train_smoke_final/smoke.pt",
+  "smoke_checkpoint_sha256": "ddd47fa8cd84af94f8bf96c873cd827685b1f0659d6999d37e86f4e1a82513e7",
+  "git_transport": "Identical server Git objects relayed via a local bare clone using existing local proxy and keychain credential; server origin/global proxy unchanged"
+}

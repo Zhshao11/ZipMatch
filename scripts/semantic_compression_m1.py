@@ -15,6 +15,7 @@ from sglm.m1.compression import CompressionConfig,LocalCompressor
 from sglm.m1.pipeline import ModuleOneConfig,ModuleOneMatcher
 from sglm.m1.losses import (bilateral_class_ce,paired_js,embedding_contrast,batch_occupancy_regularizer,embedding_variance_regularizer)
 from sglm.m1.diagnostics import semantic_statistics,spatial_shuffle_within_cells
+from sglm.m1.training_contract import PairSupport
 from sglm.identity import OriginalFeatureReference
 from sglm.representation_matching import correlate_representations,associate_representatives
 from sglm.experiment_io import require_exclusive_gpu
@@ -83,7 +84,8 @@ def semantic_train_smoke(p,a):
         optimizer.zero_grad(set_to_none=True)
         optical=model.forward_single('optical',x,grid,valid);sar=model.forward_single('sar',y,grid,valid)
         supervised=bilateral_class_ce(optical,sar,labels,labels,optical.valid_mask,sar.valid_mask)
-        js=paired_js(optical,sar,pairs,reliable)
+        support=PairSupport.synthetic_fixture(optical,sar,pairs,reliable,case_id='explicit_synthetic_smoke_pairs_only')
+        js=paired_js(optical,sar,pairs,reliable,support=support)
         contrast=embedding_contrast(optical,sar,pairs,reliable,negatives,negative_mask)
         occupancy=batch_occupancy_regularizer(optical);variance=embedding_variance_regularizer(sar)
         # Fixture weights only, NOT a formal training recommendation.

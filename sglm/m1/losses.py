@@ -4,6 +4,7 @@ import math
 import torch
 import torch.nn.functional as F
 from .semantic import SemanticOutput,js_divergence
+from .training_contract import PairSupport
 
 
 @dataclass
@@ -63,17 +64,35 @@ def _paired(optical,sar,pairs,pair_supervision_mask):
     return bi,oi,si,active
 
 
-def paired_js(optical,sar,pairs,pair_supervision_mask):
+def paired_js(optical,sar,pairs,pair_supervision_mask,*,support:PairSupport|None=None):
     bi,oi,si,active=_paired(optical,sar,pairs,pair_supervision_mask)
+    if bool(pair_supervision_mask.any()):
+        if support is None:raise ValueError('Enabled paired JS requires declared channel alignment and reliable pair-support provenance')
+        support.validate(optical,sar,pairs,pair_supervision_mask)
     n=int(active.sum())
-    if not n:return LossResult(_zero(optical,sar),0,dict(skipped='no_reliable_available_pairs',requested=int(pair_supervision_mask.sum())))
+    if not n:return LossResult(_zero(optical,sar),0,dict(skipped='no_reliable_available_pairs',requested=int(pair_supervision_mask.sum()),
+        status='disabled_not_validated',distribution='pre_prototype_dropout'))
     # Independently sampled prototype dropout must not become a consistency target.
     op=optical.consistency_probabilities if optical.consistency_probabilities is not None else optical.probabilities
     sp=sar.consistency_probabilities if sar.consistency_probabilities is not None else sar.probabilities
     value=js_divergence(op[bi,oi],sp[bi,si])[active].mean()
     return LossResult(value,n,dict(distance='symmetric_JS_natural_log',requested=int(pair_supervision_mask.sum()),
         distribution='pre_prototype_dropout',
+        support=support.record(),
         caveat='consistency allows constant solutions; reliability supplied externally, not inferred from geometry'))
+
+
+def configured_paired_js(optical,sar,*,enabled=False,pairs=None,pair_supervision_mask=None,support=None):
+    """Default OFF. Do not invent same-coordinate IDs or all-one reliability masks."""
+    if type(enabled)!=bool:raise ValueError('JS enable flag must be explicit boolean')
+    if not enabled:
+        if pairs is not None or pair_supervision_mask is not None or support is not None:
+            raise ValueError('Disabled JS accepts no latent pair data; explicitly enable with verified support')
+        optical.validate();sar.validate()
+        return LossResult(_zero(optical,sar),0,dict(status='disabled_not_validated',distribution='pre_prototype_dropout'))
+    if pairs is None or pair_supervision_mask is None or support is None:
+        raise ValueError('Enabled JS needs explicit member pairs, reliable mask and evidence')
+    return paired_js(optical,sar,pairs,pair_supervision_mask,support=support)
 
 
 def embedding_contrast(optical,sar,pairs,pair_supervision_mask,negative_sar_ids,negative_mask,temperature=.1):

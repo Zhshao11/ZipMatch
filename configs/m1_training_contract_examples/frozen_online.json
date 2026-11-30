@@ -1,0 +1,31 @@
+{
+  "contract_version": "m1-semantic-prediction-v1",
+  "base_revision": "e367cc9b71a97717d4d7331bb68bbdb1398c29db",
+  "source_mode": "frozen_online",
+  "semantic_space": null,
+  "source_artifact": null,
+  "compression_selection": "hard_rules",
+  "fidelity_role": "offline_metric",
+  "cell_hw": [
+    4,
+    4
+  ],
+  "representative_budgets": [
+    256,
+    128
+  ],
+  "researcher_approved": false,
+  "example_only": true,
+  "pair_js": {
+    "enabled": false,
+    "status": "not_validated",
+    "distribution": "pre_dropout",
+    "reliable_support_required": true,
+    "support_manifest": null
+  },
+  "losses": [],
+  "supervision": null,
+  "training_entry_enabled": false,
+  "note": "Review-only choice, not selected. Source/weights/labels absent; no training authorization.",
+  "available_options": "explicitly loaded model frozen+eval, no parameters trained; audited weights/applicability still missing"
+}

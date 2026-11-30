@@ -19,6 +19,13 @@ from sglm.m1.losses import (masked_class_ce,bilateral_class_ce,paired_js,embeddi
 from sglm.m1.compression import CompressionConfig,LocalCompressor
 from sglm.m1.pipeline import ModuleOneConfig,ModuleOneMatcher
 from sglm.m1.diagnostics import semantic_statistics,spatial_shuffle_within_cells,offline_support_recall
+from sglm.m1.training_contract import PairSupport
+
+
+def fixture_paired_js(optical,sar,pairs,mask):
+    """Explicit synthetic test evidence, never a real-data reliability decision."""
+    support=PairSupport.synthetic_fixture(optical,sar,pairs,mask,case_id='test_semantic_compression_m1/reliable_pair_fixture') if bool(mask.any()) else None
+    return paired_js(optical,sar,pairs,mask,support=support)
 
 
 def space(mode='synthetic_test',k=2):
@@ -218,13 +225,13 @@ def test_reliable_pair_mask_is_explicit_and_js_allows_constant_solution():
     grid,mask,_=fixture(h=1,w=3);o=semantics(grid,mask)
     s=semantics(grid,mask,torch.tensor([[[0,1,0]]]))
     pairs=torch.tensor([[[0,0],[1,1],[2,2]]]);reliable=torch.tensor([[True,False,True]])
-    js=paired_js(o,s,pairs,reliable);assert js.count==2 and js.value==0
-    assert paired_js(o,s,pairs,torch.ones_like(reliable)).value>0
-    assert paired_js(o,o,pairs,torch.ones_like(reliable)).value==0
+    js=fixture_paired_js(o,s,pairs,reliable);assert js.count==2 and js.value==0
+    assert fixture_paired_js(o,s,pairs,torch.ones_like(reliable)).value>0
+    assert fixture_paired_js(o,o,pairs,torch.ones_like(reliable)).value==0
     p,x,g,v=provider_fixture();out=p.forward_single('optical',x,g,v)
     ids=torch.arange(15);pair=torch.stack([ids,ids],-1)[None]
-    empty=paired_js(out,out,pair,torch.zeros(1,15,dtype=torch.bool));assert empty.count==0;empty.value.backward()
-    with pytest.raises(ValueError):paired_js(o,s,torch.tensor([[[0,3]]]),torch.ones(1,1,dtype=torch.bool))
+    empty=fixture_paired_js(out,out,pair,torch.zeros(1,15,dtype=torch.bool));assert empty.count==0;empty.value.backward()
+    with pytest.raises(ValueError):fixture_paired_js(o,s,torch.tensor([[[0,3]]]),torch.ones(1,1,dtype=torch.bool))
 
 
 def test_explicit_contrast_negatives_and_optional_batch_regularizers():

@@ -1,0 +1,36 @@
+{
+  "protocol": "M1-training-readiness-audit-only",
+  "base_revision": "e367cc9b71a97717d4d7331bb68bbdb1398c29db",
+  "m1_config": "configs/m1_contract_fixes_smoke.json",
+  "seed": 20261130,
+  "train_indices": [
+    0
+  ],
+  "preprocessing_id": "original_uint8/float32_div255/native256/no_geometry/no_teacher/audit-v1",
+  "audit_only": true,
+  "optimizer": null,
+  "training_steps": 0,
+  "loss_recipe": null,
+  "protected_source_sha256": {
+    "sglm/m1/__init__.py": "cb89bbe258877b98b3c98722b7d22c80e389e57cccd4be4dca16206bcb2ca2c4",
+    "sglm/m1/compression.py": "f9f0fcbd8dd40220bd2134bc18e4afa545bd0c56efc30e2bbe9ebc0a5fa96be2",
+    "sglm/m1/diagnostics.py": "9e762edb2705e2729d4ec53b7b80aa39d3cc0d3b14a5b60a7261774b1266f6f5",
+    "sglm/m1/grid.py": "175b54e48bfcc334e9aaf133688bdcefcf4af527ea2dc7e2d858a3080bb0b4c7",
+    "sglm/m1/pipeline.py": "1f92501e7041594d0fc01a1f9810ae1afeabb40bb7d1821310bb4ce496b122af",
+    "sglm/m1/semantic.py": "513a06e7e7ae201eff5bc3d10c260d8c89208d2187ae7965e13269caffc5a7a7",
+    "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+    "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/t03/data.py": "6fa15ce48d3c981c2efc80ed836b3ff79fb405b0eef7a2d13e18aff044bb8e47",
+    "configs/m1_contract_fixes_smoke.json": "986d5b2727bc4fee5a7c3f277b369e0b6829229f84f0e15c3ab8556dc456334c"
+  },
+  "expected_stop": "Formal semantic source/channel/supervision recipe not selected; offline fidelity has no gradient requirement. JS disabled/not validated.",
+  "semantic_contract": "configs/m1_training_contract.json",
+  "reviewed_source_sha256": {
+    "sglm/m1/losses.py": "66428ae99091b26dcdfde9297237deec202aa84fbeb329d6d72c62897ba8b114",
+    "sglm/m1/training_contract.py": "04f8d124d3f569c8d61238449b1840a998a2d7ac742021aab382c391d9ad442e",
+    "configs/m1_training_contract.json": "ca88cfaf32885946aadc9d241793acf556159c37038148112d444efe93ebbbe5"
+  }
+}

@@ -1,7 +1,7 @@
-"""Training gate for c4dca1c: audit only, NEVER creates an optimizer or trains.
+"""Loss-role review: audit only, NEVER creates an optimizer or trains.
 
-Exit 2 means the requested training prerequisites are absent. Diagnostic fidelity
-is not introduced as an optimization loss. No semantic labels/reliable masks are
+Exit 2 means the formal semantic recipe is still unselected. Offline fidelity
+has no gradient requirement. No semantic labels/reliable masks are
 fabricated from registration GT. Existing regularizers are dependency probes only.
 """
 import os
@@ -14,7 +14,8 @@ import torch.nn.functional as F
 from sglm.m1.semantic import DualBranchProvider,SemanticSpace,ImageBinding,image_content_hashes
 from sglm.m1.pipeline import ModuleOneConfig,ModuleOneMatcher
 from sglm.m1.compression import CompressionConfig
-from sglm.m1.losses import paired_js,batch_occupancy_regularizer,embedding_variance_regularizer
+from sglm.m1.losses import configured_paired_js,batch_occupancy_regularizer,embedding_variance_regularizer
+from sglm.m1.training_contract import GradientObservation,audit_gradient_roles,validate_contract
 from sglm.t03.data import FullAffinePairs256
 from sglm.identity_supervision import require_native_identity
 
@@ -47,7 +48,7 @@ def quantiles(values):
 def gradient_probe(value,named_parameters):
     if not value.requires_grad:
         return dict(loss_value=float(value.detach()),requires_grad=False,has_path_to_semantic_parameters=False,
-            gradients=None,reason='output has no autograd graph; backward cannot train semantic parameters')
+            gradients=None,reason='no autograd graph; allowed for an offline metric, not evidence of training failure')
     grads=torch.autograd.grad(value,[p for _,p in named_parameters],retain_graph=True,allow_unused=True)
     stats={}
     for (name,p),g in zip(named_parameters,grads):
@@ -106,12 +107,16 @@ def partition_diagnostics(result,semantic,b):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--output',required=True)
-    ap.add_argument('--config',default='configs/m1_training_preflight.json');ap.add_argument('--device',default='cpu')
+    ap.add_argument('--config',default='configs/m1_loss_role_audit.json');ap.add_argument('--device',default='cpu')
     a=ap.parse_args();out=Path(a.output);out.mkdir(parents=True,exist_ok=False)
     cfg=json.loads(Path(a.config).read_text());baseline=cfg['base_revision']
     for file,digest in cfg['protected_source_sha256'].items():
         if sha(file)!=digest or Path(file).read_bytes()!=subprocess.check_output(['git','show',baseline+':'+file]):
             raise ValueError('Audit source/base contract differs: '+file)
+    for file,digest in cfg['reviewed_source_sha256'].items():
+        if sha(file)!=digest:raise ValueError('Reviewed contract source differs: '+file)
+    selected_contract=json.loads(Path(cfg['semantic_contract']).read_text())
+    contract_status=validate_contract(selected_contract)
     original=json.loads(Path(cfg['m1_config']).read_text());root=Path(original['source_root'])
     assert original['formal_semantic_mode'] is None and original['compression']['cell_hw']==[4,4]
     for name in ['checkpoint','training_plan']:assert sha(root/original[name])==original[name+'_sha256']
@@ -147,15 +152,18 @@ def main():
             fidelity_values.append((1-F.cosine_similarity(f[b,ids].float(),rep.representative_features[b,owners].float(),dim=-1)).mean())
     fidelity_metric=torch.stack(fidelity_values).mean()
     fidelity_probe=gradient_probe(fidelity_metric,trainable)
-    ids=torch.arange(optical_sem.probabilities.shape[1],device=optical.device)[None].expand(len(samples),-1)
-    # Placeholders are explicitly inactive. No real reliable-pair source was supplied.
-    pairs=torch.stack([ids,ids],-1);reliable=torch.zeros_like(ids,dtype=torch.bool)
-    pair=paired_js(optical_sem,sar_sem,pairs,reliable)
+    # Disabled: do not construct same-coordinate placeholders or a reliability mask.
+    pair=configured_paired_js(optical_sem,sar_sem,enabled=False)
     probes=dict(representative_fidelity=dict(purpose='diagnostic cosine, NOT a new optimized objective',**fidelity_probe),
         semantic_supervision=dict(status='not_computable',reason='no chosen mode/labels/mapped M1 teacher supervision'),
         paired_js=dict(effective_count=pair.count,reliability_ratio=0.,statistics=pair.statistics,**gradient_probe(pair.value,trainable)))
     for name,fn,sem in [('optional_batch_occupancy',batch_occupancy_regularizer,optical_sem),('optional_embedding_variance',embedding_variance_regularizer,sar_sem)]:
         loss=fn(sem);probes[name]=dict(purpose='existing component dependency check only; not selected for training',effective_count=loss.count,**gradient_probe(loss.value,trainable))
+    role_audit=audit_gradient_roles(model,[
+        GradientObservation('representative_fidelity','offline_metric',fidelity_metric),
+        GradientObservation('semantic_supervision','disabled',None),
+        GradientObservation('paired_js','disabled',None)])
+    assert role_audit['audit_passed']
     # These calls must go through public protected routes. No direct local-head call.
     protected={}
     for name,fn in [('nonidentity_localize',lambda:model.localize(output,model.associate(output,0))),
@@ -178,10 +186,9 @@ def main():
             records.append(record)
     assert all(r['spatial_cell_count']==64 and r['member_limit']==16 for r in records)
     shapes={k:list(output[k].shape) for k in ['optical_coarse','sar_coarse','optical_fine','sar_fine','optical_descriptors','sar_descriptors','coarse_correlation']}
-    blockers=['NO_GRADIENT_FROM_REPRESENTATIVE_FIDELITY_TO_SEMANTIC_PARAMETERS',
-        'NO_AUDITED_REPRESENTATIVE_TRAINING_OBJECTIVE','FORMAL_SEMANTIC_MODE_UNDECIDED',
-        'M1_SEMANTIC_SUPERVISION_AND_RELIABLE_PAIR_MASK_NOT_PROVIDED']
-    audit=dict(gate_passed=False,expected_stop=True,blockers=blockers,shapes=shapes,
+    blockers=contract_status['missing']
+    audit=dict(gate_passed=False,gradient_role_audit_passed=True,role_audit=role_audit,
+        contract_status=contract_status,expected_stop=True,blockers=blockers,shapes=shapes,
         representative_shapes=[list(r.representation.representative_features.shape) for r in results],
         parameters=dict(trainable_count=sum(p.numel() for _,p in trainable),frozen_count=sum(p.numel() for _,p in frozen),
             trainable=[dict(name=n,shape=list(p.shape),numel=p.numel()) for n,p in trainable],
@@ -191,7 +198,7 @@ def main():
         semantic_requires_grad=[s.probabilities.requires_grad for s in [optical_sem,sar_sem]],
         parameters_changed=[],max_parameter_update=0.,optimizer_created=False,optimization_steps=0,
         matching_buffers_unchanged=True,protected_gradients_present=False,all_parameter_hashes_unchanged=True,
-        parameter_update_but_output_unchanged=dict(status='not_tested',reason='no parameter update is allowed after failed pretraining gate'),
+        parameter_update_but_output_unchanged=dict(status='not_tested',reason='no parameter update in contract-only review'),
         implicit_cache_reuse=False,provider_type='shared learnable provider, modality-private heads; no precomputed cache',
         formal_semantic_mode=None,ground_truth_used_for_compression=False,training_or_val_comparison=False,
         performance=dict(single_audit_batch_wall_ms=elapsed,formal_timing=False,warmup=0,repeats=1,
@@ -205,7 +212,7 @@ def main():
     columns=['pair_id','modality','input_sha256','semantic_available_ratio','pair_supervision_ratio','representatives','spatial_cell_count','member_limit','empty_groups','truncated_groups','invalid_groups','coverage_ratio','csr_length','representative_variance','all_representatives_identical']
     with (out/'per_sample.csv').open('x',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=columns,extrasaction='ignore');writer.writeheader();writer.writerows(records)
-    print(json.dumps(dict(gate_passed=False,blockers=blockers,representative_requires_grad=audit['representative_requires_grad'],
+    print(json.dumps(dict(gate_passed=False,gradient_role_audit_passed=True,blockers=blockers,representative_requires_grad=audit['representative_requires_grad'],
         semantic_requires_grad=audit['semantic_requires_grad'],parameters_changed=0,optimization_steps=0,shapes=shapes),indent=2),flush=True)
     raise SystemExit(2)
 

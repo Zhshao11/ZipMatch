@@ -9,7 +9,7 @@ from sglm.m1.losses import paired_js
 from sglm.m1.pipeline import ModuleOneMatcher,ModuleOneConfig
 from sglm.m1.compression import CompressionConfig,LocalCompressor
 from sglm.t02.data import load_t02_config
-from test_semantic_compression_m1 import fixture,semantics,space,provider_fixture,assert_partition
+from test_semantic_compression_m1 import fixture,semantics,space,provider_fixture,assert_partition,fixture_paired_js
 
 
 def test_default_cells_are_64_cells_of_16_members_and_normalization_changes():
@@ -52,7 +52,7 @@ def test_different_dropout_masks_same_embeddings_have_zero_clean_pair_js():
     from sglm.m1.semantic import js_divergence
     assert torch.allclose(js_divergence(optical.probabilities,sar.probabilities),torch.full((1,15),math.log(2)),atol=1e-7,rtol=0)
     ids=torch.arange(15);pairs=torch.stack([ids,ids],-1)[None]
-    loss=paired_js(optical,sar,pairs,torch.ones(1,15,dtype=torch.bool))
+    loss=fixture_paired_js(optical,sar,pairs,torch.ones(1,15,dtype=torch.bool))
     assert loss.count==15 and loss.value==0 and loss.statistics['distribution']=='pre_prototype_dropout'
     loss.value.backward()
     assert p.prototype_bank.prototypes.grad is not None and torch.isfinite(p.prototype_bank.prototypes.grad).all()
@@ -61,7 +61,7 @@ def test_different_dropout_masks_same_embeddings_have_zero_clean_pair_js():
     p.zero_grad(set_to_none=True)
     with patch('torch.rand',return_value=torch.tensor([.9,.1])):different_o=p.forward_single('optical',x,g,v)
     with patch('torch.rand',return_value=torch.tensor([.1,.9])):different_s=p.forward_single('sar',x+torch.randn_like(x),g,v)
-    different_loss=paired_js(different_o,different_s,pairs,torch.ones(1,15,dtype=torch.bool))
+    different_loss=fixture_paired_js(different_o,different_s,pairs,torch.ones(1,15,dtype=torch.bool))
     assert torch.equal(different_loss.value,js_divergence(different_o.consistency_probabilities,different_s.consistency_probabilities).mean())
     different_loss.value.backward()
     assert p.prototype_bank.prototypes.grad.norm()>0

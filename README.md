@@ -1,5 +1,9 @@
 # Semantically Guided Lightweight Matching
 
+## M1训练契约与损失角色
+
+[当前训练契约](docs/M1_TRAINING_CONTRACT_zh.md)固定“语义预测训练→硬规则压缩→离线保真验收”。保真无梯度是正常属性，不再作为审计失败；可学习压缩选择未实现。正式语义来源/通道/监督配方未定，配置 `configs/m1_training_contract.json` 保持禁止训练；JS默认关闭、尚未验证，启用必须提交可靠对应证据和clean分布。仅推理来源/待选训练来源的示例单列，旧停止报告作为历史保留。
+
 ## 模块一契约修正（2026-11-30）
 
 当前默认恢复4×4空间单元（32×32粗格上64单元、每组最多16成员），配对JS使用dropout前分布，预计算语义必须绑定样本/模态/预处理及可选内容哈希。新配置 `configs/m1_contract_fixes_smoke.json`，新结果 `reports/m1_contract_fixes/`；旧8×8配置/结果保留，与新配置不等价。详见[接口文档](docs/SEMANTIC_COMPRESSION_M1_zh.md)。

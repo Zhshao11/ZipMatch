@@ -1,0 +1,160 @@
+{
+  "passed": true,
+  "contract": {
+    "contract_valid": true,
+    "source_mode": "unselected",
+    "execution_kind": "unselected",
+    "offline_fidelity_requires_gradient": false,
+    "learnable_compression_selection_implemented": false,
+    "semantic_training_ready": false,
+    "pair_js_status": "disabled_not_validated",
+    "missing": [
+      "FORMAL_SEMANTIC_SOURCE_MODE_UNSELECTED",
+      "CHANNEL_MEANING_AND_SPACE_UNSELECTED"
+    ],
+    "production_training_allowed": false,
+    "note": "No operational formal trainer in this contract-only turn; readiness does not start training"
+  },
+  "training_entry_guard": {
+    "rejected": true,
+    "message": "Semantic training prohibited: FORMAL_SEMANTIC_SOURCE_MODE_UNSELECTED; CHANNEL_MEANING_AND_SPACE_UNSELECTED"
+  },
+  "examples": {
+    "frozen_online.json": {
+      "contract_valid": true,
+      "source_mode": "frozen_online",
+      "execution_kind": "inference_and_offline_only",
+      "offline_fidelity_requires_gradient": false,
+      "learnable_compression_selection_implemented": false,
+      "semantic_training_ready": false,
+      "pair_js_status": "disabled_not_validated",
+      "missing": [
+        "CHANNEL_MEANING_AND_SPACE_UNSELECTED",
+        "VERSIONED_SOURCE_ARTIFACT_AND_MODALITY_MAPPING_MISSING",
+        "CONFIGURATION_IS_REVIEW_EXAMPLE_ONLY"
+      ],
+      "production_training_allowed": false,
+      "note": "No operational formal trainer in this contract-only turn; readiness does not start training"
+    },
+    "precomputed.json": {
+      "contract_valid": true,
+      "source_mode": "precomputed",
+      "execution_kind": "inference_and_offline_only",
+      "offline_fidelity_requires_gradient": false,
+      "learnable_compression_selection_implemented": false,
+      "semantic_training_ready": false,
+      "pair_js_status": "disabled_not_validated",
+      "missing": [
+        "CHANNEL_MEANING_AND_SPACE_UNSELECTED",
+        "VERSIONED_SOURCE_ARTIFACT_AND_MODALITY_MAPPING_MISSING",
+        "CONFIGURATION_IS_REVIEW_EXAMPLE_ONLY"
+      ],
+      "production_training_allowed": false,
+      "note": "No operational formal trainer in this contract-only turn; readiness does not start training"
+    },
+    "trainable_head.json": {
+      "contract_valid": true,
+      "source_mode": "trainable_head",
+      "execution_kind": "semantic_prediction_training",
+      "offline_fidelity_requires_gradient": false,
+      "learnable_compression_selection_implemented": false,
+      "semantic_training_ready": false,
+      "pair_js_status": "disabled_not_validated",
+      "missing": [
+        "CHANNEL_MEANING_AND_SPACE_UNSELECTED",
+        "PRIMARY_SEMANTIC_SUPERVISION_OR_APPROVED_OBJECTIVE_MISSING",
+        "CONFIGURATION_IS_REVIEW_EXAMPLE_ONLY",
+        "SEMANTIC_RECIPE_NOT_APPROVED"
+      ],
+      "production_training_allowed": false,
+      "note": "No operational formal trainer in this contract-only turn; readiness does not start training"
+    }
+  },
+  "hard_path_regression": [
+    {
+      "path": "identity",
+      "representative_shapes": [
+        [
+          1,
+          1024,
+          32
+        ],
+        [
+          1,
+          1024,
+          32
+        ]
+      ],
+      "csr_features_anchors_correlations_ids_exact": true,
+      "localize": "identity_public_localize_exact"
+    },
+    {
+      "path": "uniform",
+      "representative_shapes": [
+        [
+          1,
+          256,
+          32
+        ],
+        [
+          1,
+          128,
+          32
+        ]
+      ],
+      "csr_features_anchors_correlations_ids_exact": true,
+      "localize": "nonidentity_rejected_by_both"
+    },
+    {
+      "path": "structure",
+      "representative_shapes": [
+        [
+          1,
+          256,
+          32
+        ],
+        [
+          1,
+          128,
+          32
+        ]
+      ],
+      "csr_features_anchors_correlations_ids_exact": true,
+      "localize": "nonidentity_rejected_by_both"
+    },
+    {
+      "path": "semantic",
+      "representative_shapes": [
+        [
+          1,
+          256,
+          32
+        ],
+        [
+          1,
+          128,
+          32
+        ]
+      ],
+      "csr_features_anchors_correlations_ids_exact": true,
+      "localize": "nonidentity_rejected_by_both"
+    }
+  ],
+  "comparison_atol": 0,
+  "comparison_rtol": 0,
+  "protected_source_sha256": {
+    "sglm/m1/compression.py": "f9f0fcbd8dd40220bd2134bc18e4afa545bd0c56efc30e2bbe9ebc0a5fa96be2",
+    "sglm/m1/pipeline.py": "1f92501e7041594d0fc01a1f9810ae1afeabb40bb7d1821310bb4ce496b122af",
+    "sglm/m1/semantic.py": "513a06e7e7ae201eff5bc3d10c260d8c89208d2187ae7965e13269caffc5a7a7",
+    "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+    "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb"
+  },
+  "optimizer_created": false,
+  "optimization_steps": 0,
+  "real_semantics_claimed": false,
+  "frozen_revision": "e367cc9b71a97717d4d7331bb68bbdb1398c29db",
+  "current_revision": "a1309ad2d705e060f839ee8733afb9a6c3bf8a77"
+}

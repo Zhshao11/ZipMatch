@@ -1,0 +1,17 @@
+{
+  "reports/m1_training_contract/M1_TRAINING_CONTRACT_zh.md": "a7137ab88a8932f53e6b3386168e3aa43d859e79975709e384ecf0135f734439",
+  "reports/m1_training_contract/contract_check/contract_check.json": "2fa484bfac31ed864c1423f87d3de8781dd5a3e84048bf77ca3aa14bf814d1ea",
+  "reports/m1_training_contract/execution_manifest.json": "0c58a02700bab6df4ee020fcb95aa2014220f0895242b3c8efdddd6fecc8066b",
+  "reports/m1_training_contract/loss_role_audit/gradient_audit.json": "da6cda3d5f0c79f583ff584d9f6f79c7a2b03dfc25e71cd6cc3cd1638e41349c",
+  "reports/m1_training_contract/loss_role_audit/per_sample.csv": "652180b85108e0566908cf29da5d83d6e38ec4b50537fa34a202251575ccb988",
+  "reports/m1_training_contract/loss_role_audit/per_sample.json": "ef6ab0cbf33fd38015709cbfd0f29ae66479e7341694e92fbd931e85935aa962",
+  "reports/m1_training_contract/m1_loss_role_audit.json": "550958794d3129090d698621e939229ff9bb55734f8cddbc8930e658c4bbe80a",
+  "reports/m1_training_contract/m1_training_contract.json": "ca88cfaf32885946aadc9d241793acf556159c37038148112d444efe93ebbbe5",
+  "reports/m1_training_contract/m1_training_contract_examples/frozen_online.json": "4771a432d6a2584290b9c63d67a5b5b52f3fcbc0e628221472ec9bc75b911444",
+  "reports/m1_training_contract/m1_training_contract_examples/precomputed.json": "3b164aca1a3c55586c6ac3857a42ec1c3645f926db2bfbb502583a59c8079ca6",
+  "reports/m1_training_contract/m1_training_contract_examples/trainable_head.json": "e6c8e394cf1d929b5f8f5584c20f03242f224eb4380e85c99ca0c09bd407a018",
+  "reports/m1_training_contract/report.md": "6658e30947ec48802f67b8dba2b6acf66bcefa4c9f06a9ef9adcd61d6a296e75",
+  "reports/m1_training_contract/summary.json": "bd576c09c370e002a7dad8fe1f8a036fbbabc9eb2f4cb470f8714ff657320178",
+  "reports/m1_training_contract/tests.txt": "c8abf023c920c73d6031eb70882a1750549a47725273dbc276664463236ff7fc",
+  "reports/m1_training_contract/tests.xml": "ca19b15737c9bf1bc8c0128fbff2a432aa207ba9167c9416c3b5ed34b33d43e0"
+}

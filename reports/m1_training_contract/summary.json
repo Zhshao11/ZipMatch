@@ -1,0 +1,43 @@
+{
+  "code_revision": "a1309ad2d705e060f839ee8733afb9a6c3bf8a77",
+  "base_revision": "e367cc9b71a97717d4d7331bb68bbdb1398c29db",
+  "contract_checks_passed": true,
+  "gradient_role_audit_passed": true,
+  "semantic_training_ready": false,
+  "training_blockers": [
+    "FORMAL_SEMANTIC_SOURCE_MODE_UNSELECTED",
+    "CHANNEL_MEANING_AND_SPACE_UNSELECTED"
+  ],
+  "JS": "disabled_not_validated",
+  "offline_fidelity_requires_gradient": false,
+  "learnable_compression_selection_implemented": false,
+  "optimization_steps": 0,
+  "tests": {
+    "passed": 279,
+    "skipped": 1,
+    "failed": 0
+  },
+  "hard_path_exact_modes": [
+    "identity",
+    "uniform",
+    "structure",
+    "semantic"
+  ],
+  "comparison_atol": 0,
+  "comparison_rtol": 0,
+  "protected_source_sha256": {
+    "sglm/m1/compression.py": "f9f0fcbd8dd40220bd2134bc18e4afa545bd0c56efc30e2bbe9ebc0a5fa96be2",
+    "sglm/m1/pipeline.py": "1f92501e7041594d0fc01a1f9810ae1afeabb40bb7d1821310bb4ce496b122af",
+    "sglm/m1/semantic.py": "513a06e7e7ae201eff5bc3d10c260d8c89208d2187ae7965e13269caffc5a7a7",
+    "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+    "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb"
+  },
+  "unselected_choices": [
+    "frozen_online.json",
+    "precomputed.json",
+    "trainable_head.json"
+  ]
+}

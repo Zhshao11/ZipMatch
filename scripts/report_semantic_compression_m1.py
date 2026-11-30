@@ -90,6 +90,15 @@ def main():
         for path in ['identity','uniform','structure','semantic']:
             s=costs[source+'_'+path];shape='1024×1024' if path=='identity' else '256×128'
             lines.append(f"| {source} | {path} | {s['median_ms']:.4f} | {s['p90_ms']:.4f} | {s['peak_allocated_MiB']:.4f} | {shape} |")
+    lines.extend(['','另一次带同步的semantic路径阶段剖析如下（对两幅图像对分别计算两侧合计后取中位；仅诊断，不相加作为上述总时延）：','',
+        '| 来源 | 语义提取/lookup ms | CPU分组 ms | CSR ms | 聚合 ms | 相关 ms | 解码 ms |',
+        '| --- | ---: | ---: | ---: | ---: | ---: | ---: |'])
+    for source in ['precomputed','online']:
+        artifact=read(out/f'{source}_semantic/diagnostic.json');profiles=[e['profile'] for e in artifact['examples']]
+        sem=float(np.median([p['optical_semantic_ms']+p['sar_semantic_ms'] for p in profiles]))
+        substages={key:float(np.median([sum(p[side+'_compressor_substages'][key] for side in ['optical','sar']) for p in profiles])) for key in ['grouping_cpu','csr_construction','aggregation']}
+        corr=float(np.median([p['correlate_ms'] for p in profiles]));decode=float(np.median([p['decode_ms'] for p in profiles]))
+        lines.append(f"| {source} | {sem:.4f} | {substages['grouping_cpu']:.4f} | {substages['csr_construction']:.4f} | {substages['aggregation']:.4f} | {corr:.4f} | {decode:.4f} |")
     lines.extend([
         '',
         'precomputed：缓存原匹配特征+按需预计算合成概率 -> 压缩/关联/解码，排除骨干/语义提取；online：CPU原uint8 -> 归一化/H2D/冻结骨干 -> 仅semantic路径运行随机双头 -> 压缩/关联/解码。identity/uniform/structure未偷偷运行语义。每路径/来源各新进程，原训练清单前2对，原始无扰动SAR、真实范围默认valid，记录文件SHA，不用GT生成mask。', '',

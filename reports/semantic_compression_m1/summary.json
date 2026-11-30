@@ -1,0 +1,229 @@
+{
+  "passed": true,
+  "date": "2026-11-30",
+  "code_revision": "c6847ec84d2e748c7b5d34c9eb53c00c5f77e7d1",
+  "base_revision": "3a950243ace39094b974302693f55442ed1e3c90",
+  "tests": {
+    "total": 242,
+    "passed": 241,
+    "skipped": 1,
+    "failed": 0
+  },
+  "regression": {
+    "frozen_v2_pairs": 24,
+    "predictions_ids_matrices_metrics_exact": true,
+    "tolerance": 0
+  },
+  "parameter_counts": {
+    "total": 10552,
+    "optical": 5268,
+    "sar": 5268,
+    "shared_prototype_bank": 16
+  },
+  "synthetic_gradient_steps": 3,
+  "synthetic_losses": [
+    5.417994499206543,
+    3.920274496078491,
+    2.9706661701202393
+  ],
+  "costs": {
+    "precomputed_identity": {
+      "path": "identity",
+      "source": "precomputed",
+      "measurements": 6,
+      "images": 2,
+      "median_ms": 1.789367524906993,
+      "p90_ms": 2.7047480107285082,
+      "peak_allocated_MiB": 56.22802734375,
+      "semantic_parameter_counts": {
+        "total": 0,
+        "optical": 0,
+        "sar": 0,
+        "shared_prototype_bank": 0
+      },
+      "semantic_modules_executed": false,
+      "boundary": "cached matching features + precomputed synthetic probabilities when semantic path -> compression -> association/decode; excludes backbone/semantic extraction",
+      "memory_scope": "resident frozen matcher + cached original features/inputs/optional semantic probabilities + active workspaces; fresh process per path/source, warmup then peak reset",
+      "implementation": "CPU float64 heap grouping + device aggregation; explicit CUDA->CPU synchronization; FP32 model/association",
+      "stage_profile": "separate synchronized diagnostic call, not additive stage medians; cached/profile boundaries differ from online total",
+      "evidence": "implementation overhead only, random/synthetic semantics; no semantic quality, SR or end-to-end registration speed claim"
+    },
+    "precomputed_uniform": {
+      "path": "uniform",
+      "source": "precomputed",
+      "measurements": 6,
+      "images": 2,
+      "median_ms": 9.523738524876535,
+      "p90_ms": 13.997839530929923,
+      "peak_allocated_MiB": 36.8564453125,
+      "semantic_parameter_counts": {
+        "total": 0,
+        "optical": 0,
+        "sar": 0,
+        "shared_prototype_bank": 0
+      },
+      "semantic_modules_executed": false,
+      "boundary": "cached matching features + precomputed synthetic probabilities when semantic path -> compression -> association/decode; excludes backbone/semantic extraction",
+      "memory_scope": "resident frozen matcher + cached original features/inputs/optional semantic probabilities + active workspaces; fresh process per path/source, warmup then peak reset",
+      "implementation": "CPU float64 heap grouping + device aggregation; explicit CUDA->CPU synchronization; FP32 model/association",
+      "stage_profile": "separate synchronized diagnostic call, not additive stage medians; cached/profile boundaries differ from online total",
+      "evidence": "implementation overhead only, random/synthetic semantics; no semantic quality, SR or end-to-end registration speed claim"
+    },
+    "precomputed_structure": {
+      "path": "structure",
+      "source": "precomputed",
+      "measurements": 6,
+      "images": 2,
+      "median_ms": 92.41317195119336,
+      "p90_ms": 93.68808497674763,
+      "peak_allocated_MiB": 36.8564453125,
+      "semantic_parameter_counts": {
+        "total": 0,
+        "optical": 0,
+        "sar": 0,
+        "shared_prototype_bank": 0
+      },
+      "semantic_modules_executed": false,
+      "boundary": "cached matching features + precomputed synthetic probabilities when semantic path -> compression -> association/decode; excludes backbone/semantic extraction",
+      "memory_scope": "resident frozen matcher + cached original features/inputs/optional semantic probabilities + active workspaces; fresh process per path/source, warmup then peak reset",
+      "implementation": "CPU float64 heap grouping + device aggregation; explicit CUDA->CPU synchronization; FP32 model/association",
+      "stage_profile": "separate synchronized diagnostic call, not additive stage medians; cached/profile boundaries differ from online total",
+      "evidence": "implementation overhead only, random/synthetic semantics; no semantic quality, SR or end-to-end registration speed claim"
+    },
+    "precomputed_semantic": {
+      "path": "semantic",
+      "source": "precomputed",
+      "measurements": 6,
+      "images": 2,
+      "median_ms": 100.77290702611208,
+      "p90_ms": 102.46959998039529,
+      "peak_allocated_MiB": 36.8876953125,
+      "semantic_parameter_counts": {
+        "total": 0,
+        "optical": 0,
+        "sar": 0,
+        "shared_prototype_bank": 0
+      },
+      "semantic_modules_executed": false,
+      "boundary": "cached matching features + precomputed synthetic probabilities when semantic path -> compression -> association/decode; excludes backbone/semantic extraction",
+      "memory_scope": "resident frozen matcher + cached original features/inputs/optional semantic probabilities + active workspaces; fresh process per path/source, warmup then peak reset",
+      "implementation": "CPU float64 heap grouping + device aggregation; explicit CUDA->CPU synchronization; FP32 model/association",
+      "stage_profile": "separate synchronized diagnostic call, not additive stage medians; cached/profile boundaries differ from online total",
+      "evidence": "implementation overhead only, random/synthetic semantics; no semantic quality, SR or end-to-end registration speed claim"
+    },
+    "online_identity": {
+      "path": "identity",
+      "source": "online",
+      "measurements": 6,
+      "images": 2,
+      "median_ms": 6.094824522733688,
+      "p90_ms": 10.32078400021419,
+      "peak_allocated_MiB": 60.11328125,
+      "semantic_parameter_counts": {
+        "total": 0,
+        "optical": 0,
+        "sar": 0,
+        "shared_prototype_bank": 0
+      },
+      "semantic_modules_executed": false,
+      "boundary": "CPU original uint8 -> H2D/backbone -> online random semantic heads when semantic path -> compression -> representative association/decode; no fine/geometry",
+      "memory_scope": "resident frozen matcher + cached original features/inputs/optional semantic probabilities + active workspaces; fresh process per path/source, warmup then peak reset",
+      "implementation": "CPU float64 heap grouping + device aggregation; explicit CUDA->CPU synchronization; FP32 model/association",
+      "stage_profile": "separate synchronized diagnostic call, not additive stage medians; cached/profile boundaries differ from online total",
+      "evidence": "implementation overhead only, random/synthetic semantics; no semantic quality, SR or end-to-end registration speed claim"
+    },
+    "online_uniform": {
+      "path": "uniform",
+      "source": "online",
+      "measurements": 6,
+      "images": 2,
+      "median_ms": 11.758113512769341,
+      "p90_ms": 16.965132497716695,
+      "peak_allocated_MiB": 45.15673828125,
+      "semantic_parameter_counts": {
+        "total": 0,
+        "optical": 0,
+        "sar": 0,
+        "shared_prototype_bank": 0
+      },
+      "semantic_modules_executed": false,
+      "boundary": "CPU original uint8 -> H2D/backbone -> online random semantic heads when semantic path -> compression -> representative association/decode; no fine/geometry",
+      "memory_scope": "resident frozen matcher + cached original features/inputs/optional semantic probabilities + active workspaces; fresh process per path/source, warmup then peak reset",
+      "implementation": "CPU float64 heap grouping + device aggregation; explicit CUDA->CPU synchronization; FP32 model/association",
+      "stage_profile": "separate synchronized diagnostic call, not additive stage medians; cached/profile boundaries differ from online total",
+      "evidence": "implementation overhead only, random/synthetic semantics; no semantic quality, SR or end-to-end registration speed claim"
+    },
+    "online_structure": {
+      "path": "structure",
+      "source": "online",
+      "measurements": 6,
+      "images": 2,
+      "median_ms": 66.00980006624013,
+      "p90_ms": 66.65182643337175,
+      "peak_allocated_MiB": 45.15673828125,
+      "semantic_parameter_counts": {
+        "total": 0,
+        "optical": 0,
+        "sar": 0,
+        "shared_prototype_bank": 0
+      },
+      "semantic_modules_executed": false,
+      "boundary": "CPU original uint8 -> H2D/backbone -> online random semantic heads when semantic path -> compression -> representative association/decode; no fine/geometry",
+      "memory_scope": "resident frozen matcher + cached original features/inputs/optional semantic probabilities + active workspaces; fresh process per path/source, warmup then peak reset",
+      "implementation": "CPU float64 heap grouping + device aggregation; explicit CUDA->CPU synchronization; FP32 model/association",
+      "stage_profile": "separate synchronized diagnostic call, not additive stage medians; cached/profile boundaries differ from online total",
+      "evidence": "implementation overhead only, random/synthetic semantics; no semantic quality, SR or end-to-end registration speed claim"
+    },
+    "online_semantic": {
+      "path": "semantic",
+      "source": "online",
+      "measurements": 6,
+      "images": 2,
+      "median_ms": 111.52070644311607,
+      "p90_ms": 111.76755203632638,
+      "peak_allocated_MiB": 45.20556640625,
+      "semantic_parameter_counts": {
+        "total": 10552,
+        "optical": 5268,
+        "sar": 5268,
+        "shared_prototype_bank": 16
+      },
+      "semantic_modules_executed": true,
+      "boundary": "CPU original uint8 -> H2D/backbone -> online random semantic heads when semantic path -> compression -> representative association/decode; no fine/geometry",
+      "memory_scope": "resident frozen matcher + cached original features/inputs/optional semantic probabilities + active workspaces; fresh process per path/source, warmup then peak reset",
+      "implementation": "CPU float64 heap grouping + device aggregation; explicit CUDA->CPU synchronization; FP32 model/association",
+      "stage_profile": "separate synchronized diagnostic call, not additive stage medians; cached/profile boundaries differ from online total",
+      "evidence": "implementation overhead only, random/synthetic semantics; no semantic quality, SR or end-to-end registration speed claim"
+    }
+  },
+  "formal_semantic_mode": null,
+  "no_new_compressed_SR": true,
+  "no_multimember_localization": true,
+  "no_compressed_matching_training": true,
+  "source_sha256": {
+    "sglm/m1/__init__.py": "cb89bbe258877b98b3c98722b7d22c80e389e57cccd4be4dca16206bcb2ca2c4",
+    "sglm/m1/compression.py": "4b841f49fb6f67edd5e5527e07fc1df0472bcf3262a7b7dfe8740f72442357c0",
+    "sglm/m1/diagnostics.py": "94e5b53df16ee0e122ac69b649dd33fc17ddd0143a7f8363dcbca19bc2540346",
+    "sglm/m1/grid.py": "175b54e48bfcc334e9aaf133688bdcefcf4af527ea2dc7e2d858a3080bb0b4c7",
+    "sglm/m1/losses.py": "e3e955d8eac0a5ac5a8b69ffb53e2382b6343e42ea3724f3d58ee22fe5abf4a5",
+    "sglm/m1/pipeline.py": "0a0913a7608c8b894124293277d3c2380e3932c3b9fcdc89eebdd46a6020c885",
+    "sglm/m1/semantic.py": "99e7b5c452567abc598cd25e4370eb2256e7ec29ccec689adc373951ddb38bbd",
+    "tests/test_semantic_compression_m1.py": "e179dc3eafe47bcce1a98379cae659fb47f147870fe42fb74e4b46340527306a",
+    "scripts/semantic_compression_m1.py": "cbcc55f3934b92911d4a2a5b6f271634cd8aff31d0d293ef0a85dc2d582cbd64",
+    "configs/semantic_compression_m1_smoke.json": "d492cb189706c71ce81aab5aa859bb664d4c862bdad91291834717f0a1c783fe"
+  },
+  "frozen_source_sha256": {
+    "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+    "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+    "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+    "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+    "configs/representation_pipeline_v2.json": "4405c5d1f29ea0056c351b5b608dc96beea6f608f9af39f302aed897069e7995",
+    "scripts/representation_pipeline_v2.py": "94ff5cbfe962b35bc85f9ea13e704b889993bc1ff17730e752b8781007ec4934",
+    "tests/test_representation_matching.py": "5be5ff1e7a556f16646eaa3fdaaa92071811e8854639fac5d928e53820478937"
+  },
+  "report_script_sha256": "157489fb75181e3992a65c5fbde51a93ca54d23546a387f2fba64e77ffe421ca"
+}

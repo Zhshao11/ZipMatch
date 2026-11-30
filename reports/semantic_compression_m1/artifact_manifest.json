@@ -1,0 +1,19 @@
+{
+  "reports/semantic_compression_m1/REVIEW_NOTES.md": "d4bdfa493e07fc5ee324d6538177e5280f9ec16af93f105db6b8a3da16892ec5",
+  "reports/semantic_compression_m1/execution_manifest.json": "47d7639dc0ab5947e699a9a51daeb0cd25564fc602c8eda283069690f354c324",
+  "reports/semantic_compression_m1/online_identity/diagnostic.json": "0e950c11b3e44a15c2e9a9ecc332b6766af14659089d06e9deef3ef1deda4d34",
+  "reports/semantic_compression_m1/online_semantic/diagnostic.json": "8cfcbfec256b66965b24a98f3cb4e20aa46b927c393b37daa06430d4fd409603",
+  "reports/semantic_compression_m1/online_structure/diagnostic.json": "372aa1f03db387b06f7a2bcb28dedf5e0891053851f0b215f0780b19a1c4d4a2",
+  "reports/semantic_compression_m1/online_uniform/diagnostic.json": "28351adcafc5420ba19ff45d74059b8f89d1852800f1edc1639f2a5529f419b1",
+  "reports/semantic_compression_m1/precomputed_identity/diagnostic.json": "c3e132e1fc1ac2671d14dc738400f674281796000ea04b994f827c7dae647cc9",
+  "reports/semantic_compression_m1/precomputed_semantic/diagnostic.json": "b90daed405f19ca173b6fbf9af0c08f5f6dd1b004a23083018cd18b6061fa80e",
+  "reports/semantic_compression_m1/precomputed_structure/diagnostic.json": "fa30d1734fdcc067b9db1b7d0efc59326b0b18b05b9f2e49d8fabf4e56775e79",
+  "reports/semantic_compression_m1/precomputed_uniform/diagnostic.json": "6c353288724cbebf687cdd821d8a27812709bf5b1214156b50c33e6672ca51d5",
+  "reports/semantic_compression_m1/report.md": "2148e9acd9859ecf8e9501fb2c8d08176abd9ae41504d6c6bbf9e815d6ca0488",
+  "reports/semantic_compression_m1/semantic_smoke/training.json": "3db9a66c0214bfa3f0fa85a19e9dca7979e1e7f5dc87b5a5e0653974be3e4aee",
+  "reports/semantic_compression_m1/summary.json": "381289a69c89401aada27998dacc72508b9ca7fdabff1d9bbe5f8183fd96a93c",
+  "reports/semantic_compression_m1/tests.txt": "be7dc3d2f258801970aba7061b0cd7aa2d71ca97c372338e4b32396f9c995a7c",
+  "reports/semantic_compression_m1/tests.xml": "21393fd5ab080d7428c5c9d731d1a3979e34848bbe3b835eb7d9a0bb9e9dc571",
+  "reports/semantic_compression_m1/v2_check24/evaluation.json": "1e4d9e8563d92371a672c5fc360698c7278103ca4ff7aa4619b85616d66afadf",
+  "reports/semantic_compression_m1/v2_check24.txt": "5578db6dc2c159fa7f7f06923491f629c3af087ffcf97e36de77fd6153ee0f22"
+}

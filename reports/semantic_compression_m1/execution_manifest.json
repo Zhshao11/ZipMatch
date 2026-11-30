@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-30",
+  "base_revision": "3a950243ace39094b974302693f55442ed1e3c90",
+  "initial_branch": "codex/representation-pipeline-v2",
+  "initial_worktree_clean": true,
+  "branch": "codex/semantic-compression-m1",
+  "tested_code_revision": "c6847ec84d2e748c7b5d34c9eb53c00c5f77e7d1",
+  "execution_root": "/mnt/sda/zhushihao/ZipMatch",
+  "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+  "python_executable": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching/.venv/bin/python",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "numpy": "2.2.6",
+    "opencv": "5.0.0",
+    "pillow": "12.3.0",
+    "pytest": "9.2.0"
+  },
+  "changes": "M\tREADME.md\nA\tconfigs/semantic_compression_m1_smoke.json\nA\tdocs/SEMANTIC_COMPRESSION_M1_zh.md\nA\tscripts/report_semantic_compression_m1.py\nA\tscripts/semantic_compression_m1.py\nA\tsglm/m1/__init__.py\nA\tsglm/m1/compression.py\nA\tsglm/m1/diagnostics.py\nA\tsglm/m1/grid.py\nA\tsglm/m1/losses.py\nA\tsglm/m1/pipeline.py\nA\tsglm/m1/semantic.py\nA\ttests/test_semantic_compression_m1.py\n",
+  "seed": 20261130,
+  "actual_environment": {
+    "CUDA_VISIBLE_DEVICES": "GPU-cb2b0088-8405-6617-efa1-a749f688608a",
+    "OMP_NUM_THREADS": "4",
+    "PYTHONPATH": ".",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+  },
+  "semantic_checkpoint": {
+    "path": "runs/semantic_compression_m1/synthetic_gradients_accepted/synthetic_smoke.pt",
+    "sha256": "c1826ce51ca926972ba866234bfcebb82e12fc8961571dfb6d6dfd3eaa52a05a",
+    "purpose": "synthetic smoke only, not used by cost diagnostics or formal semantic training",
+    "private": true
+  },
+  "matching_checkpoint": {
+    "path": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching/runs/t05_frozen_v1/checkpoint.pt",
+    "sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+    "unchanged": true
+  },
+  "training_plan": {
+    "path": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching/reports/t03_setup_v1/full_data_plan.json",
+    "sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f"
+  },
+  "final_phases": [
+    "full_pytest",
+    "frozen_v2_check24",
+    "synthetic_semantic_gradients3",
+    "precomputed_identity",
+    "precomputed_uniform",
+    "precomputed_structure",
+    "precomputed_semantic",
+    "online_identity",
+    "online_uniform",
+    "online_structure",
+    "online_semantic",
+    "independent_report"
+  ],
+  "preflight_artifacts": [
+    "runs/semantic_compression_m1/preflight_gradients",
+    "runs/semantic_compression_m1/preflight_online",
+    "runs/semantic_compression_m1/preliminary_acceptance",
+    "runs/semantic_compression_m1/synthetic_gradients_final"
+  ],
+  "formal_semantic_mode": null,
+  "formal_training": false,
+  "new_dataset": false,
+  "teacher": false,
+  "new_compressed_SR": false,
+  "multi_member_localization": false,
+  "compressed_matching_training": false,
+  "publication": "Code and nonpixel diagnostics only; no images or weights; identical Git objects relayed via local bare repo using existing proxy/keychain if server transport unavailable"
+}

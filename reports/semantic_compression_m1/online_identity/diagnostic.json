@@ -1,0 +1,329 @@
+{
+  "summary": {
+    "path": "identity",
+    "source": "online",
+    "measurements": 6,
+    "images": 2,
+    "median_ms": 6.094824522733688,
+    "p90_ms": 10.32078400021419,
+    "peak_allocated_MiB": 60.11328125,
+    "semantic_parameter_counts": {
+      "total": 0,
+      "optical": 0,
+      "sar": 0,
+      "shared_prototype_bank": 0
+    },
+    "semantic_modules_executed": false,
+    "boundary": "CPU original uint8 -> H2D/backbone -> online random semantic heads when semantic path -> compression -> representative association/decode; no fine/geometry",
+    "memory_scope": "resident frozen matcher + cached original features/inputs/optional semantic probabilities + active workspaces; fresh process per path/source, warmup then peak reset",
+    "implementation": "CPU float64 heap grouping + device aggregation; explicit CUDA->CPU synchronization; FP32 model/association",
+    "stage_profile": "separate synchronized diagnostic call, not additive stage medians; cached/profile boundaries differ from online total",
+    "evidence": "implementation overhead only, random/synthetic semantics; no semantic quality, SR or end-to-end registration speed claim"
+  },
+  "records": [
+    {
+      "index": 0,
+      "pair_id": "osdataset/256/train/1",
+      "repeat": 0,
+      "latency_ms": 4.653958021663129,
+      "correlation_shape": [
+        1,
+        1024,
+        1024
+      ],
+      "candidate_edges": 329,
+      "peak_allocated_MiB": 60.0654296875,
+      "peak_reserved_MiB": 86.0,
+      "stages_from_compressors": []
+    },
+    {
+      "index": 0,
+      "pair_id": "osdataset/256/train/1",
+      "repeat": 1,
+      "latency_ms": 3.8274439284577966,
+      "correlation_shape": [
+        1,
+        1024,
+        1024
+      ],
+      "candidate_edges": 329,
+      "peak_allocated_MiB": 60.0654296875,
+      "peak_reserved_MiB": 86.0,
+      "stages_from_compressors": []
+    },
+    {
+      "index": 0,
+      "pair_id": "osdataset/256/train/1",
+      "repeat": 2,
+      "latency_ms": 3.5612279316410422,
+      "correlation_shape": [
+        1,
+        1024,
+        1024
+      ],
+      "candidate_edges": 329,
+      "peak_allocated_MiB": 60.0654296875,
+      "peak_reserved_MiB": 86.0,
+      "stages_from_compressors": []
+    },
+    {
+      "index": 1,
+      "pair_id": "osdataset/256/train/2",
+      "repeat": 0,
+      "latency_ms": 11.347335996106267,
+      "correlation_shape": [
+        1,
+        1024,
+        1024
+      ],
+      "candidate_edges": 300,
+      "peak_allocated_MiB": 60.11328125,
+      "peak_reserved_MiB": 88.0,
+      "stages_from_compressors": []
+    },
+    {
+      "index": 1,
+      "pair_id": "osdataset/256/train/2",
+      "repeat": 1,
+      "latency_ms": 9.294232004322112,
+      "correlation_shape": [
+        1,
+        1024,
+        1024
+      ],
+      "candidate_edges": 300,
+      "peak_allocated_MiB": 60.11328125,
+      "peak_reserved_MiB": 88.0,
+      "stages_from_compressors": []
+    },
+    {
+      "index": 1,
+      "pair_id": "osdataset/256/train/2",
+      "repeat": 2,
+      "latency_ms": 7.535691023804247,
+      "correlation_shape": [
+        1,
+        1024,
+        1024
+      ],
+      "candidate_edges": 300,
+      "peak_allocated_MiB": 60.11328125,
+      "peak_reserved_MiB": 88.0,
+      "stages_from_compressors": []
+    }
+  ],
+  "examples": [
+    {
+      "index": 0,
+      "pair_id": "osdataset/256/train/1",
+      "profile": {
+        "preprocess_H2D_ms": 0.4109760047867894,
+        "backbone_ms": 2.6538840029388666,
+        "optical_semantic_ms": 0.0,
+        "sar_semantic_ms": 0.0,
+        "optical_compressor_total_ms": 3.0061269644647837,
+        "optical_compressor_substages": {},
+        "sar_compressor_total_ms": 0.4978369688615203,
+        "sar_compressor_substages": {},
+        "correlate_ms": 0.3094299463555217,
+        "decode_ms": 0.25131599977612495
+      },
+      "semantic_diagnostics": [],
+      "support_sha256": [
+        "6c762e3a8c182f8ec0693d045b6569481a6a7d10e6f8c14a50bcea4914ae6ca2",
+        "6c762e3a8c182f8ec0693d045b6569481a6a7d10e6f8c14a50bcea4914ae6ca2"
+      ],
+      "group_size_ranges": [
+        {
+          "minimum": 1,
+          "maximum": 1
+        },
+        {
+          "minimum": 1,
+          "maximum": 1
+        }
+      ],
+      "validity_source": "original_image_extent_no_nodata_default_valid; no SAR brightness or geometric GT",
+      "image_sha256": {
+        "optical_sha256": "249a61f070edbc54ef5171c6ed544d15346076a27a312e3c417f10ae8cd50651",
+        "sar_sha256": "d3e65208a9663653a735c9ca2e6a80e6e36a344c5ec4895ca21262c9a8f2b97a"
+      }
+    },
+    {
+      "index": 1,
+      "pair_id": "osdataset/256/train/2",
+      "profile": {
+        "preprocess_H2D_ms": 0.4439259646460414,
+        "backbone_ms": 5.166823044419289,
+        "optical_semantic_ms": 0.0,
+        "sar_semantic_ms": 0.0,
+        "optical_compressor_total_ms": 0.27280603535473347,
+        "optical_compressor_substages": {},
+        "sar_compressor_total_ms": 0.171242980286479,
+        "sar_compressor_substages": {},
+        "correlate_ms": 0.5263889906927943,
+        "decode_ms": 0.41540293022990227
+      },
+      "semantic_diagnostics": [],
+      "support_sha256": [
+        "6c762e3a8c182f8ec0693d045b6569481a6a7d10e6f8c14a50bcea4914ae6ca2",
+        "6c762e3a8c182f8ec0693d045b6569481a6a7d10e6f8c14a50bcea4914ae6ca2"
+      ],
+      "group_size_ranges": [
+        {
+          "minimum": 1,
+          "maximum": 1
+        },
+        {
+          "minimum": 1,
+          "maximum": 1
+        }
+      ],
+      "validity_source": "original_image_extent_no_nodata_default_valid; no SAR brightness or geometric GT",
+      "image_sha256": {
+        "optical_sha256": "537a4e7c5be822f34b1fb8617dbd25679d0d1a7f47e7c0cc8a74c25f7080e185",
+        "sar_sha256": "e626600e54eacc8faf260936d3fbcd83b63b7efd48b22226e5bae6b317f42b07"
+      }
+    }
+  ],
+  "provenance": {
+    "protocol": {
+      "protocol": "ZipMatch-module-one-reference-smoke-v1",
+      "purpose": "implementation_and_synthetic_gradient_smoke_only_not_real_semantic_evidence",
+      "module_enabled_by_default": false,
+      "expected_base_revision": "3a950243ace39094b974302693f55442ed1e3c90",
+      "formal_semantic_mode": null,
+      "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+      "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+      "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "training_plan": "reports/t03_setup_v1/full_data_plan.json",
+      "training_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+      "seed": 20261130,
+      "semantic_smoke": {
+        "mode": "synthetic_test",
+        "k": 4,
+        "space_id": "zipmatch-m1-test-only",
+        "version": "1",
+        "initialization": "random_untrained",
+        "in_channels": 64,
+        "hidden": 8,
+        "embedding_dim": 4,
+        "groups": 2,
+        "temperature": 0.1,
+        "prototype_dropout": 0.0
+      },
+      "validity": {
+        "rule": "coverage_threshold",
+        "threshold": 0.999
+      },
+      "compression": {
+        "optical_budget": 256,
+        "sar_budget": 128,
+        "cell_hw": [
+          8,
+          8
+        ],
+        "lambda_sem": 1.0,
+        "optical_uniform_block_hw": [
+          2,
+          2
+        ],
+        "sar_uniform_block_hw": [
+          2,
+          4
+        ],
+        "epsilon": 1e-08,
+        "high_semantic_edge": 0.5,
+        "external_quality_weighting": false
+      },
+      "semantic_gradient_smoke": {
+        "steps": 3,
+        "batch": 2,
+        "feature_hw": [
+          4,
+          6
+        ],
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "supervision": "synthetic explicitly declared pairs/classes/negatives only",
+        "official_recipe": false
+      },
+      "diagnostic": {
+        "train_indices": [
+          0,
+          1
+        ],
+        "batch_size": 1,
+        "warmup": 1,
+        "repeats": 3,
+        "precision": "FP32",
+        "torch_threads": 4,
+        "backbone_frozen": true,
+        "shared_prototype_count": 1,
+        "exclude": [
+          "disk IO",
+          "model loading",
+          "fine localization",
+          "geometry"
+        ],
+        "no_SR": true,
+        "measurements": "separate cached semantic compressor and CPU uint8 online semantics+compression+representative association; no registration speed claim"
+      },
+      "regression": {
+        "command": "scripts/representation_pipeline_v2.py check",
+        "expected_pairs": 24,
+        "tolerance": 0
+      },
+      "frozen_sources": {
+        "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+        "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+        "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+        "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+        "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+        "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+        "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+        "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+        "configs/representation_pipeline_v2.json": "4405c5d1f29ea0056c351b5b608dc96beea6f608f9af39f302aed897069e7995",
+        "scripts/representation_pipeline_v2.py": "94ff5cbfe962b35bc85f9ea13e704b889993bc1ff17730e752b8781007ec4934",
+        "tests/test_representation_matching.py": "5be5ff1e7a556f16646eaa3fdaaa92071811e8854639fac5d928e53820478937"
+      }
+    },
+    "arguments": {
+      "command": "benchmark",
+      "config": "configs/semantic_compression_m1_smoke.json",
+      "output": "reports/semantic_compression_m1/online_identity",
+      "device": "cuda",
+      "gpu_uuid": "GPU-cb2b0088-8405-6617-efa1-a749f688608a",
+      "path": "identity",
+      "source": "online"
+    },
+    "code_revision": "c6847ec84d2e748c7b5d34c9eb53c00c5f77e7d1",
+    "source_sha256": {
+      "sglm/m1/__init__.py": "cb89bbe258877b98b3c98722b7d22c80e389e57cccd4be4dca16206bcb2ca2c4",
+      "sglm/m1/compression.py": "4b841f49fb6f67edd5e5527e07fc1df0472bcf3262a7b7dfe8740f72442357c0",
+      "sglm/m1/diagnostics.py": "94e5b53df16ee0e122ac69b649dd33fc17ddd0143a7f8363dcbca19bc2540346",
+      "sglm/m1/grid.py": "175b54e48bfcc334e9aaf133688bdcefcf4af527ea2dc7e2d858a3080bb0b4c7",
+      "sglm/m1/losses.py": "e3e955d8eac0a5ac5a8b69ffb53e2382b6343e42ea3724f3d58ee22fe5abf4a5",
+      "sglm/m1/pipeline.py": "0a0913a7608c8b894124293277d3c2380e3932c3b9fcdc89eebdd46a6020c885",
+      "sglm/m1/semantic.py": "99e7b5c452567abc598cd25e4370eb2256e7ec29ccec689adc373951ddb38bbd",
+      "tests/test_semantic_compression_m1.py": "e179dc3eafe47bcce1a98379cae659fb47f147870fe42fb74e4b46340527306a",
+      "scripts/semantic_compression_m1.py": "cbcc55f3934b92911d4a2a5b6f271634cd8aff31d0d293ef0a85dc2d582cbd64",
+      "configs/semantic_compression_m1_smoke.json": "d492cb189706c71ce81aab5aa859bb664d4c862bdad91291834717f0a1c783fe"
+    },
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "numpy": "2.2.6",
+    "opencv": "5.0.0",
+    "device": "NVIDIA GeForce RTX 5090",
+    "precision": "FP32",
+    "actual_threads": {
+      "torch": 4,
+      "opencv": 192
+    },
+    "seed": 20261130,
+    "semantic_quality_claim": false,
+    "registration_SR_reported": false,
+    "compressed_matching_training": false
+  }
+}

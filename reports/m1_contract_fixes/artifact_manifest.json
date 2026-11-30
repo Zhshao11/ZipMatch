@@ -1,0 +1,18 @@
+{
+  "reports/m1_contract_fixes/execution_manifest.json": "608216085cf3101e9c6277d9fa313918f45e229f8b9613a9e26659333ee119fd",
+  "reports/m1_contract_fixes/online_identity/diagnostic.json": "5c583e8831055e861b84e117b48712c8c44570fd522ec8f46a66083da9132f04",
+  "reports/m1_contract_fixes/online_semantic/diagnostic.json": "0dda2a37f11652320316ec1ae06863273bcae14bfbbd0e05615be4a5759b8430",
+  "reports/m1_contract_fixes/online_structure/diagnostic.json": "eb437a674cd11f5006d9464994ae0608989d90f1f0d7563de6108dd896650aad",
+  "reports/m1_contract_fixes/online_uniform/diagnostic.json": "1d49d2016f0222325b48ac97cf1c87a2df1f3576fd48407df415173aa31f703f",
+  "reports/m1_contract_fixes/precomputed_identity/diagnostic.json": "bfd27f28074e9dd9510e904f5036f6d89d0cc902fa7a4c0f5be0f06720283b4d",
+  "reports/m1_contract_fixes/precomputed_semantic/diagnostic.json": "be28d1b7025b9f08c3870583148fc16c59363e7c06fc03e9f86dc81ffcba71a9",
+  "reports/m1_contract_fixes/precomputed_structure/diagnostic.json": "bed53c721e3a6e2ed787733952525b6ecadb0781130530a689d5044c3dbf7b44",
+  "reports/m1_contract_fixes/precomputed_uniform/diagnostic.json": "c3be77ef5a7f27e48aa68b294ef9be49505ac00bc6574957a3f208ec685f2b32",
+  "reports/m1_contract_fixes/report.md": "8885b6a9e675e1ccb7bb76af9e48ab812454f08ca7142693c7b26ec0fdb72bbe",
+  "reports/m1_contract_fixes/semantic_smoke/training.json": "71470f2fc195803098dd1602ef9fbb2dbd3c2c2a525087e7114d7c7dee7bd399",
+  "reports/m1_contract_fixes/summary.json": "f86ff98c5dde49e19a0fc47fa41928ff8dd6f30a43d78c52976e5c734a7b31e0",
+  "reports/m1_contract_fixes/tests.txt": "f90fa78adab32d14fb759639d532c54e739ab124d25ee957c36edefc640edde1",
+  "reports/m1_contract_fixes/tests.xml": "d12b75eb55e3e396b5ecd7b35e8bf082e61b99b4b16768c6a88680543690f8f4",
+  "reports/m1_contract_fixes/v2_check24/evaluation.json": "dfd5886434445f6810fa4109e5efb5eca56511cab6811517fa7a796534ee5512",
+  "reports/m1_contract_fixes/v2_check24.txt": "e2a7439806ad389f58cf186583329a50975bc5f333b0871af8c821dab87b4c79"
+}

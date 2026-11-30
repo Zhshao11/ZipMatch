@@ -1,0 +1,740 @@
+{
+  "passed": true,
+  "synthetic_only": true,
+  "steps": 3,
+  "parameter_counts": {
+    "total": 10552,
+    "optical": 5268,
+    "sar": 5268,
+    "shared_prototype_bank": 16
+  },
+  "unique_prototype_state_keys": [
+    "prototype_bank.prototypes"
+  ],
+  "empty_reliability_count": 0,
+  "checkpoint_reload_exact": true,
+  "records": [
+    {
+      "step": 0,
+      "total_loss": 5.417994499206543,
+      "components": {
+        "class_ce": {
+          "value": 4.798079013824463,
+          "effective_count": 96,
+          "statistics": {
+            "optical_count": 48,
+            "sar_count": 48,
+            "optical": {
+              "ignored": 0,
+              "loss_kind": "masked_class_cross_entropy"
+            },
+            "sar": {
+              "ignored": 0,
+              "loss_kind": "masked_class_cross_entropy"
+            }
+          }
+        },
+        "reliable_pair_js": {
+          "value": 0.47091859579086304,
+          "effective_count": 24,
+          "statistics": {
+            "distance": "symmetric_JS_natural_log",
+            "requested": 24,
+            "distribution": "pre_prototype_dropout",
+            "caveat": "consistency allows constant solutions; reliability supplied externally, not inferred from geometry"
+          }
+        },
+        "explicit_contrast": {
+          "value": 1.4346823692321777,
+          "effective_count": 24,
+          "statistics": {
+            "negative_count": 24,
+            "risk": "externally declared negatives may be false negatives; no hidden in-batch negatives"
+          }
+        },
+        "batch_occupancy": {
+          "value": 0.5528457164764404,
+          "effective_count": 48,
+          "statistics": {
+            "scope": "batch_all_available_locations",
+            "not_semantic_quality": true
+          }
+        },
+        "embedding_variance": {
+          "value": 0.0,
+          "effective_count": 48,
+          "statistics": {
+            "mean_embedding_std": 0.32144248485565186,
+            "scope": "batch_not_per_image"
+          }
+        }
+      },
+      "gradients": {
+        "heads.optical.layers.0.weight": {
+          "norm": 16.677310943603516,
+          "nonzero": 4608
+        },
+        "heads.optical.layers.0.bias": {
+          "norm": 0.5605433583259583,
+          "nonzero": 8
+        },
+        "heads.optical.layers.1.weight": {
+          "norm": 0.3436789810657501,
+          "nonzero": 8
+        },
+        "heads.optical.layers.1.bias": {
+          "norm": 0.30625441670417786,
+          "nonzero": 8
+        },
+        "heads.optical.layers.3.weight": {
+          "norm": 5.529286861419678,
+          "nonzero": 576
+        },
+        "heads.optical.layers.3.bias": {
+          "norm": 1.3938506841659546,
+          "nonzero": 8
+        },
+        "heads.optical.layers.4.weight": {
+          "norm": 0.8043538331985474,
+          "nonzero": 8
+        },
+        "heads.optical.layers.4.bias": {
+          "norm": 0.8862388134002686,
+          "nonzero": 8
+        },
+        "heads.optical.layers.6.weight": {
+          "norm": 3.278951406478882,
+          "nonzero": 32
+        },
+        "heads.optical.layers.6.bias": {
+          "norm": 2.886096715927124,
+          "nonzero": 4
+        },
+        "heads.sar.layers.0.weight": {
+          "norm": 16.87006378173828,
+          "nonzero": 4608
+        },
+        "heads.sar.layers.0.bias": {
+          "norm": 0.47081372141838074,
+          "nonzero": 8
+        },
+        "heads.sar.layers.1.weight": {
+          "norm": 0.33288687467575073,
+          "nonzero": 8
+        },
+        "heads.sar.layers.1.bias": {
+          "norm": 0.2500171363353729,
+          "nonzero": 8
+        },
+        "heads.sar.layers.3.weight": {
+          "norm": 5.349128246307373,
+          "nonzero": 576
+        },
+        "heads.sar.layers.3.bias": {
+          "norm": 1.5224241018295288,
+          "nonzero": 8
+        },
+        "heads.sar.layers.4.weight": {
+          "norm": 0.2761850655078888,
+          "nonzero": 8
+        },
+        "heads.sar.layers.4.bias": {
+          "norm": 0.4962489902973175,
+          "nonzero": 8
+        },
+        "heads.sar.layers.6.weight": {
+          "norm": 1.848461389541626,
+          "nonzero": 32
+        },
+        "heads.sar.layers.6.bias": {
+          "norm": 1.308966875076294,
+          "nonzero": 4
+        },
+        "prototype_bank.prototypes": {
+          "norm": 54.23604202270508,
+          "nonzero": 16
+        }
+      },
+      "optical_diagnostics": {
+        "available": 48,
+        "valid": 48,
+        "hard_topic_occupancy": [
+          20,
+          28,
+          0,
+          0
+        ],
+        "mean_distribution": [
+          0.3624616861343384,
+          0.5969312191009521,
+          0.023852664977312088,
+          0.01675444282591343
+        ],
+        "mean_distribution_entropy": 0.8334486484527588,
+        "mean_position_entropy": 0.3471105694770813,
+        "effective_topic_count": 2.301241159439087,
+        "used_hard_topics": 2,
+        "embedding_variance": 0.10393552482128143,
+        "mean_max_probability_proxy": 0.8729323148727417,
+        "quality_source": "none",
+        "calibrated": false,
+        "caveat": "occupancy/entropy/variance are diagnostics, not semantic correctness, alignment or land-class accuracy"
+      },
+      "sar_diagnostics": {
+        "available": 48,
+        "valid": 48,
+        "hard_topic_occupancy": [
+          15,
+          1,
+          22,
+          10
+        ],
+        "mean_distribution": [
+          0.2913094162940979,
+          0.03760078176856041,
+          0.4600648581981659,
+          0.21102502942085266
+        ],
+        "mean_distribution_entropy": 1.168147087097168,
+        "mean_position_entropy": 0.5884549617767334,
+        "effective_topic_count": 3.2160282135009766,
+        "used_hard_topics": 4,
+        "embedding_variance": 0.10435137152671814,
+        "mean_max_probability_proxy": 0.7523269057273865,
+        "quality_source": "none",
+        "calibrated": false,
+        "caveat": "occupancy/entropy/variance are diagnostics, not semantic correctness, alignment or land-class accuracy"
+      }
+    },
+    {
+      "step": 1,
+      "total_loss": 3.920274496078491,
+      "components": {
+        "class_ce": {
+          "value": 3.419034004211426,
+          "effective_count": 96,
+          "statistics": {
+            "optical_count": 48,
+            "sar_count": 48,
+            "optical": {
+              "ignored": 0,
+              "loss_kind": "masked_class_cross_entropy"
+            },
+            "sar": {
+              "ignored": 0,
+              "loss_kind": "masked_class_cross_entropy"
+            }
+          }
+        },
+        "reliable_pair_js": {
+          "value": 0.3828704357147217,
+          "effective_count": 24,
+          "statistics": {
+            "distance": "symmetric_JS_natural_log",
+            "requested": 24,
+            "distribution": "pre_prototype_dropout",
+            "caveat": "consistency allows constant solutions; reliability supplied externally, not inferred from geometry"
+          }
+        },
+        "explicit_contrast": {
+          "value": 1.1461900472640991,
+          "effective_count": 24,
+          "statistics": {
+            "negative_count": 24,
+            "risk": "externally declared negatives may be false negatives; no hidden in-batch negatives"
+          }
+        },
+        "batch_occupancy": {
+          "value": 0.37509655952453613,
+          "effective_count": 48,
+          "statistics": {
+            "scope": "batch_all_available_locations",
+            "not_semantic_quality": true
+          }
+        },
+        "embedding_variance": {
+          "value": 0.0,
+          "effective_count": 48,
+          "statistics": {
+            "mean_embedding_std": 0.3338567018508911,
+            "scope": "batch_not_per_image"
+          }
+        }
+      },
+      "gradients": {
+        "heads.optical.layers.0.weight": {
+          "norm": 10.524677276611328,
+          "nonzero": 4608
+        },
+        "heads.optical.layers.0.bias": {
+          "norm": 0.2400897741317749,
+          "nonzero": 8
+        },
+        "heads.optical.layers.1.weight": {
+          "norm": 0.3087165653705597,
+          "nonzero": 8
+        },
+        "heads.optical.layers.1.bias": {
+          "norm": 0.2230490744113922,
+          "nonzero": 8
+        },
+        "heads.optical.layers.3.weight": {
+          "norm": 3.9886832237243652,
+          "nonzero": 576
+        },
+        "heads.optical.layers.3.bias": {
+          "norm": 0.8955761790275574,
+          "nonzero": 8
+        },
+        "heads.optical.layers.4.weight": {
+          "norm": 0.6770309805870056,
+          "nonzero": 8
+        },
+        "heads.optical.layers.4.bias": {
+          "norm": 0.8064676523208618,
+          "nonzero": 8
+        },
+        "heads.optical.layers.6.weight": {
+          "norm": 2.7924423217773438,
+          "nonzero": 32
+        },
+        "heads.optical.layers.6.bias": {
+          "norm": 2.456892490386963,
+          "nonzero": 4
+        },
+        "heads.sar.layers.0.weight": {
+          "norm": 10.487037658691406,
+          "nonzero": 4608
+        },
+        "heads.sar.layers.0.bias": {
+          "norm": 0.671672523021698,
+          "nonzero": 8
+        },
+        "heads.sar.layers.1.weight": {
+          "norm": 0.3256171941757202,
+          "nonzero": 8
+        },
+        "heads.sar.layers.1.bias": {
+          "norm": 0.3378697335720062,
+          "nonzero": 8
+        },
+        "heads.sar.layers.3.weight": {
+          "norm": 4.075728416442871,
+          "nonzero": 576
+        },
+        "heads.sar.layers.3.bias": {
+          "norm": 1.22348153591156,
+          "nonzero": 8
+        },
+        "heads.sar.layers.4.weight": {
+          "norm": 0.30025145411491394,
+          "nonzero": 8
+        },
+        "heads.sar.layers.4.bias": {
+          "norm": 0.46367955207824707,
+          "nonzero": 8
+        },
+        "heads.sar.layers.6.weight": {
+          "norm": 1.6068239212036133,
+          "nonzero": 32
+        },
+        "heads.sar.layers.6.bias": {
+          "norm": 1.1665973663330078,
+          "nonzero": 4
+        },
+        "prototype_bank.prototypes": {
+          "norm": 46.4912223815918,
+          "nonzero": 16
+        }
+      },
+      "optical_diagnostics": {
+        "available": 48,
+        "valid": 48,
+        "hard_topic_occupancy": [
+          15,
+          28,
+          1,
+          4
+        ],
+        "mean_distribution": [
+          0.30901747941970825,
+          0.5745090842247009,
+          0.049630120396614075,
+          0.06684333086013794
+        ],
+        "mean_distribution_entropy": 1.011197805404663,
+        "mean_position_entropy": 0.4669906497001648,
+        "effective_topic_count": 2.748891592025757,
+        "used_hard_topics": 4,
+        "embedding_variance": 0.10726135969161987,
+        "mean_max_probability_proxy": 0.8150186538696289,
+        "quality_source": "none",
+        "calibrated": false,
+        "caveat": "occupancy/entropy/variance are diagnostics, not semantic correctness, alignment or land-class accuracy"
+      },
+      "sar_diagnostics": {
+        "available": 48,
+        "valid": 48,
+        "hard_topic_occupancy": [
+          12,
+          2,
+          24,
+          10
+        ],
+        "mean_distribution": [
+          0.2519114017486572,
+          0.054819345474243164,
+          0.45748889446258545,
+          0.23578032851219177
+        ],
+        "mean_distribution_entropy": 1.204910159111023,
+        "mean_position_entropy": 0.6275714635848999,
+        "effective_topic_count": 3.336459159851074,
+        "used_hard_topics": 4,
+        "embedding_variance": 0.11205703020095825,
+        "mean_max_probability_proxy": 0.7209197282791138,
+        "quality_source": "none",
+        "calibrated": false,
+        "caveat": "occupancy/entropy/variance are diagnostics, not semantic correctness, alignment or land-class accuracy"
+      }
+    },
+    {
+      "step": 2,
+      "total_loss": 2.9706661701202393,
+      "components": {
+        "class_ce": {
+          "value": 2.5751123428344727,
+          "effective_count": 96,
+          "statistics": {
+            "optical_count": 48,
+            "sar_count": 48,
+            "optical": {
+              "ignored": 0,
+              "loss_kind": "masked_class_cross_entropy"
+            },
+            "sar": {
+              "ignored": 0,
+              "loss_kind": "masked_class_cross_entropy"
+            }
+          }
+        },
+        "reliable_pair_js": {
+          "value": 0.2931257486343384,
+          "effective_count": 24,
+          "statistics": {
+            "distance": "symmetric_JS_natural_log",
+            "requested": 24,
+            "distribution": "pre_prototype_dropout",
+            "caveat": "consistency allows constant solutions; reliability supplied externally, not inferred from geometry"
+          }
+        },
+        "explicit_contrast": {
+          "value": 0.9964103102684021,
+          "effective_count": 24,
+          "statistics": {
+            "negative_count": 24,
+            "risk": "externally declared negatives may be false negatives; no hidden in-batch negatives"
+          }
+        },
+        "batch_occupancy": {
+          "value": 0.2787010669708252,
+          "effective_count": 48,
+          "statistics": {
+            "scope": "batch_all_available_locations",
+            "not_semantic_quality": true
+          }
+        },
+        "embedding_variance": {
+          "value": 0.0,
+          "effective_count": 48,
+          "statistics": {
+            "mean_embedding_std": 0.3410549759864807,
+            "scope": "batch_not_per_image"
+          }
+        }
+      },
+      "gradients": {
+        "heads.optical.layers.0.weight": {
+          "norm": 7.832732200622559,
+          "nonzero": 4608
+        },
+        "heads.optical.layers.0.bias": {
+          "norm": 0.24452978372573853,
+          "nonzero": 8
+        },
+        "heads.optical.layers.1.weight": {
+          "norm": 0.25395265221595764,
+          "nonzero": 8
+        },
+        "heads.optical.layers.1.bias": {
+          "norm": 0.2379007488489151,
+          "nonzero": 8
+        },
+        "heads.optical.layers.3.weight": {
+          "norm": 3.5980517864227295,
+          "nonzero": 576
+        },
+        "heads.optical.layers.3.bias": {
+          "norm": 0.981347382068634,
+          "nonzero": 8
+        },
+        "heads.optical.layers.4.weight": {
+          "norm": 0.6429818868637085,
+          "nonzero": 8
+        },
+        "heads.optical.layers.4.bias": {
+          "norm": 0.8048527836799622,
+          "nonzero": 8
+        },
+        "heads.optical.layers.6.weight": {
+          "norm": 2.4553143978118896,
+          "nonzero": 32
+        },
+        "heads.optical.layers.6.bias": {
+          "norm": 2.556473731994629,
+          "nonzero": 4
+        },
+        "heads.sar.layers.0.weight": {
+          "norm": 7.441903591156006,
+          "nonzero": 4608
+        },
+        "heads.sar.layers.0.bias": {
+          "norm": 0.5075781941413879,
+          "nonzero": 8
+        },
+        "heads.sar.layers.1.weight": {
+          "norm": 0.27219465374946594,
+          "nonzero": 8
+        },
+        "heads.sar.layers.1.bias": {
+          "norm": 0.2589598000049591,
+          "nonzero": 8
+        },
+        "heads.sar.layers.3.weight": {
+          "norm": 3.068662166595459,
+          "nonzero": 576
+        },
+        "heads.sar.layers.3.bias": {
+          "norm": 0.9418239593505859,
+          "nonzero": 8
+        },
+        "heads.sar.layers.4.weight": {
+          "norm": 0.2914668023586273,
+          "nonzero": 8
+        },
+        "heads.sar.layers.4.bias": {
+          "norm": 0.3776771128177643,
+          "nonzero": 8
+        },
+        "heads.sar.layers.6.weight": {
+          "norm": 1.677635908126831,
+          "nonzero": 32
+        },
+        "heads.sar.layers.6.bias": {
+          "norm": 1.051929235458374,
+          "nonzero": 4
+        },
+        "prototype_bank.prototypes": {
+          "norm": 41.59447479248047,
+          "nonzero": 16
+        }
+      },
+      "optical_diagnostics": {
+        "available": 48,
+        "valid": 48,
+        "hard_topic_occupancy": [
+          15,
+          28,
+          1,
+          4
+        ],
+        "mean_distribution": [
+          0.2834537625312805,
+          0.5458858013153076,
+          0.08078428357839584,
+          0.0898761972784996
+        ],
+        "mean_distribution_entropy": 1.107593297958374,
+        "mean_position_entropy": 0.5458901524543762,
+        "effective_topic_count": 3.027064323425293,
+        "used_hard_topics": 4,
+        "embedding_variance": 0.11087439954280853,
+        "mean_max_probability_proxy": 0.7740826606750488,
+        "quality_source": "none",
+        "calibrated": false,
+        "caveat": "occupancy/entropy/variance are diagnostics, not semantic correctness, alignment or land-class accuracy"
+      },
+      "sar_diagnostics": {
+        "available": 48,
+        "valid": 48,
+        "hard_topic_occupancy": [
+          8,
+          3,
+          27,
+          10
+        ],
+        "mean_distribution": [
+          0.2550123333930969,
+          0.06740255653858185,
+          0.45291978120803833,
+          0.22466537356376648
+        ],
+        "mean_distribution_entropy": 1.2244377136230469,
+        "mean_position_entropy": 0.6979510188102722,
+        "effective_topic_count": 3.402252674102783,
+        "used_hard_topics": 4,
+        "embedding_variance": 0.11657270789146423,
+        "mean_max_probability_proxy": 0.6544264554977417,
+        "quality_source": "none",
+        "calibrated": false,
+        "caveat": "occupancy/entropy/variance are diagnostics, not semantic correctness, alignment or land-class accuracy"
+      }
+    }
+  ],
+  "provenance": {
+    "protocol": {
+      "protocol": "ZipMatch-M1-contract-fixes-cell4-cleanJS-cachebinding",
+      "purpose": "implementation_and_synthetic_gradient_smoke_only_not_real_semantic_evidence",
+      "module_enabled_by_default": false,
+      "expected_base_revision": "3a950243ace39094b974302693f55442ed1e3c90",
+      "formal_semantic_mode": null,
+      "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+      "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+      "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "training_plan": "reports/t03_setup_v1/full_data_plan.json",
+      "training_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+      "seed": 20261130,
+      "semantic_smoke": {
+        "mode": "synthetic_test",
+        "k": 4,
+        "space_id": "zipmatch-m1-test-only",
+        "version": "1",
+        "initialization": "random_untrained",
+        "in_channels": 64,
+        "hidden": 8,
+        "embedding_dim": 4,
+        "groups": 2,
+        "temperature": 0.1,
+        "prototype_dropout": 0.0
+      },
+      "validity": {
+        "rule": "coverage_threshold",
+        "threshold": 0.999
+      },
+      "compression": {
+        "optical_budget": 256,
+        "sar_budget": 128,
+        "cell_hw": [
+          4,
+          4
+        ],
+        "lambda_sem": 1.0,
+        "optical_uniform_block_hw": [
+          2,
+          2
+        ],
+        "sar_uniform_block_hw": [
+          2,
+          4
+        ],
+        "epsilon": 1e-08,
+        "high_semantic_edge": 0.5,
+        "external_quality_weighting": false,
+        "design": "32x32 coarse grid -> 64 cells of 4x4; max 16 members per group"
+      },
+      "semantic_gradient_smoke": {
+        "steps": 3,
+        "batch": 2,
+        "feature_hw": [
+          4,
+          6
+        ],
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "supervision": "synthetic explicitly declared pairs/classes/negatives only",
+        "official_recipe": false
+      },
+      "diagnostic": {
+        "train_indices": [
+          0,
+          1
+        ],
+        "batch_size": 1,
+        "warmup": 1,
+        "repeats": 3,
+        "precision": "FP32",
+        "torch_threads": 4,
+        "backbone_frozen": true,
+        "shared_prototype_count": 1,
+        "exclude": [
+          "disk IO",
+          "model loading",
+          "fine localization",
+          "geometry"
+        ],
+        "no_SR": true,
+        "measurements": "separate cached semantic compressor and CPU uint8 online semantics+compression+representative association; no registration speed claim"
+      },
+      "regression": {
+        "command": "scripts/representation_pipeline_v2.py check",
+        "expected_pairs": 24,
+        "tolerance": 0
+      },
+      "frozen_sources": {
+        "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+        "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+        "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+        "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+        "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+        "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+        "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+        "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+        "configs/representation_pipeline_v2.json": "4405c5d1f29ea0056c351b5b608dc96beea6f608f9af39f302aed897069e7995",
+        "scripts/representation_pipeline_v2.py": "94ff5cbfe962b35bc85f9ea13e704b889993bc1ff17730e752b8781007ec4934",
+        "tests/test_representation_matching.py": "5be5ff1e7a556f16646eaa3fdaaa92071811e8854639fac5d928e53820478937"
+      },
+      "expected_m1_base_revision": "44a1dbb82c8bc4762c90749fd0b0bbe38a3a63e5",
+      "prototype_consistency": "paired_JS_uses_pre_dropout_probabilities",
+      "cache_binding": "ordered sample_ids + modality + preprocessing_id; optional SHA256 of actual normalized input tensors; benchmark hashes enabled",
+      "history": "8x8 configuration and original results retained under semantic_compression_m1; not equivalent to 4x4"
+    },
+    "arguments": {
+      "command": "semantic-smoke",
+      "config": "configs/m1_contract_fixes_smoke.json",
+      "output": "runs/m1_contract_fixes/synthetic_gradients",
+      "device": "cuda",
+      "gpu_uuid": "GPU-cb2b0088-8405-6617-efa1-a749f688608a",
+      "path": "semantic",
+      "source": "online"
+    },
+    "code_revision": "3b731943ef9b9f02e27e7b5cc2e4a66f5c4a52fe",
+    "source_sha256": {
+      "sglm/m1/__init__.py": "cb89bbe258877b98b3c98722b7d22c80e389e57cccd4be4dca16206bcb2ca2c4",
+      "sglm/m1/compression.py": "f9f0fcbd8dd40220bd2134bc18e4afa545bd0c56efc30e2bbe9ebc0a5fa96be2",
+      "sglm/m1/diagnostics.py": "9e762edb2705e2729d4ec53b7b80aa39d3cc0d3b14a5b60a7261774b1266f6f5",
+      "sglm/m1/grid.py": "175b54e48bfcc334e9aaf133688bdcefcf4af527ea2dc7e2d858a3080bb0b4c7",
+      "sglm/m1/losses.py": "09eefd812f39a3d3b0c5c7336f13e8cc28bb2abfeba7aeeef4a59f6ddd163d50",
+      "sglm/m1/pipeline.py": "1f92501e7041594d0fc01a1f9810ae1afeabb40bb7d1821310bb4ce496b122af",
+      "sglm/m1/semantic.py": "513a06e7e7ae201eff5bc3d10c260d8c89208d2187ae7965e13269caffc5a7a7",
+      "tests/test_semantic_compression_m1.py": "c5c3f7283745fd34dcc71865ab9bd122f25f6ab726b55e919c3c25366c0ee60b",
+      "tests/test_m1_contract_fixes.py": "e392ade1b98d385de2d2288829ea8c9c78d6da9eeb6ebffe5320a35df1fe4c51",
+      "scripts/semantic_compression_m1.py": "d2f4c7e007814236c1426a161e86ce9da1a2e70fc05fda991664ebe66a1be8c3",
+      "configs/m1_contract_fixes_smoke.json": "986d5b2727bc4fee5a7c3f277b369e0b6829229f84f0e15c3ab8556dc456334c"
+    },
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "numpy": "2.2.6",
+    "opencv": "5.0.0",
+    "device": "NVIDIA GeForce RTX 5090",
+    "precision": "FP32",
+    "actual_threads": {
+      "torch": 4,
+      "opencv": 192
+    },
+    "seed": 20261130,
+    "semantic_quality_claim": false,
+    "registration_SR_reported": false,
+    "compressed_matching_training": false
+  }
+}

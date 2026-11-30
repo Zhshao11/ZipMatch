@@ -1,0 +1,33 @@
+{
+  "prior_delivery": "44a1dbb82c8bc4762c90749fd0b0bbe38a3a63e5",
+  "tested_code_revision": "3b731943ef9b9f02e27e7b5cc2e4a66f5c4a52fe",
+  "branch": "codex/m1-contract-fixes",
+  "initial_workspace_clean": true,
+  "changes": "M\tREADME.md\nA\tconfigs/m1_contract_fixes_smoke.json\nM\tdocs/SEMANTIC_COMPRESSION_M1_zh.md\nA\tscripts/report_m1_contract_fixes.py\nM\tscripts/semantic_compression_m1.py\nM\tsglm/m1/compression.py\nM\tsglm/m1/diagnostics.py\nM\tsglm/m1/losses.py\nM\tsglm/m1/pipeline.py\nM\tsglm/m1/semantic.py\nA\ttests/test_m1_contract_fixes.py\nM\ttests/test_semantic_compression_m1.py\n",
+  "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+  "python_executable": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching/.venv/bin/python",
+  "cell_hw": [
+    4,
+    4
+  ],
+  "cells_on_32_grid": 64,
+  "max_members_per_group": 16,
+  "prototype_consistency": "differentiable_pre_dropout_distribution; independent single-image masks excluded from paired_JS",
+  "cache_binding": [
+    "ordered_sample_ids",
+    "modality",
+    "preprocessing_id",
+    "optional_actual_input_tensor_sha256"
+  ],
+  "identity_regression_tolerance": 0,
+  "semantic_gradient_steps": 3,
+  "formal_training": false,
+  "formal_semantic_mode": null,
+  "compressed_SR": false,
+  "private_synthetic_checkpoint": {
+    "path": "runs/m1_contract_fixes/synthetic_gradients/synthetic_smoke.pt",
+    "sha256": "c1826ce51ca926972ba866234bfcebb82e12fc8961571dfb6d6dfd3eaa52a05a"
+  },
+  "cost_context": "CPU original images or cached matching features; no localization or geometry. Hash verification included for online semantic path. Old 8x8 results not equivalent.",
+  "transport": "Identical server Git objects relayed via local bare repository; task-owned SSH multiplexing used after intermittent TCP resets; no credentials copied or global SSH/proxy config changes."
+}

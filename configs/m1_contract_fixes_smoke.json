@@ -1,0 +1,107 @@
+{
+  "protocol": "ZipMatch-M1-contract-fixes-cell4-cleanJS-cachebinding",
+  "purpose": "implementation_and_synthetic_gradient_smoke_only_not_real_semantic_evidence",
+  "module_enabled_by_default": false,
+  "expected_base_revision": "3a950243ace39094b974302693f55442ed1e3c90",
+  "formal_semantic_mode": null,
+  "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+  "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+  "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+  "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+  "training_plan": "reports/t03_setup_v1/full_data_plan.json",
+  "training_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+  "seed": 20261130,
+  "semantic_smoke": {
+    "mode": "synthetic_test",
+    "k": 4,
+    "space_id": "zipmatch-m1-test-only",
+    "version": "1",
+    "initialization": "random_untrained",
+    "in_channels": 64,
+    "hidden": 8,
+    "embedding_dim": 4,
+    "groups": 2,
+    "temperature": 0.1,
+    "prototype_dropout": 0.0
+  },
+  "validity": {
+    "rule": "coverage_threshold",
+    "threshold": 0.999
+  },
+  "compression": {
+    "optical_budget": 256,
+    "sar_budget": 128,
+    "cell_hw": [
+      4,
+      4
+    ],
+    "lambda_sem": 1.0,
+    "optical_uniform_block_hw": [
+      2,
+      2
+    ],
+    "sar_uniform_block_hw": [
+      2,
+      4
+    ],
+    "epsilon": 1e-08,
+    "high_semantic_edge": 0.5,
+    "external_quality_weighting": false,
+    "design": "32x32 coarse grid -> 64 cells of 4x4; max 16 members per group"
+  },
+  "semantic_gradient_smoke": {
+    "steps": 3,
+    "batch": 2,
+    "feature_hw": [
+      4,
+      6
+    ],
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "supervision": "synthetic explicitly declared pairs/classes/negatives only",
+    "official_recipe": false
+  },
+  "diagnostic": {
+    "train_indices": [
+      0,
+      1
+    ],
+    "batch_size": 1,
+    "warmup": 1,
+    "repeats": 3,
+    "precision": "FP32",
+    "torch_threads": 4,
+    "backbone_frozen": true,
+    "shared_prototype_count": 1,
+    "exclude": [
+      "disk IO",
+      "model loading",
+      "fine localization",
+      "geometry"
+    ],
+    "no_SR": true,
+    "measurements": "separate cached semantic compressor and CPU uint8 online semantics+compression+representative association; no registration speed claim"
+  },
+  "regression": {
+    "command": "scripts/representation_pipeline_v2.py check",
+    "expected_pairs": 24,
+    "tolerance": 0
+  },
+  "frozen_sources": {
+    "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+    "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+    "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+    "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+    "configs/representation_pipeline_v2.json": "4405c5d1f29ea0056c351b5b608dc96beea6f608f9af39f302aed897069e7995",
+    "scripts/representation_pipeline_v2.py": "94ff5cbfe962b35bc85f9ea13e704b889993bc1ff17730e752b8781007ec4934",
+    "tests/test_representation_matching.py": "5be5ff1e7a556f16646eaa3fdaaa92071811e8854639fac5d928e53820478937"
+  },
+  "expected_m1_base_revision": "44a1dbb82c8bc4762c90749fd0b0bbe38a3a63e5",
+  "prototype_consistency": "paired_JS_uses_pre_dropout_probabilities",
+  "cache_binding": "ordered sample_ids + modality + preprocessing_id; optional SHA256 of actual normalized input tensors; benchmark hashes enabled",
+  "history": "8x8 configuration and original results retained under semantic_compression_m1; not equivalent to 4x4"
+}

@@ -4,7 +4,7 @@
 
 ## 结论范围与停止点
 
-本轮是可运行参考实现与正确性/开销验收。显式类别还是潜在主题、标签体系和可靠语义权重均未决定。`configs/semantic_compression_m1_smoke.json` 的 `formal_semantic_mode=null`；唯一运行配置明确标为 `synthetic_test`、随机初始化。显式类别loss测试中的 `test_label_*` 是合成标签名，不是地物分类体系。
+本轮是可运行参考实现与正确性/开销验收。显式类别还是潜在主题、标签体系和可靠语义权重均未决定。`configs/m1_contract_fixes_smoke.json` 的 `formal_semantic_mode=null`；唯一运行配置明确标为 `synthetic_test`、随机初始化。显式类别loss测试中的 `test_label_*` 是合成标签名，不是地物分类体系。
 
 压缩结果只进入原v2代表关联，不产生最终精确点对。不替换互选解码，不修改定位与训练保护；没有模块二、三。没有共同多成员定位器时，本轮不报告新压缩路径正式SR，也不拟合锚点仿射，不宣称端到端配准加速。
 
@@ -20,7 +20,7 @@
 | `sglm/m1/diagnostics.py` | 语义统计、单元内空间打乱、可选离线成员支持域召回 |
 | `tests/test_semantic_compression_m1.py` | 内容/行为/梯度/代价/覆盖/保护等测试 |
 | `scripts/semantic_compression_m1.py` | 有界合成训练冒烟及按路径/来源的新进程开销诊断 |
-| `configs/semantic_compression_m1_smoke.json` | 测试用途/种子/冻结哈希/小头尺寸/预算/诊断口径 |
+| `configs/m1_contract_fixes_smoke.json` | 测试用途/种子/冻结哈希/小头尺寸/预算/诊断口径 |
 
 ```text
 每幅图独立：原图有效范围/显式nodata mask -> 同步crop/resize/pad -> 匹配网格coverage
@@ -58,15 +58,15 @@
 
 无效或不可用位置概率必须为零，不能默认为类别0；available位置的NaN/Inf/负概率/错误K或归一化直接报错。`boundaries()` 从四邻接概率分布派生JS/log2和对应可用边mask，不新增学习边界头。低熵、max probability在统计中只标代理量。
 
-`DualBranchProvider.forward_single(modality,feature,input_grid,validity)`：两套独立Conv3×3+GroupNorm+GELU、Conv3×3+GroupNorm+GELU、Conv1×1投影。GroupNorm无共享running统计，head参数不重叠。FeatureAdapter独立包装来源，未来可替换。隐藏通道/Ds/GN组数可配，不硬编码网格。测试配置输入64、hidden8、Ds4、groups2，实际参数量见报告。
+`DualBranchProvider.forward_single(modality,feature,input_grid,validity,*,binding=None)`：两套独立Conv3×3+GroupNorm+GELU、Conv3×3+GroupNorm+GELU、Conv1×1投影。GroupNorm无共享running统计，head参数不重叠。FeatureAdapter独立包装来源，未来可替换。隐藏通道/Ds/GN组数可配，不硬编码网格。测试配置输入64、hidden8、Ds4、groups2，实际参数量见报告。
 
 两头共同调用**同一个** `prototype_bank`，头内不持有副本。按归一化embedding与归一化prototype的余弦/正温度softmax分配。默认温度.1；近零向量用epsilon=1e-8，零embedding或全部原型近零时位置标不可用并输出零概率，避免伪装可信主题。随机参考头不等于已有可靠语义能力。
 
-显式类别模式必须提供K个不同类别名、ignore原始值和覆盖全部类别的raw→class映射；原型ID与类ID固定。潜在主题模式禁止地物类别名，不把主题编号解释为道路/建筑等；可显式启用训练期原型dropout，保留至少一个原型，且不强制每幅图使用全部主题。正式配置必须显式选mode；测试配置不会隐含批准latent方案。
+显式类别模式必须提供K个不同类别名、ignore原始值和覆盖全部类别的raw→class映射；原型ID与类ID固定。潜在主题模式禁止地物类别名，不把主题编号解释为道路/建筑等；可显式启用训练期原型dropout，保留至少一个原型，且不强制每幅图使用全部主题。两侧可以独立随机屏蔽，但provider同时返回可微的dropout前 `consistency_probabilities`；`paired_js`明确使用此未屏蔽分布，绝不把随机keep差异作为一致性监督。输出标记 `prototype_dropout_applied`，缺少未屏蔽分布时拒绝。单图接口不读取对方图像，也不在推理层同步随机数。正式配置必须显式选mode；测试配置不会隐含批准latent方案。
 
 checkpoint带完整semantic space和架构extra state，provider独立load前检查类别/空间/初始化版本，不兼容直接拒绝。共享原型在state_dict/optimizer只登记一次；新包装器即使收到同一provider作为sar_provider，也不重复注册。
 
-`PrecomputedProvider` 可绑定单幅图SemanticOutput，接口同样只接收本图上下文；对space（包括类别/版本/checkpoint）、完整grid和valid mask逐项检查，不做隐式重映射。`SyntheticProvider` 仅接受synthetic_test，用于测试。没有自动下载或默认加载不存在的预训练权重。
+`PrecomputedProvider` 必须绑定单幅图SemanticOutput及 `ImageBinding(sample_ids, modality, preprocessing_id, input_sha256=())`。sample_ids按batch顺序；preprocessing_id覆盖完整预处理配方/辐射处理及版本，空间变换另由完整grid核对。读取缓存必须显式提供预期binding，逐项匹配样本、模态、配方、可选内容哈希、space（类别/版本/checkpoint）、完整grid和valid mask。包装器禁止两侧隐式复用同一单图缓存，需显式sar_provider；共享可学习provider仍可用。哈希约定为实际预处理CxHxW张量的dtype/shape和连续CPU字节的SHA256，可用image_content_hashes计算；包装器在启用哈希时核验实际图像，含额外GPU→CPU成本。无哈希时依赖调用者提供真实ID，不能把元数据匹配称作内容认证；旧无身份缓存应重新导出，不能静默接受。`SyntheticProvider` 仅接受synthetic_test，用于测试。没有自动下载或默认加载不存在的预训练权重。
 
 ## 独立语义loss
 
@@ -81,7 +81,7 @@ checkpoint带完整semantic space和架构extra state，provider独立load前检
 
 ## 压缩算法与预算
 
-`CompressionConfig(mode,budget,cell_hw,lambda_sem,uniform_block_hw,...)` 显式定义路径；cell_hw表示每个空间单元的最大格子(H,W)，不是单元数。本轮32×32粗格、cell_hw=8×8，故为4×4个单元；optical预算256、SAR预算128，用于检验两侧不同数量。参考256/256同样可配置。边缘单元在非整除尺寸下裁剪。
+`CompressionConfig(mode,budget,cell_hw,lambda_sem,uniform_block_hw,...)` 显式定义路径；cell_hw表示每个空间单元的最大格子(H,W)，不是单元数。本轮32×32粗格、cell_hw=4×4，故为8×8共64个单元，每个组最多16成员；optical预算256、SAR预算128，用于检验两侧不同数量。参考256/256同样可配置。边缘单元在非整除尺寸下裁剪。
 
 压缩路径从每个有效位置单点组开始，仅在同一空间单元内、有效位置四邻接接触的两组间合并。图像各自独立。预算可行区间为单元内连通分量数之和<=M<=有效位置数；错误列出这三个数，不跨无效区补连接、不靠空组凑数、不重复成员、不静默修改预算。全图合法组对竞争一个预算，不强制每单元等额。
 
@@ -152,3 +152,9 @@ export CUDA_VISIBLE_DEVICES="$GPU"
 ## 未决研究问题
 
 显式类别还是潜在主题；标签来源/类别体系；实际预训练及数据需求；跨模态可靠监督区域如何获得；正式防塌缩目标与权重；语义质量/边界在目标域如何审计；正式训练预算；共同多成员定位后端。以上均未由本轮测试替代决策。本轮完成验收后停止。
+
+## 三项接口修正记录
+
+当前默认4×4 cell与旧44a1dbb版本的8×8不等价：前者32×32粗格有64单元/最大16成员，后者16单元/最大64成员，结构归一化分母也相差4倍；同lambda不能当等效设置。旧8×8配置 `configs/semantic_compression_m1_smoke.json` 和 `reports/semantic_compression_m1/` 原样保留；新默认配置 `configs/m1_contract_fixes_smoke.json`，修正验收另存 `reports/m1_contract_fixes/`，不得混表比较为算法加速。
+
+预计算示例：先分别创建optical/SAR的ImageBinding，再以 `replace(output, image_binding=binding)` 标记缓存生成时的身份；两侧分别构造PrecomputedProvider，在 `ModuleOneMatcher.forward(..., image_bindings=(optical_binding,sar_binding))` 明确给出本次请求身份。生成端与请求端应各自从真实样本/变换元数据确定身份，不要为通过检查把缓存上的ID照抄给请求；可选内容哈希用于发现同ID但内容已改变的情况。

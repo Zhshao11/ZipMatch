@@ -16,7 +16,7 @@ from .semantic import SemanticOutput
 class CompressionConfig:
     mode: str
     budget: int
-    cell_hw: tuple[int,int] = (8,8)  # actual cell dimensions; 32x32 -> 4x4 cells
+    cell_hw: tuple[int,int] = (4,4)  # 32x32 -> 64 cells, each at most 16 members
     lambda_sem: float = 1.
     uniform_block_hw: tuple[int,int] = (2,2)
     epsilon: float = 1e-8

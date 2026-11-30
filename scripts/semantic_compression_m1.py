@@ -10,7 +10,7 @@ import torch
 import cv2
 from sglm.t03.data import FullAffinePairs256
 from sglm.m1.grid import GridMetadata,align_validity
-from sglm.m1.semantic import SemanticSpace,DualBranchProvider,SyntheticProvider,PrecomputedProvider
+from sglm.m1.semantic import SemanticSpace,DualBranchProvider,SyntheticProvider,PrecomputedProvider,ImageBinding,image_content_hashes
 from sglm.m1.compression import CompressionConfig,LocalCompressor
 from sglm.m1.pipeline import ModuleOneConfig,ModuleOneMatcher
 from sglm.m1.losses import (bilateral_class_ce,paired_js,embedding_contrast,batch_occupancy_regularizer,embedding_variance_regularizer)
@@ -36,14 +36,14 @@ def timed(device,fn):
     return result,(time.perf_counter()-start)*1000
 
 
-def source_hashes():
-    files=sorted(Path('sglm/m1').glob('*.py'))+[Path('tests/test_semantic_compression_m1.py'),Path('scripts/semantic_compression_m1.py'),Path('configs/semantic_compression_m1_smoke.json')]
+def source_hashes(config_path):
+    files=sorted(Path('sglm/m1').glob('*.py'))+[Path('tests/test_semantic_compression_m1.py'),Path('tests/test_m1_contract_fixes.py'),Path('scripts/semantic_compression_m1.py'),Path(config_path)]
     return {str(p):sha(p) for p in files}
 
 
 def provenance(p,a):
     return dict(protocol=p,arguments=vars(a),code_revision=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
-        source_sha256=source_hashes(),torch=torch.__version__,cuda=torch.version.cuda,numpy=np.__version__,opencv=cv2.__version__,
+        source_sha256=source_hashes(a.config),torch=torch.__version__,cuda=torch.version.cuda,numpy=np.__version__,opencv=cv2.__version__,
         device=torch.cuda.get_device_name() if a.device.startswith('cuda') else 'CPU',precision='FP32',
         actual_threads=dict(torch=torch.get_num_threads(),opencv=cv2.getNumThreads()),
         seed=p['seed'],semantic_quality_claim=False,registration_SR_reported=False,compressed_matching_training=False)
@@ -117,12 +117,12 @@ def semantic_train_smoke(p,a):
     print('synthetic semantic gradients and checkpoint passed',flush=True)
 
 
-def _synthetic(grid,mask,k):
+def _synthetic(grid,mask,k,binding):
     h,w=grid.feature_hw;ids=torch.arange(h*w,device=mask.device)
     classes=((ids%w)//max(1,w//k))%k
     probabilities=torch.nn.functional.one_hot(classes,k).float()[None].expand(len(mask),-1,-1)*mask.flatten(1)[:,:,None]
     space=SemanticSpace('synthetic_test',k,'synthetic-spatial-boundary-fixture','1','synthetic_fixture')
-    return SyntheticProvider(space).provide_probabilities(probabilities,grid,mask)
+    return SyntheticProvider(space).provide_probabilities(probabilities,grid,mask,binding=binding)
 
 
 def guard(uuid):
@@ -150,17 +150,20 @@ def benchmark(p,a):
             if a.device.startswith('cuda'):guard(a.gpu_uuid)
             data=ds.read_images(index)  # ORIGINAL images, no GT warp/affine read for inference validity.
             inputs=tensors(data);features=module.matcher.encode(*inputs)
+            bindings=tuple(ImageBinding((ds.samples[index]['pair_id'],),side,'original_uint8_to_float32_div255/native/v1',
+                image_content_hashes(inputs[i])) for i,side in enumerate(['optical','sar']))
             grids=[GridMetadata.native((256,256),tuple(features[side+'_coarse'].shape[-2:])) for side in ['optical','sar']]
             validities=[align_validity(inputs[2+i],grids[i]) for i in range(2)]
             refs=[OriginalFeatureReference(features[side+'_descriptors'],features[side+'_fine'],grids[i].coordinates(inputs[2+i]),
                 GridMetadata.native((256,256),tuple(features[side+'_fine'].shape[-2:])).coordinates(inputs[2+i])) for i,side in enumerate(['optical','sar'])]
-            precomputed=[_synthetic(grids[i],validities[i].valid_mask,p['semantic_smoke']['k']) for i in range(2)] if use_semantic and a.source=='precomputed' else [None,None]
+            precomputed=[_synthetic(grids[i],validities[i].valid_mask,p['semantic_smoke']['k'],bindings[i]) for i in range(2)] if use_semantic and a.source=='precomputed' else [None,None]
             def run():
                 if a.source=='online':
-                    output=module(*tensors(data))
+                    output=module(*tensors(data),image_bindings=bindings if use_semantic else None)
                     associations=module.associate(output,0)
                 else:
-                    results=[module.compressors[i](refs[i],validities[i].valid_mask,precomputed[i]) for i in range(2)]
+                    sem=[PrecomputedProvider(precomputed[i].semantic_space_metadata).provide(precomputed[i],grids[i],validities[i].valid_mask,binding=bindings[i]) for i in range(2)] if use_semantic else [None,None]
+                    results=[module.compressors[i](refs[i],validities[i].valid_mask,sem[i]) for i in range(2)]
                     output=correlate_representations(*(r.representation for r in results),module.matcher.log_temperature,module.matcher.no_match)
                     output.update(compression_results=tuple(results),semantic_outputs=tuple(precomputed))
                     associations=module.associate(output,0)
@@ -185,9 +188,9 @@ def benchmark(p,a):
             if use_semantic:
                 for i,side in enumerate(['optical','sar']):
                     if a.source=='online':
-                        sem[i],profile[side+'_semantic_ms']=timed(a.device,lambda i=i,side=side:semantic_provider.forward_single(side,current_features[side+'_coarse'],grids[i],validities[i]))
+                        sem[i],profile[side+'_semantic_ms']=timed(a.device,lambda i=i,side=side:semantic_provider.forward_single(side,current_features[side+'_coarse'],grids[i],validities[i],binding=bindings[i]))
                     else:
-                        sem[i],profile[side+'_semantic_ms']=timed(a.device,lambda i=i:PrecomputedProvider(precomputed[i].semantic_space_metadata).provide(precomputed[i],grids[i],validities[i].valid_mask))
+                        sem[i],profile[side+'_semantic_ms']=timed(a.device,lambda i=i:PrecomputedProvider(precomputed[i].semantic_space_metadata).provide(precomputed[i],grids[i],validities[i].valid_mask,binding=bindings[i]))
             else:profile.update(optical_semantic_ms=0.,sar_semantic_ms=0.)
             results=[]
             for i,side in enumerate(['optical','sar']):
@@ -216,6 +219,7 @@ def benchmark(p,a):
                         original_compression=base.statistics))
             examples.append(dict(index=index,pair_id=ds.samples[index]['pair_id'],profile=profile,semantic_diagnostics=diagnostics,
                 support_sha256=support_hashes,
+                image_bindings=[asdict(binding) for binding in bindings],
                 group_size_ranges=[dict(minimum=int(r.group_sizes.min()),maximum=int(r.group_sizes.max())) for r in results],
                 validity_source='original_image_extent_no_nodata_default_valid; no SAR brightness or geometric GT',
                 image_sha256={key:ds.samples[index][key] for key in ['optical_sha256','sar_sha256']}))
@@ -240,7 +244,7 @@ def benchmark(p,a):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('command',choices=['semantic-smoke','benchmark'])
-    ap.add_argument('--config',default='configs/semantic_compression_m1_smoke.json');ap.add_argument('--output',required=True)
+    ap.add_argument('--config',default='configs/m1_contract_fixes_smoke.json');ap.add_argument('--output',required=True)
     ap.add_argument('--device',default='cuda');ap.add_argument('--gpu-uuid');ap.add_argument('--path',choices=['identity','uniform','structure','semantic'],default='semantic')
     ap.add_argument('--source',choices=['precomputed','online'],default='online');a=ap.parse_args()
     p=json.loads(Path(a.config).read_text())

@@ -5,6 +5,7 @@ from ..identity import OriginalFeatureReference
 from ..representation_matching import RepresentationMatcher,correlate_representations
 from .grid import GridMetadata,align_validity
 from .compression import CompressionConfig,LocalCompressor
+from .semantic import PrecomputedProvider,image_content_hashes
 
 
 @dataclass(frozen=True)
@@ -33,11 +34,19 @@ class ModuleOneMatcher(nn.Module):
     def train(self,mode=True):
         super().train(mode);self.matcher.eval();return self
 
-    def forward(self,optical,sar_aug,optical_valid_mask,sar_aug_valid_mask):
+    def forward(self,optical,sar_aug,optical_valid_mask,sar_aug_valid_mask,*,image_bindings=None):
         cfg=self.config
         if not cfg.enabled or (cfg.optical.mode==cfg.sar.mode=='identity'):
             # Exactly v2: do not run a semantic head on a no-compression path.
             return self.matcher(optical,sar_aug,optical_valid_mask,sar_aug_valid_mask)
+        if image_bindings is not None:
+            if len(image_bindings)!=2:raise ValueError('Expected optical and SAR image bindings')
+            for image,modality,binding in zip([optical,sar_aug],['optical','sar'],image_bindings):
+                binding.check_request(modality,len(image))
+                if binding.input_sha256 and image_content_hashes(image)!=binding.input_sha256:
+                    raise ValueError('Image content hash differs from declared semantic binding')
+        if cfg.optical.mode==cfg.sar.mode=='semantic' and isinstance(self.semantic_provider,PrecomputedProvider) and self.sar_provider is None:
+            raise ValueError('Precomputed optical cache cannot be shared implicitly with SAR; bind an explicit SAR provider')
         features=self.matcher.encode(optical,sar_aug,optical_valid_mask,sar_aug_valid_mask)
         reps=[];semantics=[];results=[];validities=[]
         for idx,(side,modality,pixels,spec) in enumerate([
@@ -51,7 +60,8 @@ class ModuleOneMatcher(nn.Module):
             if spec.mode=='semantic':
                 provider=self.sar_provider if idx==1 and self.sar_provider is not None else self.semantic_provider
                 if provider is None:raise ValueError('Semantic mode requires an explicitly configured provider for this image')
-                semantic=provider.forward_single(modality,features[side+'_coarse'],grid,validity)
+                binding=None if image_bindings is None else image_bindings[idx]
+                semantic=provider.forward_single(modality,features[side+'_coarse'],grid,validity,binding=binding)
             result=self.compressors[idx](ref,validity.valid_mask,semantic)
             reps.append(result.representation);semantics.append(semantic);results.append(result);validities.append(validity)
         output=correlate_representations(*reps,self.matcher.log_temperature,self.matcher.no_match,self.matcher.check_mode)

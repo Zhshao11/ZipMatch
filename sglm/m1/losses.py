@@ -67,8 +67,12 @@ def paired_js(optical,sar,pairs,pair_supervision_mask):
     bi,oi,si,active=_paired(optical,sar,pairs,pair_supervision_mask)
     n=int(active.sum())
     if not n:return LossResult(_zero(optical,sar),0,dict(skipped='no_reliable_available_pairs',requested=int(pair_supervision_mask.sum())))
-    value=js_divergence(optical.probabilities[bi,oi],sar.probabilities[bi,si])[active].mean()
+    # Independently sampled prototype dropout must not become a consistency target.
+    op=optical.consistency_probabilities if optical.consistency_probabilities is not None else optical.probabilities
+    sp=sar.consistency_probabilities if sar.consistency_probabilities is not None else sar.probabilities
+    value=js_divergence(op[bi,oi],sp[bi,si])[active].mean()
     return LossResult(value,n,dict(distance='symmetric_JS_natural_log',requested=int(pair_supervision_mask.sum()),
+        distribution='pre_prototype_dropout',
         caveat='consistency allows constant solutions; reliability supplied externally, not inferred from geometry'))
 
 

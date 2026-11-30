@@ -9,6 +9,48 @@ from .grid import GridMetadata,GridValidity,align_features
 
 
 @dataclass(frozen=True)
+class ImageBinding:
+    """Caller-owned per-image cache identity. IDs are ordered as the tensor batch.
+
+    preprocessing_id must identify the complete preprocessing recipe, including
+    radiometry/version; spatial transforms are additionally checked via GridMetadata.
+    Optional content hashes are SHA256 of each actual preprocessed CxHxW tensor
+    (dtype/shape + contiguous CPU bytes), not file hashes. Without hashes, sample
+    identity relies on the caller's truthful IDs and is not content authentication.
+    """
+    sample_ids: tuple[str,...]
+    modality: str
+    preprocessing_id: str
+    input_sha256: tuple[str,...] = ()
+
+    def __post_init__(self):
+        if not isinstance(self.sample_ids,tuple) or not self.sample_ids or any(not isinstance(s,str) or not s for s in self.sample_ids):
+            raise ValueError('Binding requires ordered nonempty sample IDs')
+        if self.modality not in ('optical','sar') or not isinstance(self.preprocessing_id,str) or not self.preprocessing_id:
+            raise ValueError('Binding requires modality and explicit preprocessing identity')
+        if self.input_sha256 and (not isinstance(self.input_sha256,tuple) or len(self.input_sha256)!=len(self.sample_ids) or
+            any(not isinstance(h,str) or len(h)!=64 or any(c not in '0123456789abcdef' for c in h) for h in self.input_sha256)):
+            raise ValueError('Binding input hashes must be one lowercase SHA256 per sample')
+
+    def check_request(self,modality,batch_size):
+        if self.modality!=modality or len(self.sample_ids)!=batch_size:
+            raise ValueError('Binding modality/batch differs from requested image')
+
+
+def image_content_hashes(images):
+    """Optional strict content binding; explicit device->CPU transfer, not free."""
+    import hashlib
+    if images.ndim!=4:raise ValueError('Content binding expects BxCxHxW input images')
+    result=[]
+    for sample in images.detach().cpu().contiguous():
+        digest=hashlib.sha256()
+        digest.update(str(sample.dtype).encode());digest.update(str(tuple(sample.shape)).encode())
+        digest.update(sample.reshape(-1).view(torch.uint8).numpy().tobytes())
+        result.append(digest.hexdigest())
+    return tuple(result)
+
+
+@dataclass(frozen=True)
 class SemanticSpace:
     mode: str  # explicit_classes | latent_topics | synthetic_test; never inferred
     k: int
@@ -65,6 +107,9 @@ class SemanticOutput:
     semantic_space_metadata: SemanticSpace
     uncertainty: torch.Tensor | None = None  # entropy/log K, not calibrated error probability
     quality: torch.Tensor | None = None  # optional external/declared proxy in [0,1]
+    consistency_probabilities: torch.Tensor | None = None  # pre-dropout distribution, differentiable
+    prototype_dropout_applied: bool = False
+    image_binding: ImageBinding | None = None
 
     def validate(self,probability_atol=1e-5):
         p,e=self.probabilities,self.embeddings;space=self.semantic_space_metadata
@@ -81,6 +126,16 @@ class SemanticOutput:
         if not torch.allclose(p.sum(-1)[active],torch.ones_like(p.sum(-1)[active]),atol=probability_atol,rtol=0):
             raise ValueError('Usable semantic probabilities must sum to one')
         if bool((p[~active]!=0).any()):raise ValueError('Unavailable/invalid probabilities must be zero, not a trusted class')
+        if self.prototype_dropout_applied and self.consistency_probabilities is None:
+            raise ValueError('Prototype dropout requires an undropped consistency distribution')
+        clean=self.consistency_probabilities
+        if clean is not None:
+            if clean.shape!=p.shape or clean.device!=p.device or not clean.is_floating_point() or not bool(torch.isfinite(clean).all()) or bool((clean<0).any()):
+                raise ValueError('Invalid pre-dropout consistency probabilities')
+            if not torch.allclose(clean.sum(-1)[active],torch.ones_like(clean.sum(-1)[active]),atol=probability_atol,rtol=0) or bool((clean[~active]!=0).any()):
+                raise ValueError('Pre-dropout probabilities must normalize on available positions and be zero elsewhere')
+        if self.image_binding is not None and len(self.image_binding.sample_ids)!=b:
+            raise ValueError('Semantic image binding batch mismatch')
         for name,value in [('uncertainty',self.uncertainty),('quality',self.quality)]:
             if value is not None and (value.shape!=(b,n) or value.device!=p.device or not bool(torch.isfinite(value).all()) or bool(((value<0)|(value>1)).any())):
                 raise ValueError(f'{name} must be finite BxN in [0,1]')
@@ -96,7 +151,8 @@ class SemanticOutput:
 
 
 class SemanticProvider(Protocol):
-    def forward_single(self,modality:str,feature:torch.Tensor,input_grid:GridMetadata,validity:GridValidity)->SemanticOutput: ...
+    def forward_single(self,modality:str,feature:torch.Tensor,input_grid:GridMetadata,validity:GridValidity,
+                       *,binding:ImageBinding|None=None)->SemanticOutput: ...
 
 
 class FeatureAdapter(nn.Module):
@@ -127,7 +183,7 @@ class PrototypeBank(nn.Module):
         self.register_buffer('temperature',torch.tensor(float(temperature)))
         self.epsilon=epsilon;self.prototype_dropout=prototype_dropout
 
-    def forward(self,embeddings):
+    def distributions(self,embeddings):
         if embeddings.ndim<2 or embeddings.shape[-1]!=self.prototypes.shape[-1] or not embeddings.is_floating_point():
             raise ValueError('Prototype assignment expects floating [...,embedding_dim]')
         if not bool(torch.isfinite(embeddings).all()) or not bool(torch.isfinite(self.prototypes).all()):raise ValueError('Nonfinite embeddings/prototypes')
@@ -137,11 +193,19 @@ class PrototypeBank(nn.Module):
         prototypes=F.normalize(weights,dim=-1,eps=self.epsilon)
         usable=(embeddings.norm(dim=-1)>self.epsilon)&(weights.norm(dim=-1)>self.epsilon).any()
         logits=normalized@prototypes.T/self.temperature
+        # Pair consistency always uses this distribution, never stochastic masks.
+        # No other image or pair state enters this single-image computation.
+        clean=logits.softmax(-1)
         if self.training and self.prototype_dropout:
             keep=torch.rand(len(weights),device=weights.device)>=self.prototype_dropout
             if not bool(keep.any()):keep[0]=True
             logits=logits.masked_fill(~keep,-torch.inf)
-        return logits.softmax(-1),normalized,usable
+        probabilities=logits.softmax(-1) if self.training and self.prototype_dropout else clean
+        return probabilities,normalized,usable,clean
+
+    def forward(self,embeddings):
+        probabilities,normalized,usable,_=self.distributions(embeddings)
+        return probabilities,normalized,usable
 
 
 class DualBranchProvider(nn.Module):
@@ -165,33 +229,44 @@ class DualBranchProvider(nn.Module):
         if state_dict.get('_extra_state')!=self.get_extra_state():raise ValueError('Checkpoint semantic space mismatch before parameter loading')
         return super().load_state_dict(state_dict,strict=strict,assign=assign)
 
-    def forward_single(self,modality,feature,input_grid,validity):
+    def forward_single(self,modality,feature,input_grid,validity,*,binding=None):
         if modality not in self.heads:raise ValueError('Semantic modality must be optical or sar')
+        if binding is not None:binding.check_request(modality,len(feature))
         if validity.metadata.image_hw!=input_grid.image_hw:raise ValueError('Provider image/grid mismatch')
         x=self.adapter(feature,input_grid,validity.metadata)
         if x.shape[0]!=validity.valid_mask.shape[0] or x.device!=validity.valid_mask.device:raise ValueError('Provider batch/device mismatch')
         # Prevent invalid feature values leaking through convolution into valid cells.
         x=x*validity.valid_mask[:,None]
         embeddings=self.heads[modality](x).flatten(2).transpose(1,2)
-        p,e,usable=self.prototype_bank(embeddings)
+        p,e,usable,clean=self.prototype_bank.distributions(embeddings)
         valid=validity.valid_mask.flatten(1);available=valid&usable
+        dropout_applied=bool(self.training and self.prototype_bank.prototype_dropout)
         p=torch.where(available[:,:,None],p,0.)
+        clean=torch.where(available[:,:,None],clean,0.) if dropout_applied else p
         e=torch.where(valid[:,:,None],e,0.)
         entropy=-(p*p.clamp_min(torch.finfo(p.dtype).tiny).log()).sum(-1)/math.log(self.space.k)
         entropy=torch.where(available,entropy.clamp(0,1),torch.ones_like(entropy))
-        return SemanticOutput(p,e,available,valid,validity.metadata,self.space,entropy).validate()
+        return SemanticOutput(p,e,available,valid,validity.metadata,self.space,entropy,
+            consistency_probabilities=clean,
+            prototype_dropout_applied=dropout_applied,
+            image_binding=binding).validate()
 
 
 class PrecomputedProvider:
     def __init__(self,expected_space:SemanticSpace,output:SemanticOutput|None=None):
         self.expected_space=expected_space;self.output=output
 
-    def forward_single(self,modality,feature,input_grid,validity):
+    def forward_single(self,modality,feature,input_grid,validity,*,binding=None):
         if modality not in ('optical','sar'):raise ValueError('Unknown precomputed modality')
         if self.output is None:raise ValueError('Bind a single-image precomputed output before calling forward_single')
-        return self.provide(self.output,validity.metadata,validity.valid_mask)
+        if binding is None:raise ValueError('Precomputed semantics require explicit sample/modality/preprocessing binding')
+        binding.check_request(modality,len(validity.valid_mask))
+        return self.provide(self.output,validity.metadata,validity.valid_mask,binding=binding)
 
-    def provide(self,output:SemanticOutput,expected_grid:GridMetadata,expected_valid_mask):
+    def provide(self,output:SemanticOutput,expected_grid:GridMetadata,expected_valid_mask,*,binding:ImageBinding):
+        if output.image_binding is None or output.image_binding!=binding:
+            raise ValueError('Precomputed sample/modality/preprocessing/content binding mismatch')
+        binding.check_request(binding.modality,len(expected_valid_mask))
         if output.semantic_space_metadata!=self.expected_space:raise ValueError('Precomputed semantic space/classes/version/checkpoint identity mismatch')
         if output.grid_metadata!=expected_grid:raise ValueError('Precomputed semantic coordinate/grid metadata mismatch')
         output.validate()
@@ -205,12 +280,12 @@ class SyntheticProvider(PrecomputedProvider):
         if space.mode!='synthetic_test':raise ValueError('Synthetic provider requires synthetic_test metadata')
         super().__init__(space)
 
-    def provide_probabilities(self,probabilities,grid,valid_mask,available_mask=None):
+    def provide_probabilities(self,probabilities,grid,valid_mask,available_mask=None,*,binding:ImageBinding):
         valid=valid_mask.flatten(1)
         available=valid if available_mask is None else available_mask.flatten(1)
         p=probabilities
         if p.ndim==4:
             if p.shape[1:3]!=grid.feature_hw:raise ValueError('Synthetic probability spatial grid mismatch')
             p=p.flatten(1,2)
-        output=SemanticOutput(p,p,available,valid,grid,self.expected_space)
-        return self.provide(output,grid,valid)
+        output=SemanticOutput(p,p,available,valid,grid,self.expected_space,image_binding=binding)
+        return self.provide(output,grid,valid,binding=binding)

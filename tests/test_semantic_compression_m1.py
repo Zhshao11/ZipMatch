@@ -13,7 +13,7 @@ from sglm.identity_supervision import require_native_identity
 from sglm.t02.data import load_t02_config
 from sglm.m1.grid import GridMetadata,prepare_validity,align_validity,align_features
 from sglm.m1.semantic import (SemanticSpace,SemanticOutput,DualBranchProvider,PrototypeBank,
-    PrecomputedProvider,SyntheticProvider,js_divergence)
+    PrecomputedProvider,SyntheticProvider,js_divergence,ImageBinding,image_content_hashes)
 from sglm.m1.losses import (masked_class_ce,bilateral_class_ce,paired_js,embedding_contrast,
     batch_occupancy_regularizer,embedding_variance_regularizer)
 from sglm.m1.compression import CompressionConfig,LocalCompressor
@@ -138,7 +138,7 @@ def test_private_heads_single_bank_independence_and_checkpoint():
         for z in p.heads['sar'].parameters():z.add_(10)
     after=p.forward_single('optical',x,g,v)
     assert torch.equal(before.probabilities,after.probabilities)
-    assert set(inspect.signature(p.forward_single).parameters)=={'modality','feature','input_grid','validity'}
+    assert set(inspect.signature(p.forward_single).parameters)=={'modality','feature','input_grid','validity','binding'}
     buffer=io.BytesIO();torch.save(p.state_dict(),buffer);buffer.seek(0)
     clone,_,_,_=provider_fixture();clone.load_state_dict(torch.load(buffer,weights_only=False));clone.eval()
     assert torch.equal(after.probabilities,clone.forward_single('optical',x,g,v).probabilities)
@@ -177,13 +177,15 @@ def test_semantic_output_content_validation(bad):
 
 def test_precomputed_space_and_grid_identity_not_only_shapes():
     grid,mask,_=fixture();output=semantics(grid,mask)
+    binding=ImageBinding(('test-image',),'optical','fixture-preprocessing-v1')
+    output=replace(output,image_binding=binding)
     provider=PrecomputedProvider(space(),output)
-    assert provider.provide(output,grid,mask) is output
-    with pytest.raises(ValueError,match='space'):provider.provide(replace(output,semantic_space_metadata=replace(space(),version='v2')),grid,mask)
+    assert provider.provide(output,grid,mask,binding=binding) is output
+    with pytest.raises(ValueError,match='space'):provider.provide(replace(output,semantic_space_metadata=replace(space(),version='v2')),grid,mask,binding=binding)
     wrong=GridMetadata((8,8),(4,4),(12,12),(1,2),(8,8),(8,8),(0,0,0,0))
-    with pytest.raises(ValueError,match='coordinate'):provider.provide(replace(output,grid_metadata=wrong),grid,mask)
+    with pytest.raises(ValueError,match='coordinate'):provider.provide(replace(output,grid_metadata=wrong),grid,mask,binding=binding)
     with pytest.raises(ValueError):SyntheticProvider(space('latent_topics'))
-    assert provider.forward_single('optical',None,grid,align_validity(torch.ones(1,8,8,dtype=torch.bool),grid)) is output
+    assert provider.forward_single('optical',None,grid,align_validity(torch.ones(1,8,8,dtype=torch.bool),grid),binding=binding) is output
 
 
 def test_boundaries_are_four_neighbors_and_js_zeros_are_stable():

@@ -27,6 +27,7 @@ def spatial_shuffle_within_cells(output,cell_hw,seed):
     if min(ch,cw)<1:raise ValueError('Cell dimensions must be positive')
     generator=torch.Generator(device='cpu').manual_seed(seed)
     p=output.probabilities.clone();e=output.embeddings.clone()
+    clean=None if output.consistency_probabilities is None else output.consistency_probabilities.clone()
     uncertainty=None if output.uncertainty is None else output.uncertainty.clone()
     quality=None if output.quality is None else output.quality.clone()
     for b in range(len(p)):
@@ -37,9 +38,10 @@ def spatial_shuffle_within_cells(output,cell_hw,seed):
                 indices=torch.tensor(ids,dtype=torch.long,device=p.device)
                 perm=indices[torch.randperm(len(ids),generator=generator).to(p.device)]
                 p[b,indices]=output.probabilities[b,perm];e[b,indices]=output.embeddings[b,perm]
+                if clean is not None:clean[b,indices]=output.consistency_probabilities[b,perm]
                 if uncertainty is not None:uncertainty[b,indices]=output.uncertainty[b,perm]
                 if quality is not None:quality[b,indices]=output.quality[b,perm]
-    return replace(output,probabilities=p,embeddings=e,uncertainty=uncertainty,quality=quality).validate()
+    return replace(output,probabilities=p,embeddings=e,uncertainty=uncertainty,quality=quality,consistency_probabilities=clean).validate()
 
 
 def offline_support_recall(optical_rep,sar_rep,associations,member_pairs,pair_mask):

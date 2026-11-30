@@ -1,5 +1,9 @@
 # Semantically Guided Lightweight Matching
 
+## 模块一契约修正（2026-11-30）
+
+当前默认恢复4×4空间单元（32×32粗格上64单元、每组最多16成员），配对JS使用dropout前分布，预计算语义必须绑定样本/模态/预处理及可选内容哈希。新配置 `configs/m1_contract_fixes_smoke.json`，新结果 `reports/m1_contract_fixes/`；旧8×8配置/结果保留，与新配置不等价。详见[接口文档](docs/SEMANTIC_COMPRESSION_M1_zh.md)。
+
 ## 模块一参考实现（2026-11-30）
 
 新增[可替换双分支语义与固定预算局部集合压缩](docs/SEMANTIC_COMPRESSION_M1_zh.md)，默认关闭，冻结v1/v2及旧入口保持不变。支持独立语义头/单一共享原型、预计算/测试provider、独立语义损失和identity/uniform/structure/semantic四条路径；压缩只到原v2代表关联，多成员定位与匹配训练仍拒绝。正式语义模式未决定，当前仅随机/合成冒烟和实现开销，不报告压缩SR或语义精度。结果另见 `reports/semantic_compression_m1/`。

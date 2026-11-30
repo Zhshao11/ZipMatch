@@ -341,6 +341,11 @@ def test_association_uses_reduced_features_only_different_budgets_and_guards():
     with pytest.raises(NotImplementedError):require_native_identity(out)
     recall=offline_support_recall(o,s,[a],torch.tensor([[[0,0],[1,1],[2,2]]]),torch.ones(1,3,dtype=torch.bool))
     assert recall[0]['denominator']==3 and recall[0]['potential_member_comparisons']>=0
+    empty=replace(a,valid_mask=torch.zeros_like(a.valid_mask))
+    recall=offline_support_recall(o,s,[empty],torch.tensor([[[0,0],[1,1],[2,2]]]),torch.ones(1,3,dtype=torch.bool))
+    assert recall[0]['source_coverage']['selected_member_fraction']==0
+    assert recall[0]['source_coverage']['partition_valid_member_fraction']==1
+    assert recall[0]['hits']==0 and recall[0]['source_coverage']['selected_grid4x4_occupied']==0
 
 
 def test_opt_in_pipeline_disabled_exact_no_semantic_module_and_frozen_backbone():

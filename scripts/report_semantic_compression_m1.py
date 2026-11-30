@@ -49,6 +49,9 @@ def main():
     for artifact in artifacts:
         prov=artifact['provenance'];assert prov['code_revision']==revision and prov['source_sha256']==hashes
         assert not prov['semantic_quality_claim'] and not prov['registration_SR_reported'] and not prov['compressed_matching_training']
+    for path in ['identity','uniform','structure']:
+        cached=read(out/f'precomputed_{path}/diagnostic.json');online=read(out/f'online_{path}/diagnostic.json')
+        assert [e['support_sha256'] for e in cached['examples']]==[e['support_sha256'] for e in online['examples']]
     for file,digest in hashes.items():assert hashlib.sha256(Path(file).read_bytes()).hexdigest()==digest,file
     summary=dict(passed=True,date='2026-11-30',code_revision=revision,base_revision=config['expected_base_revision'],
         tests=dict(total=int(tests['tests']),passed=int(tests['tests'])-int(tests['skipped']),skipped=int(tests['skipped']),failed=0),
@@ -78,7 +81,7 @@ def main():
         '概率合法性atol1e-5/rtol0；覆盖率手工例atol1e-7/rtol0；合并代价独立穷举atol1e-12/rtol0；聚合独立期望atol1e-7/rtol0；分组/成员映射/路径对照/checkpoint和旧回归均精确比较。继承坐标测试FP64 atol1e-12、整数转FP32 atol1e-6，均rtol0。', '',
         f"实际参数：optical={count['optical']}、SAR={count['sar']}、单一共享prototype bank={count['shared_prototype_bank']}、总计={count['total']}；架构规格：{json.dumps(config['semantic_smoke'],ensure_ascii=False)}。", '',
         f"GPU只做3步合成语义loss优化，batch2、4×6特征格、FP32，双侧48×2个合成类监督位置、24个显式可靠配对/负样本anchor。每步光学头、SAR头、共享原型梯度均有限非零；独立checkpoint加载逐位重放通过，空可靠监督count0且可反传零值。总loss序列为{summary['synthetic_losses']}。", '',
-        '这不是匹配训练：使用独立语义loss，合成类别/对应/负样本显式声明，不通过identity匹配桥；没有OS人工语义标签或可靠预训练权重。CPU预检另独立做过3步，没有作为正式预训练或接力训练。loss下降、主题占用均匀或随机分组变化不能当真实语义证据。', '',
+        '这不是匹配训练：使用独立语义loss，合成类别/对应/负样本显式声明，不通过identity匹配桥；没有OS人工语义标签或可靠预训练权重。最终3步之外，CPU预检和GPU预验收各独立做过3步，均从随机初始化开始，未接力训练。loss下降、主题占用均匀或随机分组变化不能当真实语义证据。', '',
         '## 小样本实现开销', '',
         '| 语义来源/边界 | 路径 | 中位ms | P90ms | 峰值allocated MiB | 实际相关矩阵 |',
         '| --- | --- | ---: | ---: | ---: | --- |',

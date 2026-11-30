@@ -63,10 +63,12 @@ def offline_support_recall(optical_rep,sar_rep,associations,member_pairs,pair_ma
                 if not bool(rep.representative_valid_mask[b,group]):continue
                 start,end=rep.support_offsets[b,group:group+2].cpu().tolist()
                 ids=rep.support_indices[b,start:end].cpu()
-                if bool((mapping[ids]>=0).any()):raise ValueError('Offline recall requires unique member ownership')
+                if len(ids.unique())!=len(ids) or bool((mapping[ids]>=0).any()):raise ValueError('Offline recall requires unique member ownership')
                 mapping[ids]=group
             owners.append(mapping)
         selected={(int(i),int(j)) for i,j,v in zip(a.source_ids.cpu(),a.target_ids.cpu(),a.valid_mask.cpu()) if bool(v)}
+        if a.batch_index!=b or any(not (0<=i<optical_rep.budget and 0<=j<sar_rep.budget) for i,j in selected):
+            raise ValueError('Offline selected association batch/representative IDs invalid')
         truth=member_pairs[b][pair_mask[b]].cpu();hits=0
         if len(truth) and (bool((truth<0).any()) or bool((truth[:,0]>=len(owners[0])).any()) or bool((truth[:,1]>=len(owners[1])).any())):
             raise ValueError('Offline denominator member ID out of range')
@@ -74,8 +76,16 @@ def offline_support_recall(optical_rep,sar_rep,associations,member_pairs,pair_ma
         sizes_o=(optical_rep.support_offsets[b,1:]-optical_rep.support_offsets[b,:-1]).cpu()
         sizes_s=(sar_rep.support_offsets[b,1:]-sar_rep.support_offsets[b,:-1]).cpu()
         potential=sum(int(sizes_o[i])*int(sizes_s[j]) for i,j in selected)
+        coverage=[]
+        for side,(rep,owner) in enumerate(zip([optical_rep,sar_rep],owners)):
+            selected_groups={edge[side] for edge in selected}
+            chosen=torch.tensor([int(value) in selected_groups for value in owner],dtype=torch.bool)
+            ids=torch.where(chosen)[0];h,w=rep.original_feature_reference.coarse_coordinates.feature_hw
+            occupied={(min(3,(int(i)//w)*4//h),min(3,(int(i)%w)*4//w)) for i in ids}
+            coverage.append(dict(selected_member_fraction=float(chosen.float().mean()),selected_grid4x4_occupied=len(occupied),
+                partition_valid_member_fraction=float((owner>=0).float().mean())))
         records.append(dict(denominator=len(truth),hits=hits,recall=hits/len(truth) if len(truth) else None,
             candidate_edges=len(selected),potential_member_comparisons=potential,
-            source_member_coverage=float((owners[0]>=0).float().mean()),target_member_coverage=float((owners[1]>=0).float().mean()),
+            source_coverage=coverage[0],target_coverage=coverage[1],
             interpretation='potential comparisons, NOT executed fine-localization FLOPs; compare recall only with comparable candidate/member budgets'))
     return records

@@ -196,6 +196,12 @@ def benchmark(p,a):
                 profile[side+'_compressor_substages']=result.statistics.get('timing_ms',{})
             output,profile['correlate_ms']=timed(a.device,lambda:correlate_representations(*(r.representation for r in results),module.matcher.log_temperature,module.matcher.no_match))
             associations,profile['decode_ms']=timed(a.device,lambda:associate_representatives(output,0,module.matcher.min_probability,module.matcher.mutual))
+            support_hashes=[]
+            for result in results:
+                digest=hashlib.sha256()
+                digest.update(result.representation.support_indices.cpu().numpy().tobytes())
+                digest.update(result.representation.support_offsets.cpu().numpy().tobytes())
+                support_hashes.append(digest.hexdigest())
             diagnostics=[]
             if use_semantic:
                 for i in range(2):
@@ -209,6 +215,7 @@ def benchmark(p,a):
                         spatial_shuffle_changed_grouping=not torch.equal(base.representation.support_indices,shuffle.representation.support_indices),
                         original_compression=base.statistics))
             examples.append(dict(index=index,pair_id=ds.samples[index]['pair_id'],profile=profile,semantic_diagnostics=diagnostics,
+                support_sha256=support_hashes,
                 group_size_ranges=[dict(minimum=int(r.group_sizes.min()),maximum=int(r.group_sizes.max())) for r in results],
                 validity_source='original_image_extent_no_nodata_default_valid; no SAR brightness or geometric GT',
                 image_sha256={key:ds.samples[index][key] for key in ['optical_sha256','sar_sha256']}))

@@ -1,5 +1,9 @@
 # Semantically Guided Lightweight Matching
 
+## 模块一参考实现（2026-11-30）
+
+新增[可替换双分支语义与固定预算局部集合压缩](docs/SEMANTIC_COMPRESSION_M1_zh.md)，默认关闭，冻结v1/v2及旧入口保持不变。支持独立语义头/单一共享原型、预计算/测试provider、独立语义损失和identity/uniform/structure/semantic四条路径；压缩只到原v2代表关联，多成员定位与匹配训练仍拒绝。正式语义模式未决定，当前仅随机/合成冒烟和实现开销，不报告压缩SR或语义精度。结果另见 `reports/semantic_compression_m1/`。
+
 ## 表示匹配接口修正 v2（2026-11-29）
 
 新增[表示驱动的关联与检查模式](docs/REPRESENTATION_PIPELINE_V2_zh.md)：实际关联读取两侧代表特征，直接输出整数代表ID，使用各侧实际数量；固定预算和成员CSR契约明确。正常/严格模式分开，identity监督桥经可替换定位接口；[压缩代表监督设计稿](docs/REPRESENTATIVE_SUPERVISION_DESIGN_zh.md)单独列明一对多质量分配，尚未实现压缩训练。冻结v1与旧loss保持原样，结果另见 `reports/representation_pipeline_v2/`。

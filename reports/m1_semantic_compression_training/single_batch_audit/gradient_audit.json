@@ -1,0 +1,1982 @@
+{
+  "gate_passed": false,
+  "expected_stop": true,
+  "blockers": [
+    "NO_GRADIENT_FROM_REPRESENTATIVE_FIDELITY_TO_SEMANTIC_PARAMETERS",
+    "NO_AUDITED_REPRESENTATIVE_TRAINING_OBJECTIVE",
+    "FORMAL_SEMANTIC_MODE_UNDECIDED",
+    "M1_SEMANTIC_SUPERVISION_AND_RELIABLE_PAIR_MASK_NOT_PROVIDED"
+  ],
+  "shapes": {
+    "optical_coarse": [
+      1,
+      64,
+      32,
+      32
+    ],
+    "sar_coarse": [
+      1,
+      64,
+      32,
+      32
+    ],
+    "optical_fine": [
+      1,
+      16,
+      128,
+      128
+    ],
+    "sar_fine": [
+      1,
+      16,
+      128,
+      128
+    ],
+    "optical_descriptors": [
+      1,
+      1024,
+      32
+    ],
+    "sar_descriptors": [
+      1,
+      1024,
+      32
+    ],
+    "coarse_correlation": [
+      1,
+      256,
+      128
+    ]
+  },
+  "representative_shapes": [
+    [
+      1,
+      256,
+      32
+    ],
+    [
+      1,
+      128,
+      32
+    ]
+  ],
+  "parameters": {
+    "trainable_count": 10552,
+    "frozen_count": 37219,
+    "trainable": [
+      {
+        "name": "semantic_provider.heads.optical.layers.0.weight",
+        "shape": [
+          8,
+          64,
+          3,
+          3
+        ],
+        "numel": 4608
+      },
+      {
+        "name": "semantic_provider.heads.optical.layers.0.bias",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.optical.layers.1.weight",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.optical.layers.1.bias",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.optical.layers.3.weight",
+        "shape": [
+          8,
+          8,
+          3,
+          3
+        ],
+        "numel": 576
+      },
+      {
+        "name": "semantic_provider.heads.optical.layers.3.bias",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.optical.layers.4.weight",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.optical.layers.4.bias",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.optical.layers.6.weight",
+        "shape": [
+          4,
+          8,
+          1,
+          1
+        ],
+        "numel": 32
+      },
+      {
+        "name": "semantic_provider.heads.optical.layers.6.bias",
+        "shape": [
+          4
+        ],
+        "numel": 4
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.0.weight",
+        "shape": [
+          8,
+          64,
+          3,
+          3
+        ],
+        "numel": 4608
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.0.bias",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.1.weight",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.1.bias",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.3.weight",
+        "shape": [
+          8,
+          8,
+          3,
+          3
+        ],
+        "numel": 576
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.3.bias",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.4.weight",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.4.bias",
+        "shape": [
+          8
+        ],
+        "numel": 8
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.6.weight",
+        "shape": [
+          4,
+          8,
+          1,
+          1
+        ],
+        "numel": 32
+      },
+      {
+        "name": "semantic_provider.heads.sar.layers.6.bias",
+        "shape": [
+          4
+        ],
+        "numel": 4
+      },
+      {
+        "name": "semantic_provider.prototype_bank.prototypes",
+        "shape": [
+          4,
+          4
+        ],
+        "numel": 16
+      }
+    ],
+    "frozen": [
+      {
+        "name": "matcher.log_temperature",
+        "shape": [],
+        "numel": 1
+      },
+      {
+        "name": "matcher.no_match",
+        "shape": [],
+        "numel": 1
+      },
+      {
+        "name": "matcher.backbone.adapters.0.0.weight",
+        "shape": [
+          16,
+          3,
+          3,
+          3
+        ],
+        "numel": 432
+      },
+      {
+        "name": "matcher.backbone.adapters.0.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.adapters.0.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.adapters.1.0.weight",
+        "shape": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "numel": 144
+      },
+      {
+        "name": "matcher.backbone.adapters.1.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.adapters.1.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.dw.conv.weight",
+        "shape": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "numel": 144
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.dw.bn.norms.0.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.dw.bn.norms.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.dw.bn.norms.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.dw.bn.norms.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.pw.conv.weight",
+        "shape": [
+          16,
+          16,
+          1,
+          1
+        ],
+        "numel": 256
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.pw.bn.norms.0.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.pw.bn.norms.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.pw.bn.norms.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.0.pw.bn.norms.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.dw.conv.weight",
+        "shape": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "numel": 144
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.dw.bn.norms.0.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.dw.bn.norms.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.dw.bn.norms.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.dw.bn.norms.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.pw.conv.weight",
+        "shape": [
+          16,
+          16,
+          1,
+          1
+        ],
+        "numel": 256
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.pw.bn.norms.0.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.pw.bn.norms.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.pw.bn.norms.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.0.1.pw.bn.norms.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.dw.conv.weight",
+        "shape": [
+          32,
+          1,
+          3,
+          3
+        ],
+        "numel": 288
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.dw.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.dw.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.dw.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.dw.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.pw.conv.weight",
+        "shape": [
+          32,
+          32,
+          1,
+          1
+        ],
+        "numel": 1024
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.pw.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.pw.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.pw.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.0.pw.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.dw.conv.weight",
+        "shape": [
+          32,
+          1,
+          3,
+          3
+        ],
+        "numel": 288
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.dw.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.dw.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.dw.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.dw.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.pw.conv.weight",
+        "shape": [
+          32,
+          32,
+          1,
+          1
+        ],
+        "numel": 1024
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.pw.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.pw.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.pw.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.1.1.pw.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.dw.conv.weight",
+        "shape": [
+          64,
+          1,
+          3,
+          3
+        ],
+        "numel": 576
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.dw.bn.norms.0.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.dw.bn.norms.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.dw.bn.norms.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.dw.bn.norms.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.pw.conv.weight",
+        "shape": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "numel": 4096
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.pw.bn.norms.0.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.pw.bn.norms.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.pw.bn.norms.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.0.pw.bn.norms.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.dw.conv.weight",
+        "shape": [
+          64,
+          1,
+          3,
+          3
+        ],
+        "numel": 576
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.dw.bn.norms.0.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.dw.bn.norms.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.dw.bn.norms.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.dw.bn.norms.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.pw.conv.weight",
+        "shape": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "numel": 4096
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.pw.bn.norms.0.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.pw.bn.norms.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.pw.bn.norms.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.1.pw.bn.norms.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.dw.conv.weight",
+        "shape": [
+          64,
+          1,
+          3,
+          3
+        ],
+        "numel": 576
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.dw.bn.norms.0.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.dw.bn.norms.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.dw.bn.norms.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.dw.bn.norms.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.pw.conv.weight",
+        "shape": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "numel": 4096
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.pw.bn.norms.0.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.pw.bn.norms.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.pw.bn.norms.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.stages.2.2.pw.bn.norms.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.down.0.0.conv.weight",
+        "shape": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "numel": 144
+      },
+      {
+        "name": "matcher.backbone.down.0.0.bn.norms.0.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.down.0.0.bn.norms.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.down.0.0.bn.norms.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.down.0.0.bn.norms.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.down.0.1.conv.weight",
+        "shape": [
+          32,
+          16,
+          1,
+          1
+        ],
+        "numel": 512
+      },
+      {
+        "name": "matcher.backbone.down.0.1.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.down.0.1.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.down.0.1.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.down.0.1.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.down.1.0.conv.weight",
+        "shape": [
+          32,
+          1,
+          3,
+          3
+        ],
+        "numel": 288
+      },
+      {
+        "name": "matcher.backbone.down.1.0.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.down.1.0.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.down.1.0.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.down.1.0.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.down.1.1.conv.weight",
+        "shape": [
+          64,
+          32,
+          1,
+          1
+        ],
+        "numel": 2048
+      },
+      {
+        "name": "matcher.backbone.down.1.1.bn.norms.0.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.down.1.1.bn.norms.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.down.1.1.bn.norms.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.down.1.1.bn.norms.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.lateral.0.conv.weight",
+        "shape": [
+          16,
+          16,
+          1,
+          1
+        ],
+        "numel": 256
+      },
+      {
+        "name": "matcher.backbone.lateral.0.bn.norms.0.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.lateral.0.bn.norms.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.lateral.0.bn.norms.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.lateral.0.bn.norms.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.lateral.1.conv.weight",
+        "shape": [
+          32,
+          32,
+          1,
+          1
+        ],
+        "numel": 1024
+      },
+      {
+        "name": "matcher.backbone.lateral.1.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.lateral.1.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.lateral.1.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.lateral.1.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.lateral.2.conv.weight",
+        "shape": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "numel": 4096
+      },
+      {
+        "name": "matcher.backbone.lateral.2.bn.norms.0.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.lateral.2.bn.norms.0.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.lateral.2.bn.norms.1.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.lateral.2.bn.norms.1.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "matcher.backbone.up.0.conv.weight",
+        "shape": [
+          16,
+          32,
+          1,
+          1
+        ],
+        "numel": 512
+      },
+      {
+        "name": "matcher.backbone.up.0.bn.norms.0.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.up.0.bn.norms.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.up.0.bn.norms.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.up.0.bn.norms.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.up.1.conv.weight",
+        "shape": [
+          32,
+          64,
+          1,
+          1
+        ],
+        "numel": 2048
+      },
+      {
+        "name": "matcher.backbone.up.1.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.up.1.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.up.1.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.up.1.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.fuse.0.dw.conv.weight",
+        "shape": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "numel": 144
+      },
+      {
+        "name": "matcher.backbone.fuse.0.dw.bn.norms.0.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.fuse.0.dw.bn.norms.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.fuse.0.dw.bn.norms.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.fuse.0.dw.bn.norms.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.fuse.0.pw.conv.weight",
+        "shape": [
+          16,
+          16,
+          1,
+          1
+        ],
+        "numel": 256
+      },
+      {
+        "name": "matcher.backbone.fuse.0.pw.bn.norms.0.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.fuse.0.pw.bn.norms.0.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.fuse.0.pw.bn.norms.1.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.fuse.0.pw.bn.norms.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "matcher.backbone.fuse.1.dw.conv.weight",
+        "shape": [
+          32,
+          1,
+          3,
+          3
+        ],
+        "numel": 288
+      },
+      {
+        "name": "matcher.backbone.fuse.1.dw.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.fuse.1.dw.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.fuse.1.dw.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.fuse.1.dw.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.fuse.1.pw.conv.weight",
+        "shape": [
+          32,
+          32,
+          1,
+          1
+        ],
+        "numel": 1024
+      },
+      {
+        "name": "matcher.backbone.fuse.1.pw.bn.norms.0.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.fuse.1.pw.bn.norms.0.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.fuse.1.pw.bn.norms.1.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.fuse.1.pw.bn.norms.1.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.backbone.descriptor.weight",
+        "shape": [
+          32,
+          64,
+          1,
+          1
+        ],
+        "numel": 2048
+      },
+      {
+        "name": "matcher.backbone.descriptor.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "matcher.local.log_temperature",
+        "shape": [],
+        "numel": 1
+      },
+      {
+        "name": "matcher.local.project.weight",
+        "shape": [
+          32,
+          16
+        ],
+        "numel": 512
+      }
+    ]
+  },
+  "loss_dependency_probes": {
+    "representative_fidelity": {
+      "purpose": "diagnostic cosine, NOT a new optimized objective",
+      "loss_value": 0.10430379211902618,
+      "requires_grad": false,
+      "has_path_to_semantic_parameters": false,
+      "gradients": null,
+      "reason": "output has no autograd graph; backward cannot train semantic parameters"
+    },
+    "semantic_supervision": {
+      "status": "not_computable",
+      "reason": "no chosen mode/labels/mapped M1 teacher supervision"
+    },
+    "paired_js": {
+      "effective_count": 0,
+      "reliability_ratio": 0.0,
+      "statistics": {
+        "skipped": "no_reliable_available_pairs",
+        "requested": 0
+      },
+      "loss_value": 0.0,
+      "requires_grad": true,
+      "has_path_to_semantic_parameters": true,
+      "nonzero_parameter_tensors": 0,
+      "gradients": {
+        "semantic_provider.heads.optical.layers.0.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.0.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.1.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.1.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.3.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.3.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.4.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.4.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.6.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.6.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.0.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.0.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.1.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.1.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.3.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.3.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.4.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.4.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.6.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.6.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.prototype_bank.prototypes": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        }
+      }
+    },
+    "optional_batch_occupancy": {
+      "purpose": "existing component dependency check only; not selected for training",
+      "effective_count": 1024,
+      "loss_value": 0.7992247343063354,
+      "requires_grad": true,
+      "has_path_to_semantic_parameters": true,
+      "nonzero_parameter_tensors": 11,
+      "gradients": {
+        "semantic_provider.heads.optical.layers.0.weight": {
+          "connected": true,
+          "norm": 8.843667030334473,
+          "nonzero": 4536,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.0.bias": {
+          "connected": true,
+          "norm": 0.611337423324585,
+          "nonzero": 8,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.1.weight": {
+          "connected": true,
+          "norm": 0.27746161818504333,
+          "nonzero": 8,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.1.bias": {
+          "connected": true,
+          "norm": 0.2870877981185913,
+          "nonzero": 8,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.3.weight": {
+          "connected": true,
+          "norm": 2.453935384750366,
+          "nonzero": 576,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.3.bias": {
+          "connected": true,
+          "norm": 0.4954819679260254,
+          "nonzero": 8,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.4.weight": {
+          "connected": true,
+          "norm": 0.5794199109077454,
+          "nonzero": 8,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.4.bias": {
+          "connected": true,
+          "norm": 0.454192578792572,
+          "nonzero": 8,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.6.weight": {
+          "connected": true,
+          "norm": 2.188262939453125,
+          "nonzero": 32,
+          "finite": true
+        },
+        "semantic_provider.heads.optical.layers.6.bias": {
+          "connected": true,
+          "norm": 1.0614299774169922,
+          "nonzero": 4,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.0.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.0.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.1.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.1.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.3.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.3.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.4.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.4.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.6.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.6.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.prototype_bank.prototypes": {
+          "connected": true,
+          "norm": 28.654972076416016,
+          "nonzero": 16,
+          "finite": true
+        }
+      }
+    },
+    "optional_embedding_variance": {
+      "purpose": "existing component dependency check only; not selected for training",
+      "effective_count": 1024,
+      "loss_value": 0.0,
+      "requires_grad": true,
+      "has_path_to_semantic_parameters": true,
+      "nonzero_parameter_tensors": 0,
+      "gradients": {
+        "semantic_provider.heads.optical.layers.0.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.optical.layers.0.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.optical.layers.1.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.optical.layers.1.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.optical.layers.3.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.optical.layers.3.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.optical.layers.4.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.optical.layers.4.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.optical.layers.6.weight": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.optical.layers.6.bias": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        },
+        "semantic_provider.heads.sar.layers.0.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.0.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.1.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.1.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.3.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.3.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.4.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.4.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.6.weight": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.heads.sar.layers.6.bias": {
+          "connected": true,
+          "norm": 0.0,
+          "nonzero": 0,
+          "finite": true
+        },
+        "semantic_provider.prototype_bank.prototypes": {
+          "connected": false,
+          "norm": null,
+          "nonzero": 0,
+          "finite": null
+        }
+      }
+    }
+  },
+  "protected_routes": {
+    "nonidentity_localize": {
+      "rejected": true,
+      "message": "Identity localizer/loss rejects non-identity or multi-member support"
+    },
+    "nonidentity_identity_bridge_gate": {
+      "rejected": true,
+      "message": "Identity localizer/loss rejects non-identity or multi-member support"
+    },
+    "compressed_matching_loss": {
+      "rejected": true,
+      "message": "Module-one semantic losses are separate; compressed matching training remains forbidden. Use the frozen identity bridge only on identity outputs."
+    }
+  },
+  "representative_requires_grad": [
+    false,
+    false
+  ],
+  "semantic_requires_grad": [
+    true,
+    true
+  ],
+  "parameters_changed": [],
+  "max_parameter_update": 0.0,
+  "optimizer_created": false,
+  "optimization_steps": 0,
+  "matching_buffers_unchanged": true,
+  "protected_gradients_present": false,
+  "all_parameter_hashes_unchanged": true,
+  "parameter_update_but_output_unchanged": {
+    "status": "not_tested",
+    "reason": "no parameter update is allowed after failed pretraining gate"
+  },
+  "implicit_cache_reuse": false,
+  "provider_type": "shared learnable provider, modality-private heads; no precomputed cache",
+  "formal_semantic_mode": null,
+  "ground_truth_used_for_compression": false,
+  "training_or_val_comparison": false,
+  "performance": {
+    "single_audit_batch_wall_ms": 162.92280703783035,
+    "formal_timing": false,
+    "warmup": 0,
+    "repeats": 1,
+    "reason": "one diagnostic batch; no latency/acceleration claim"
+  },
+  "provenance": {
+    "base_revision": "c4dca1c5ce505a3e764a296e73b2930424233a37",
+    "current_revision": "252a336b25e078704318ce626d1378b619143d3b",
+    "configuration": {
+      "protocol": "M1-training-readiness-audit-only",
+      "base_revision": "c4dca1c5ce505a3e764a296e73b2930424233a37",
+      "m1_config": "configs/m1_contract_fixes_smoke.json",
+      "seed": 20261130,
+      "train_indices": [
+        0
+      ],
+      "preprocessing_id": "original_uint8/float32_div255/native256/no_geometry/no_teacher/audit-v1",
+      "audit_only": true,
+      "optimizer": null,
+      "training_steps": 0,
+      "loss_recipe": null,
+      "protected_source_sha256": {
+        "sglm/m1/__init__.py": "cb89bbe258877b98b3c98722b7d22c80e389e57cccd4be4dca16206bcb2ca2c4",
+        "sglm/m1/compression.py": "f9f0fcbd8dd40220bd2134bc18e4afa545bd0c56efc30e2bbe9ebc0a5fa96be2",
+        "sglm/m1/diagnostics.py": "9e762edb2705e2729d4ec53b7b80aa39d3cc0d3b14a5b60a7261774b1266f6f5",
+        "sglm/m1/grid.py": "175b54e48bfcc334e9aaf133688bdcefcf4af527ea2dc7e2d858a3080bb0b4c7",
+        "sglm/m1/losses.py": "09eefd812f39a3d3b0c5c7336f13e8cc28bb2abfeba7aeeef4a59f6ddd163d50",
+        "sglm/m1/pipeline.py": "1f92501e7041594d0fc01a1f9810ae1afeabb40bb7d1821310bb4ce496b122af",
+        "sglm/m1/semantic.py": "513a06e7e7ae201eff5bc3d10c260d8c89208d2187ae7965e13269caffc5a7a7",
+        "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+        "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+        "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+        "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+        "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+        "sglm/t03/data.py": "6fa15ce48d3c981c2efc80ed836b3ff79fb405b0eef7a2d13e18aff044bb8e47",
+        "configs/m1_contract_fixes_smoke.json": "986d5b2727bc4fee5a7c3f277b369e0b6829229f84f0e15c3ab8556dc456334c"
+      },
+      "expected_stop": "representative fidelity has no path to semantic parameters; no supervision recipe provided"
+    },
+    "m1_configuration": {
+      "protocol": "ZipMatch-M1-contract-fixes-cell4-cleanJS-cachebinding",
+      "purpose": "implementation_and_synthetic_gradient_smoke_only_not_real_semantic_evidence",
+      "module_enabled_by_default": false,
+      "expected_base_revision": "3a950243ace39094b974302693f55442ed1e3c90",
+      "formal_semantic_mode": null,
+      "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+      "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+      "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "training_plan": "reports/t03_setup_v1/full_data_plan.json",
+      "training_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+      "seed": 20261130,
+      "semantic_smoke": {
+        "mode": "synthetic_test",
+        "k": 4,
+        "space_id": "zipmatch-m1-test-only",
+        "version": "1",
+        "initialization": "random_untrained",
+        "in_channels": 64,
+        "hidden": 8,
+        "embedding_dim": 4,
+        "groups": 2,
+        "temperature": 0.1,
+        "prototype_dropout": 0.0
+      },
+      "validity": {
+        "rule": "coverage_threshold",
+        "threshold": 0.999
+      },
+      "compression": {
+        "optical_budget": 256,
+        "sar_budget": 128,
+        "cell_hw": [
+          4,
+          4
+        ],
+        "lambda_sem": 1.0,
+        "optical_uniform_block_hw": [
+          2,
+          2
+        ],
+        "sar_uniform_block_hw": [
+          2,
+          4
+        ],
+        "epsilon": 1e-08,
+        "high_semantic_edge": 0.5,
+        "external_quality_weighting": false,
+        "design": "32x32 coarse grid -> 64 cells of 4x4; max 16 members per group"
+      },
+      "semantic_gradient_smoke": {
+        "steps": 3,
+        "batch": 2,
+        "feature_hw": [
+          4,
+          6
+        ],
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "supervision": "synthetic explicitly declared pairs/classes/negatives only",
+        "official_recipe": false
+      },
+      "diagnostic": {
+        "train_indices": [
+          0,
+          1
+        ],
+        "batch_size": 1,
+        "warmup": 1,
+        "repeats": 3,
+        "precision": "FP32",
+        "torch_threads": 4,
+        "backbone_frozen": true,
+        "shared_prototype_count": 1,
+        "exclude": [
+          "disk IO",
+          "model loading",
+          "fine localization",
+          "geometry"
+        ],
+        "no_SR": true,
+        "measurements": "separate cached semantic compressor and CPU uint8 online semantics+compression+representative association; no registration speed claim"
+      },
+      "regression": {
+        "command": "scripts/representation_pipeline_v2.py check",
+        "expected_pairs": 24,
+        "tolerance": 0
+      },
+      "frozen_sources": {
+        "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+        "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+        "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+        "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+        "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+        "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+        "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+        "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+        "configs/representation_pipeline_v2.json": "4405c5d1f29ea0056c351b5b608dc96beea6f608f9af39f302aed897069e7995",
+        "scripts/representation_pipeline_v2.py": "94ff5cbfe962b35bc85f9ea13e704b889993bc1ff17730e752b8781007ec4934",
+        "tests/test_representation_matching.py": "5be5ff1e7a556f16646eaa3fdaaa92071811e8854639fac5d928e53820478937"
+      },
+      "expected_m1_base_revision": "44a1dbb82c8bc4762c90749fd0b0bbe38a3a63e5",
+      "prototype_consistency": "paired_JS_uses_pre_dropout_probabilities",
+      "cache_binding": "ordered sample_ids + modality + preprocessing_id; optional SHA256 of actual normalized input tensors; benchmark hashes enabled",
+      "history": "8x8 configuration and original results retained under semantic_compression_m1; not equivalent to 4x4"
+    },
+    "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+    "training_plan_sha256": "6ae1c1680d6d192cefde8c114b9084682356aa852d86131bfa5490924273880f",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.2.6",
+    "device": "cpu",
+    "source_sha256": {
+      "sglm/m1/__init__.py": "cb89bbe258877b98b3c98722b7d22c80e389e57cccd4be4dca16206bcb2ca2c4",
+      "sglm/m1/compression.py": "f9f0fcbd8dd40220bd2134bc18e4afa545bd0c56efc30e2bbe9ebc0a5fa96be2",
+      "sglm/m1/diagnostics.py": "9e762edb2705e2729d4ec53b7b80aa39d3cc0d3b14a5b60a7261774b1266f6f5",
+      "sglm/m1/grid.py": "175b54e48bfcc334e9aaf133688bdcefcf4af527ea2dc7e2d858a3080bb0b4c7",
+      "sglm/m1/losses.py": "09eefd812f39a3d3b0c5c7336f13e8cc28bb2abfeba7aeeef4a59f6ddd163d50",
+      "sglm/m1/pipeline.py": "1f92501e7041594d0fc01a1f9810ae1afeabb40bb7d1821310bb4ce496b122af",
+      "sglm/m1/semantic.py": "513a06e7e7ae201eff5bc3d10c260d8c89208d2187ae7965e13269caffc5a7a7",
+      "scripts/audit_m1_training.py": "5cb5cd9154abafb1da801f603dd750d423b8b7db4f2d3930c0f8749c08b637ca"
+    },
+    "seed": 20261130,
+    "validation_used": false,
+    "test_used": false
+  }
+}

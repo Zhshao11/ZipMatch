@@ -1,0 +1,169 @@
+{
+  "teacher_metadata_path": "reports/t07_teacher_v1/teacher_freeze.json",
+  "teacher_metadata_sha256": "7dae4480c59fa5da40875ef92c4361bd611657ae2831469189238d09661715b9",
+  "candidate": "TG_official",
+  "checkpoint_path": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching/runs/t07_teacher_TG_v1/best.pt",
+  "checkpoint_exists": true,
+  "declared_checkpoint_sha256": "2b54fa6c104cbbac36de78632324d3e79a2d2fa24841bde0c82a8c7470abf714",
+  "checkpoint_loaded": false,
+  "checkpoint_modified": false,
+  "source_classes": [
+    "Ignore",
+    "Background",
+    "Building",
+    "Road",
+    "Water",
+    "Barren",
+    "Forest",
+    "Agricultural"
+  ],
+  "target_classes": [
+    "Background",
+    "Building",
+    "Road",
+    "Water",
+    "Barren",
+    "Forest",
+    "Agricultural"
+  ],
+  "class_mapping": [
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "ignore": {
+    "GT0": "masked as255 in training; never a land-cover class",
+    "student": "retain a=1-pIgnore; conditional7; weight=mask*a*(1-H/log7)"
+  },
+  "abstention": {
+    "image_ids": [
+      "osdataset/256/train/1500",
+      "osdataset/256/train/6090",
+      "osdataset/256/train/6537",
+      "osdataset/256/train/7524",
+      "osdataset/256/train/1154",
+      "osdataset/256/train/1182",
+      "osdataset/256/train/4410"
+    ],
+    "disabled_dominant_classes": [
+      "Barren"
+    ],
+    "disabled_class_reason": "source64 accepted coarse-cell precision0.3696933 despite existing confidence mask; not reliable enough as dominant pseudo class",
+    "automatic": "whole image if predicted Background>=95% AND mean raw maximum probability>=90%, unchanged T06 diagnostic flag",
+    "local_rule": "full valid coverage; retained mass>=.8; conditional confidence>=.6; no threshold increase",
+    "weight": "mask * retained mass * (1-H(conditional7)/log7)",
+    "guarantee": "trusted weak supervision candidates only; no guarantee all high-confidence errors excluded; no OS semantic GT"
+  },
+  "cache_path": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching/runs/t07_semantic_cache_v1",
+  "cache_exists": true,
+  "cache_files": [
+    "status.json",
+    "pair_ids.json",
+    "summary.json",
+    "cache_provenance.json",
+    "weight.npy",
+    "conditional7.npy",
+    "semantic_targets.npz",
+    "retained_mass.npy"
+  ],
+  "interpretation": "Historical T07/T08 optical weak pseudo-label resource exists; not automatically adopted as M1 dual-branch supervision, SAR labels or reliable pair mask; no cache converted/used.",
+  "cache_provenance.json": {
+    "sha256": "3ae12151791bd4d196c7b0eda7f5d7dfdba934f2cdb69ba2af468f290837f013",
+    "keys": [
+      "computed_after_generation",
+      "artifacts",
+      "batch_size",
+      "precision",
+      "cudnn_TF32_allowed",
+      "cudnn_deterministic",
+      "cudnn_benchmark",
+      "matmul_TF32_allowed",
+      "source_validation_note"
+    ]
+  },
+  "summary.json": {
+    "sha256": "374436c27ae13188a175867c96f0695565d72e5edb2090872e63c36a0d9b4de0",
+    "keys": [
+      "pairs",
+      "train_only",
+      "teacher_checkpoint_sha256",
+      "teacher_license_research_confirmed",
+      "train_plan_sha256",
+      "class_effective_mass",
+      "raw_class_fractions",
+      "positive_weight_fraction",
+      "pre_abstention_mask_fraction",
+      "quarantined_images",
+      "records",
+      "teacher_used_at_inference",
+      "validation_or_test_teacher_cache"
+    ]
+  }
+}

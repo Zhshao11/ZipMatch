@@ -1,0 +1,36 @@
+{
+  "base_revision": "c4dca1c5ce505a3e764a296e73b2930424233a37",
+  "audited_revision": "252a336b25e078704318ce626d1378b619143d3b",
+  "branch": "codex/m1-training-preflight",
+  "initial_branch": "codex/m1-contract-fixes",
+  "initial_worktree_clean": true,
+  "status": "stopped_after_failed_gradient_gate",
+  "optimizer_created": false,
+  "optimization_steps": 0,
+  "train_only_pair_indices": [
+    0
+  ],
+  "validation_inputs_used": false,
+  "test_inputs_used": false,
+  "teacher_checkpoint_loaded": false,
+  "teacher_checkpoint_modified": false,
+  "formal_training_started": false,
+  "overfit_started": false,
+  "ABC_training_started": false,
+  "changes": "A\tconfigs/m1_training_preflight.json\nA\tdocs/M1_TRAINING_PREFLIGHT_zh.md\nA\tscripts/audit_m1_training.py\nA\ttests/test_m1_training_readiness.py\n",
+  "source_sha256": {
+    "sglm/m1/__init__.py": "cb89bbe258877b98b3c98722b7d22c80e389e57cccd4be4dca16206bcb2ca2c4",
+    "sglm/m1/compression.py": "f9f0fcbd8dd40220bd2134bc18e4afa545bd0c56efc30e2bbe9ebc0a5fa96be2",
+    "sglm/m1/diagnostics.py": "9e762edb2705e2729d4ec53b7b80aa39d3cc0d3b14a5b60a7261774b1266f6f5",
+    "sglm/m1/grid.py": "175b54e48bfcc334e9aaf133688bdcefcf4af527ea2dc7e2d858a3080bb0b4c7",
+    "sglm/m1/losses.py": "09eefd812f39a3d3b0c5c7336f13e8cc28bb2abfeba7aeeef4a59f6ddd163d50",
+    "sglm/m1/pipeline.py": "1f92501e7041594d0fc01a1f9810ae1afeabb40bb7d1821310bb4ce496b122af",
+    "sglm/m1/semantic.py": "513a06e7e7ae201eff5bc3d10c260d8c89208d2187ae7965e13269caffc5a7a7",
+    "scripts/audit_m1_training.py": "5cb5cd9154abafb1da801f603dd750d423b8b7db4f2d3930c0f8749c08b637ca"
+  },
+  "configuration_sha256": "f2570c7a827e94ec904694448a40cfeb328306026a46bac70e5bcb869a99cea2",
+  "audit_command": "PYTHONPATH=. OMP_NUM_THREADS=4 python scripts/audit_m1_training.py --device cpu --output reports/m1_semantic_compression_training/single_batch_audit",
+  "expected_exit_code": 2,
+  "test_command": "OMP_NUM_THREADS=4 python -m pytest -q -rs --junitxml=reports/m1_semantic_compression_training/tests.xml",
+  "publication": "identical server Git objects relayed through local bare repository; only audit code and nonpixel artifacts, no weights"
+}

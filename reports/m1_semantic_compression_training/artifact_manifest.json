@@ -1,0 +1,15 @@
+{
+  "reports/m1_semantic_compression_training/RUNNING.md": "ca72f5a8e0e5baf2389238afa4179ea31c29ffbc0fbbc42e12023bcd4119c77c",
+  "reports/m1_semantic_compression_training/base_m1_config.json": "986d5b2727bc4fee5a7c3f277b369e0b6829229f84f0e15c3ab8556dc456334c",
+  "reports/m1_semantic_compression_training/execution_manifest.json": "368828afe0830fd51521f1f339c8c1d6a17b86b7635ea54d8890ad3cccd14046",
+  "reports/m1_semantic_compression_training/experiment_status.json": "002e591a696f451f4db8f7032f82afe168d42572fcd90122efb66ec5c0de9459",
+  "reports/m1_semantic_compression_training/parameter_lists.md": "0f7f9773770f8aa2702423a087559fb5347d53b4c85c8229980b103594cc98d9",
+  "reports/m1_semantic_compression_training/pretraining_audit.md": "d530b089d8a18fbebcb6b725dbdbada5fcc5e88571921bc00aba2e111e46359f",
+  "reports/m1_semantic_compression_training/report.md": "656002c7cd79ee079520d0bdfe28e520579c8011d6efd9158e07264c7263321b",
+  "reports/m1_semantic_compression_training/single_batch_audit/gradient_audit.json": "8c8e7c683a49abf48e7c7361bfa6c598055f3336b525f6c45fb596908be5c2e1",
+  "reports/m1_semantic_compression_training/single_batch_audit/per_sample.csv": "652180b85108e0566908cf29da5d83d6e38ec4b50537fa34a202251575ccb988",
+  "reports/m1_semantic_compression_training/single_batch_audit/per_sample.json": "ef6ab0cbf33fd38015709cbfd0f29ae66479e7341694e92fbd931e85935aa962",
+  "reports/m1_semantic_compression_training/supervision_inventory.json": "b636912d5262b89351175ba7dede2e93a522e13410760893b0ba5a172b7b85f9",
+  "reports/m1_semantic_compression_training/tests.txt": "3b0c55259fe16751af2d2b5cebabc73e3732345b4cfb2f8ff4df90d171d89727",
+  "reports/m1_semantic_compression_training/tests.xml": "1091122df908926ad6bc09ed47cb087708011f29ecec6f9b72eb34d8cbccf91c"
+}

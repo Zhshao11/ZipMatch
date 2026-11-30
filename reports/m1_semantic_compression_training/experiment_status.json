@@ -1,0 +1,35 @@
+{
+  "training_ready": false,
+  "stop_reason": [
+    "NO_GRADIENT_FROM_REPRESENTATIVE_FIDELITY_TO_SEMANTIC_PARAMETERS",
+    "NO_AUDITED_REPRESENTATIVE_TRAINING_OBJECTIVE",
+    "FORMAL_SEMANTIC_MODE_UNDECIDED",
+    "M1_SEMANTIC_SUPERVISION_AND_RELIABLE_PAIR_MASK_NOT_PROVIDED"
+  ],
+  "tested_code_revision": "252a336b25e078704318ce626d1378b619143d3b",
+  "base_revision": "c4dca1c5ce505a3e764a296e73b2930424233a37",
+  "tests": {
+    "passed": 255,
+    "skipped": 1,
+    "failed": 0
+  },
+  "optimization_steps": 0,
+  "optimizer_created": false,
+  "checkpoints_created": false,
+  "phases": {
+    "static_audit": "completed",
+    "single_batch_gradient_gate": "failed_as_documented",
+    "learnability_overfit": "not_started_gate_failed",
+    "ABC_controlled_training": "not_started_gate_failed",
+    "multi_seed_study": "not_started_gate_failed",
+    "full_training": "not_started",
+    "new_cost_benchmark": "not_started_gate_failed",
+    "identity_smoke": "existing_full_test_suite_passed; protected public routes explicitly rejected compressed input"
+  },
+  "deliverables_not_created": {
+    "training_curves": "zero optimizer steps; a curve would fabricate training",
+    "ABC_results": "gate failed before random-seed/step/recipe freeze",
+    "training_resume": "no approved closed-loop objective, so no operational trainer/checkpoint claimed",
+    "module_cost": "only one audit batch; no formal timing or speed evidence"
+  }
+}

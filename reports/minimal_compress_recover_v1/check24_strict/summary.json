@@ -1,0 +1,588 @@
+{
+  "summaries": {
+    "A0": {
+      "image_pairs": 24,
+      "solved_pairs": 24,
+      "failed_pairs": 0,
+      "failure_rate": 0.0,
+      "solved_mean_rmse_px": 5.53782590832563,
+      "solved_median_rmse_px": 5.135342879807265,
+      "success_rate@1px": 0.041666666666666664,
+      "registration_failure_rate@1px": 0.9583333333333334,
+      "successful_mean_rmse@1px": 0.4928333838286432,
+      "success_rate@3px": 0.3333333333333333,
+      "registration_failure_rate@3px": 0.6666666666666667,
+      "successful_mean_rmse@3px": 1.6365063889140528,
+      "success_rate@5px": 0.5,
+      "registration_failure_rate@5px": 0.5,
+      "successful_mean_rmse@5px": 2.44383652373652,
+      "solved_p90_rmse_px": 11.429821881969328,
+      "median_matches": 250.0,
+      "mean_matches": 264.5833333333333,
+      "mean_member_comparisons": 0.0,
+      "mean_candidate_domains": 264.5833333333333,
+      "fit_status_counts": {
+        "estimated": 24
+      },
+      "incomplete_anchor_diagnostic": false,
+      "quantile_scope": "all solved pairs, including RMSE beyond success thresholds; failures retained in all pair denominators"
+    },
+    "A1": {
+      "image_pairs": 24,
+      "solved_pairs": 24,
+      "failed_pairs": 0,
+      "failure_rate": 0.0,
+      "solved_mean_rmse_px": 5.53782590832563,
+      "solved_median_rmse_px": 5.135342879807265,
+      "success_rate@1px": 0.041666666666666664,
+      "registration_failure_rate@1px": 0.9583333333333334,
+      "successful_mean_rmse@1px": 0.4928333838286432,
+      "success_rate@3px": 0.3333333333333333,
+      "registration_failure_rate@3px": 0.6666666666666667,
+      "successful_mean_rmse@3px": 1.6365063889140528,
+      "success_rate@5px": 0.5,
+      "registration_failure_rate@5px": 0.5,
+      "successful_mean_rmse@5px": 2.44383652373652,
+      "solved_p90_rmse_px": 11.429821881969328,
+      "median_matches": 250.0,
+      "mean_matches": 264.5833333333333,
+      "mean_member_comparisons": 264.5833333333333,
+      "mean_candidate_domains": 264.5833333333333,
+      "fit_status_counts": {
+        "estimated": 24
+      },
+      "incomplete_anchor_diagnostic": false,
+      "quantile_scope": "all solved pairs, including RMSE beyond success thresholds; failures retained in all pair denominators"
+    },
+    "B": {
+      "image_pairs": 24,
+      "solved_pairs": 24,
+      "failed_pairs": 0,
+      "failure_rate": 0.0,
+      "solved_mean_rmse_px": 10.213118340272153,
+      "solved_median_rmse_px": 10.095557121876851,
+      "success_rate@1px": 0.0,
+      "registration_failure_rate@1px": 1.0,
+      "successful_mean_rmse@1px": null,
+      "success_rate@3px": 0.16666666666666666,
+      "registration_failure_rate@3px": 0.8333333333333334,
+      "successful_mean_rmse@3px": 2.6137238105534535,
+      "success_rate@5px": 0.16666666666666666,
+      "registration_failure_rate@5px": 0.8333333333333334,
+      "successful_mean_rmse@5px": 2.6137238105534535,
+      "solved_p90_rmse_px": 15.548788222894949,
+      "median_matches": 139.0,
+      "mean_matches": 143.54166666666666,
+      "mean_member_comparisons": 1240.1666666666667,
+      "mean_candidate_domains": 78.5,
+      "fit_status_counts": {
+        "estimated": 24
+      },
+      "incomplete_anchor_diagnostic": false,
+      "quantile_scope": "all solved pairs, including RMSE beyond success thresholds; failures retained in all pair denominators"
+    },
+    "C": {
+      "image_pairs": 24,
+      "solved_pairs": 24,
+      "failed_pairs": 0,
+      "failure_rate": 0.0,
+      "solved_mean_rmse_px": 13.151718100111049,
+      "solved_median_rmse_px": 11.72925570117096,
+      "success_rate@1px": 0.0,
+      "registration_failure_rate@1px": 1.0,
+      "successful_mean_rmse@1px": null,
+      "success_rate@3px": 0.0,
+      "registration_failure_rate@3px": 1.0,
+      "successful_mean_rmse@3px": null,
+      "success_rate@5px": 0.0,
+      "registration_failure_rate@5px": 1.0,
+      "successful_mean_rmse@5px": null,
+      "solved_p90_rmse_px": 22.618285862779313,
+      "median_matches": 84.0,
+      "mean_matches": 78.5,
+      "mean_member_comparisons": 0.0,
+      "mean_candidate_domains": 78.5,
+      "fit_status_counts": {
+        "estimated": 24
+      },
+      "incomplete_anchor_diagnostic": true,
+      "quantile_scope": "all solved pairs, including RMSE beyond success thresholds; failures retained in all pair denominators"
+    }
+  },
+  "reproduction": [
+    {
+      "pair_id": "osdataset/256/val/3",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/24",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/104",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/147",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/173",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/221",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/244",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/307",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/314",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/406",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/427",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/592",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/645",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/715",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/726",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/734",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/756",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/793",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/820",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/823",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/844",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/851",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/906",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    },
+    {
+      "pair_id": "osdataset/256/val/937",
+      "A0_A1_points_IDs_exact": true,
+      "representative_scores_exact": true,
+      "matrices_exact": true,
+      "historical_A0_matrix_exact": true,
+      "A1_score_is_member_similarity": true,
+      "B_C_candidate_domains_exact": true
+    }
+  ],
+  "pairs": 24,
+  "wall_seconds": 22.9403230920434,
+  "formal_timing": false,
+  "provenance": {
+    "config": {
+      "protocol": "ZipMatch-minimal-compress-recover-v1",
+      "actual_base_revision": "ebd1a47899aceb103228dca067fdd1053b8638d1",
+      "requested_references": {
+        "v2": "3a950243ace39094b974302693f55442ed1e3c90",
+        "m1": "c4dca1c5ce505a3e764a296e73b2930424233a37"
+      },
+      "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+      "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+      "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "validation_plan": "reports/t05_frozen_v1/validation_plan.json",
+      "validation_plan_sha256": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+      "subsets": "reports/t05_frozen_v1/subsets.json",
+      "subsets_sha256": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+      "historical_results": "reports/t05_results_v1/K1024_validation.json",
+      "seed": 20261125,
+      "threads": 4,
+      "precision": "BF16",
+      "input_size": 256,
+      "batch": 1,
+      "fixed_geometry": {
+        "probe_grid": [
+          16,
+          16
+        ],
+        "probe_rule": "fixed cell centers independent of fitted correspondences",
+        "success_thresholds_px": [
+          1,
+          3,
+          5
+        ],
+        "ransac_threshold_px": 3,
+        "ransac_min_inliers": 6,
+        "ransac_max_iterations": 5000,
+        "ransac_confidence": 0.999,
+        "minimum_match_score": 0.0
+      },
+      "bucket_hw": [
+        2,
+        2
+      ],
+      "recovery": {
+        "e_max": 1024,
+        "c_max": 16384,
+        "p_max": 1024,
+        "f_max": 1024,
+        "k_rep": 1,
+        "minimum_member_similarity": 0.0
+      },
+      "timing": {
+        "warmup": 3,
+        "repeats": 5,
+        "pairs": 24,
+        "rounds": 1,
+        "boundary": "CPU uint8 images+masks -> preprocessing/hash/H2D -> uncached native features -> representations/index/association -> members/recovery/refinement -> coordinateD2H/filter/full affine; excludes disk/model load/synthetic warp/GT",
+        "synchronization": "CUDA before/after full call; stages separate synchronized calls",
+        "modes": [
+          "normal",
+          "strict"
+        ],
+        "memory": "fresh process single model per path/mode; peak reset after each pair warmups; resident model/static indices/inputs/workspaces included; reserved separate"
+      },
+      "paths": {
+        "A0": "unchanged frozen B0Full predict; historical score",
+        "A1": "identity support -> common member mutual -> frozen LocalCorrelation; member-score geometry",
+        "B": "2x2 valid-only bucket support -> common member mutual -> frozen LocalCorrelation; member-score geometry",
+        "C": "same bucket/candidate domains as B -> anchors only without recovery/refinement; incomplete diagnostic"
+      },
+      "candidate_policy": "existing probability threshold .01, mutual/no-match; confidence-desc/IDs to admit E/C; canonical final source-member order; raw member dot similarity priority for P/F; no mixed score",
+      "frozen_source_sha256": {
+        "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+        "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+        "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+        "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+        "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+        "sglm/t05.py": "ec6783ab569ad619bec0c70467da482e96b36c835a1dcd63e4fb59ca7aba664f",
+        "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+        "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+        "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b"
+      },
+      "semantics": false,
+      "training": false
+    },
+    "checkpoint_config": {
+      "protocol": "T03-B0-Full-online20-v1",
+      "seed": 20261125,
+      "input_size": 256,
+      "training_manifest": "reports/metadata_finalize_v1/train_256_dedup_v1.jsonl",
+      "reference_manifest": "reports/data_geometry_v1/dataset_manifest.jsonl",
+      "sampling": {
+        "train_pairs": 7912,
+        "val_pairs": 952,
+        "mode": "fresh_online_per_presentation",
+        "seed_namespace": "T03-online-v1"
+      },
+      "augmentation": {
+        "rotation_deg": [
+          -10,
+          10
+        ],
+        "uniform_scale": [
+          0.9,
+          1.1
+        ],
+        "translation_px_each_axis": [
+          -16,
+          16
+        ],
+        "shear_deg_each_axis": [
+          -5,
+          5
+        ],
+        "shear_coefficients": "tan(degrees*pi/180)",
+        "matrix_order_rightmost_first": "T_translation @ T_center @ R_rotation @ H_shear_xy @ S_uniform @ T_minus_center",
+        "H_shear_xy": "[[1,tan(shear_x)],[tan(shear_y),1]]",
+        "center_xy": [
+          127.5,
+          127.5
+        ],
+        "forward_direction": "SAR_original_to_SAR_augmented",
+        "image_sampling": "I_aug(y)=I_original(inverse(A_forward)*y); OpenCV forward-matrix API",
+        "valid_mask_min_weight": 0.999,
+        "normalization": "raw_uint8_divide_255_no_log_transform"
+      },
+      "model": {
+        "name": "B0-Full",
+        "coarse_stride": 8,
+        "fine_stride": 2,
+        "descriptor_dim": 32,
+        "local_radius_fine_cells": 3,
+        "coarse_min_probability": 0.01,
+        "mutual_nearest": true
+      },
+      "disabled": [
+        "semantics",
+        "joint_score",
+        "query_selection",
+        "dynamic_budget",
+        "local_cross_attention"
+      ],
+      "training": {
+        "precision": "bf16",
+        "batch_size": 4,
+        "total_steps": 39560,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "gradient_clip_norm": 5,
+        "checkpoint_interval": 100,
+        "fine_gt_bootstrap_steps": 400,
+        "fine_training_samples_per_pair": 256,
+        "fine_loss_weight": 0.2,
+        "no_match_loss_weight": 0.25,
+        "epochs": 20,
+        "num_workers": 4
+      },
+      "evaluation": {
+        "probe_grid": [
+          16,
+          16
+        ],
+        "probe_rule": "fixed cell centers independent of fitted correspondences",
+        "success_thresholds_px": [
+          1,
+          3,
+          5
+        ],
+        "ransac_threshold_px": 3,
+        "ransac_min_inliers": 6,
+        "ransac_max_iterations": 5000,
+        "ransac_confidence": 0.999,
+        "minimum_match_score": 0.0
+      },
+      "notes": [
+        "Same B0-Full architecture, distribution, losses, batch and evaluator as T02.",
+        "20 epochs are an observation budget, not a convergence claim.",
+        "No test images or scene controls used for model selection."
+      ],
+      "initialization": "from_scratch_same_seed_no_T02_weights",
+      "validation": {
+        "epochs": [
+          1,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "pairs": 952,
+        "batch_size": 1,
+        "best_metric": "success_rate@5px",
+        "best_direction": "maximize",
+        "tie_rule": "keep_earlier",
+        "test_used": false,
+        "all_affines_saved": true
+      },
+      "comparison": {
+        "only_variable": "training.learning_rate",
+        "main": 0.001,
+        "control": 0.0002,
+        "sample_order": "torch randperm(seed+epoch)",
+        "augmentation_token": "epoch*7912+position_in_epoch"
+      }
+    },
+    "source_sha256": {
+      "sglm/m1/minimal_bucket.py": "077a270a207967434d7b70c9fbd9f372759fa87271ad9bc70aba7e32159f2ff8",
+      "sglm/m1/recovery.py": "789c8280ace8acd8a40c30705f0f48e4d12287ee3f5f669e2a006c2c877b0bde",
+      "sglm/m1/minimal_pipeline.py": "c0c49e8d22430dc0c1f7e0bb85a101aeb132e5c7b8070daeafa6e3b5132f7839",
+      "scripts/minimal_compress_recover.py": "63a4f9f0e60d760ebde37dc5fa4e516f83261e77876690de44a202130acb0169",
+      "configs/minimal_compress_recover_v1.json": "ce839d765e0db06a83497e96c3cbf4178b9a508e31d698294c7116b9a894272e",
+      "tests/test_minimal_compress_recover.py": "57cc55b7040a9196fc2e1170e8b84980467ddda52e77a3a7e3c7f303f96d87f2",
+      "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+      "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+      "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+      "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+      "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+      "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+      "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+      "sglm/t02/data.py": "70142a56030672c359688fd8dfe25a36a59ad5cf520a2694673b9cad13f8dd74"
+    },
+    "config_sha256": "ce839d765e0db06a83497e96c3cbf4178b9a508e31d698294c7116b9a894272e",
+    "running_revision": "6fc7e2da7004dd1ed022a866e83896b6346e808e",
+    "command_arguments": {
+      "command": "check24",
+      "config": "configs/minimal_compress_recover_v1.json",
+      "output": "reports/minimal_compress_recover_v1/check24_strict",
+      "device": "cuda",
+      "path": "B",
+      "check_mode": "strict",
+      "gpu_uuid": null,
+      "optical": null,
+      "sar": null,
+      "optical_mask": null,
+      "sar_mask": null,
+      "sample_id": "external_single_pair"
+    },
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "numpy": "2.2.6",
+    "opencv": "5.0.0",
+    "device": "NVIDIA GeForce RTX 5090",
+    "precision": "BF16",
+    "torch_threads": 4,
+    "opencv_threads": 192,
+    "semantic_used": false,
+    "trained": false,
+    "test_used": false,
+    "model_loading_and_disk_excluded_from_timing": true
+  }
+}

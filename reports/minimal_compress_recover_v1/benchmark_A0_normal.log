@@ -1,0 +1,16 @@
+{
+  "path": "A0",
+  "check_mode": "normal",
+  "pairs": 24,
+  "measurements": 120,
+  "median_ms": 12.003410491161048,
+  "p90_ms": 13.686487067025155,
+  "peak_allocated_MiB": 53.90478515625,
+  "peak_reserved_MiB": 82.0,
+  "full_CPU_uint8_to_affine": true,
+  "warmup": 3,
+  "repeats": 5,
+  "fresh_single_model_process": true,
+  "stage_scope": "separate synchronized decomposition; never sum stage medians as total",
+  "A0_stage_scope": "isolated full-budget UniformB0 helpers exact to historical B0 predict; primary total uses original B0 predict"
+}

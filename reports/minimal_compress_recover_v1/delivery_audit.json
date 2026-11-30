@@ -1,0 +1,26 @@
+{
+  "running_revision": "6fc7e2da7004dd1ed022a866e83896b6346e808e",
+  "full_pairs": 952,
+  "A0_A1_exact": true,
+  "A0_history_exact": true,
+  "B_C_candidates_exact": true,
+  "all_path_mode_timing_inputs_equal": true,
+  "all_profiles_equal_primary": true,
+  "member_ids_in_range_unique": true,
+  "input_bindings_valid": true,
+  "budgets_satisfied": true,
+  "normal_strict_check24": {
+    "running_revision": "6fc7e2da7004dd1ed022a866e83896b6346e808e",
+    "pairs": 24,
+    "paths": [
+      "A0",
+      "A1",
+      "B",
+      "C"
+    ],
+    "comparison": "all per-pair fields and summaries exact",
+    "tolerance": 0,
+    "passed": true
+  },
+  "test_result": "295 passed, 1 skipped; 16 new tests"
+}

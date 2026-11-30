@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "pair_id": "osdataset/256/val/1",
+  "matches_estimation_counts_bindings_exact": true,
+  "tolerance": 0,
+  "source": "fixed val pair exported to temporary PNGs; inference CLI reads only images/masks",
+  "GT_read_by_inference": false
+}

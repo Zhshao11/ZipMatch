@@ -1,0 +1,43 @@
+[
+  {
+    "category": "粗支持漏召回",
+    "pair_id": "osdataset/256/val/487",
+    "count": 940,
+    "rmse_px": 51.39732486379572
+  },
+  {
+    "category": "粗支持漏召回",
+    "pair_id": "osdataset/256/val/424",
+    "count": 928,
+    "rmse_px": 71.6017600822941
+  },
+  {
+    "category": "粗支持漏召回",
+    "pair_id": "osdataset/256/val/185",
+    "count": 924,
+    "rmse_px": 2.4565054160734636
+  },
+  {
+    "category": "支持域内成员未保留",
+    "pair_id": "osdataset/256/val/24",
+    "count": 229,
+    "rmse_px": 2.9296666375423333
+  },
+  {
+    "category": "支持域内成员未保留",
+    "pair_id": "osdataset/256/val/915",
+    "count": 212,
+    "rmse_px": 3.194470243770026
+  },
+  {
+    "category": "支持域内成员未保留",
+    "pair_id": "osdataset/256/val/383",
+    "count": 198,
+    "rmse_px": 4.96077573426029
+  },
+  {
+    "category": "C几何失败",
+    "pair_id": "osdataset/256/val/487",
+    "status": "ransac_failed_or_insufficient_inliers"
+  }
+]

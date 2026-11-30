@@ -1,0 +1,120 @@
+evaluated all four paths 100
+evaluated all four paths 200
+evaluated all four paths 300
+evaluated all four paths 400
+evaluated all four paths 500
+evaluated all four paths 600
+evaluated all four paths 700
+evaluated all four paths 800
+evaluated all four paths 900
+{
+  "A0": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 5.994600093880608,
+    "solved_median_rmse_px": 4.36490064496164,
+    "success_rate@1px": 0.032563025210084036,
+    "registration_failure_rate@1px": 0.967436974789916,
+    "successful_mean_rmse@1px": 0.7612405044560757,
+    "success_rate@3px": 0.3487394957983193,
+    "registration_failure_rate@3px": 0.6512605042016807,
+    "successful_mean_rmse@3px": 1.821832187080198,
+    "success_rate@5px": 0.5462184873949579,
+    "registration_failure_rate@5px": 0.45378151260504207,
+    "successful_mean_rmse@5px": 2.5696870231214635,
+    "solved_p90_rmse_px": 12.886038916343756,
+    "median_matches": 270.5,
+    "mean_matches": 272.70168067226894,
+    "mean_member_comparisons": 0.0,
+    "mean_candidate_domains": 272.70168067226894,
+    "fit_status_counts": {
+      "estimated": 952
+    },
+    "incomplete_anchor_diagnostic": false,
+    "quantile_scope": "all solved pairs, including RMSE beyond success thresholds; failures retained in all pair denominators"
+  },
+  "A1": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 5.994600093880608,
+    "solved_median_rmse_px": 4.36490064496164,
+    "success_rate@1px": 0.032563025210084036,
+    "registration_failure_rate@1px": 0.967436974789916,
+    "successful_mean_rmse@1px": 0.7612405044560757,
+    "success_rate@3px": 0.3487394957983193,
+    "registration_failure_rate@3px": 0.6512605042016807,
+    "successful_mean_rmse@3px": 1.821832187080198,
+    "success_rate@5px": 0.5462184873949579,
+    "registration_failure_rate@5px": 0.45378151260504207,
+    "successful_mean_rmse@5px": 2.5696870231214635,
+    "solved_p90_rmse_px": 12.886038916343756,
+    "median_matches": 270.5,
+    "mean_matches": 272.70168067226894,
+    "mean_member_comparisons": 272.70168067226894,
+    "mean_candidate_domains": 272.70168067226894,
+    "fit_status_counts": {
+      "estimated": 952
+    },
+    "incomplete_anchor_diagnostic": false,
+    "quantile_scope": "all solved pairs, including RMSE beyond success thresholds; failures retained in all pair denominators"
+  },
+  "B": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 10.776615203548415,
+    "solved_median_rmse_px": 7.739318611841888,
+    "success_rate@1px": 0.007352941176470588,
+    "registration_failure_rate@1px": 0.9926470588235294,
+    "successful_mean_rmse@1px": 0.8208111429309681,
+    "success_rate@3px": 0.14705882352941177,
+    "registration_failure_rate@3px": 0.8529411764705882,
+    "successful_mean_rmse@3px": 2.0668033671397334,
+    "success_rate@5px": 0.30567226890756305,
+    "registration_failure_rate@5px": 0.694327731092437,
+    "successful_mean_rmse@5px": 3.1005560888209076,
+    "solved_p90_rmse_px": 20.01613928503886,
+    "median_matches": 155.0,
+    "mean_matches": 157.7174369747899,
+    "mean_member_comparisons": 1321.373949579832,
+    "mean_candidate_domains": 83.63235294117646,
+    "fit_status_counts": {
+      "estimated": 952
+    },
+    "incomplete_anchor_diagnostic": false,
+    "quantile_scope": "all solved pairs, including RMSE beyond success thresholds; failures retained in all pair denominators"
+  },
+  "C": {
+    "image_pairs": 952,
+    "solved_pairs": 951,
+    "failed_pairs": 1,
+    "failure_rate": 0.0010504201680672268,
+    "solved_mean_rmse_px": 14.414401793167121,
+    "solved_median_rmse_px": 12.578815636603858,
+    "success_rate@1px": 0.0,
+    "registration_failure_rate@1px": 1.0,
+    "successful_mean_rmse@1px": null,
+    "success_rate@3px": 0.0021008403361344537,
+    "registration_failure_rate@3px": 0.9978991596638656,
+    "successful_mean_rmse@3px": 2.724359214380497,
+    "success_rate@5px": 0.0273109243697479,
+    "registration_failure_rate@5px": 0.9726890756302521,
+    "successful_mean_rmse@5px": 4.108047920137148,
+    "solved_p90_rmse_px": 21.849394378109622,
+    "median_matches": 84.0,
+    "mean_matches": 83.63235294117646,
+    "mean_member_comparisons": 0.0,
+    "mean_candidate_domains": 83.63235294117646,
+    "fit_status_counts": {
+      "estimated": 951,
+      "ransac_failed_or_insufficient_inliers": 1
+    },
+    "incomplete_anchor_diagnostic": true,
+    "quantile_scope": "all solved pairs, including RMSE beyond success thresholds; failures retained in all pair denominators"
+  }
+}

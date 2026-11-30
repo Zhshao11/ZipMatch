@@ -94,8 +94,13 @@ class BucketBuilder:
         owners,order,base,r=self.topology(h,w,f.device);mask=valid_mask.flatten(1)
         if profile:times['static_indices']=1000*(clock()-begin)
         begin=clock()
-        sums=torch.zeros(b,r,d,device=f.device).scatter_add(1,owners[None,:,None].expand(b,n,d),torch.where(mask[:,:,None],f.float(),0))
-        sizes=torch.zeros(b,r,dtype=torch.long,device=f.device).scatter_add(1,owners[None].expand(b,n),mask.long())
+        # At most four members: fixed reduction order avoids CUDA atomic
+        # scatter_add rounding differences across repeated inference calls.
+        bucket_ids=base.clamp_min(0)
+        bucket_valid=(base[None]>=0)&mask[:,bucket_ids]
+        bucket_features=f[:,bucket_ids].float()
+        sums=torch.where(bucket_valid[:,:,:,None],bucket_features,0).sum(2)
+        sizes=bucket_valid.sum(-1)
         means=sums/sizes.clamp_min(1)[:,:,None];norm=means.norm(dim=-1);valid=sizes>0
         # Deterministic valid member with nonzero norm, for cancellation/near-zero means.
         possible=(mask&(f.float().norm(dim=-1)>1e-8))
@@ -107,7 +112,7 @@ class BucketBuilder:
         features=torch.where(use[:,:,None],alt,F.normalize(means,dim=-1,eps=1e-8))
         features=torch.where((valid&~allzero)[:,:,None],features,0).to(f.dtype)
         ids=torch.arange(n,device=f.device);xy=torch.stack([ids%w,ids//w],-1).float();coords=reference.coarse_coordinates.feature_to_image(xy)
-        anchors=torch.zeros(b,r,2,device=f.device).scatter_add(1,owners[None,:,None].expand(b,n,2),coords[None]*mask[:,:,None])/sizes.clamp_min(1)[:,:,None]
+        anchors=(coords[bucket_ids][None]*bucket_valid[:,:,:,None]).sum(2)/sizes.clamp_min(1)[:,:,None]
         if profile:times['aggregation']=1000*(clock()-begin)
         begin=clock()
         # Compact real members within each CSR row; padding is only at batch tails.

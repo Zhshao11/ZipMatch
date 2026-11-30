@@ -229,3 +229,20 @@ def test_full_empty_input_normal_strict_equal_and_geometry_failure_retained():
     assert fit['matrix'] is None and fit['status']!='ok'
     ev=evaluate_transform(fit['matrix'],torch.zeros(4,2).numpy(),torch.zeros(4,2).numpy(),cfg['evaluation']['success_thresholds_px'],status=fit['status'])
     total=summarize_evaluations([ev]);assert total['image_pairs']==1 and total['solved_pairs']==0
+
+
+
+def test_bucket_repeated_device_outputs_bitwise_deterministic():
+    device='cuda' if torch.cuda.is_available() else 'cpu'
+    torch.manual_seed(914)
+    ref,mask=fixture(32,32,2,64)
+    mask[0,0,:5]=False;mask[1,2:5,1]=False
+    ref.descriptors=ref.descriptors.to(device);ref.fine_features=ref.fine_features.to(device)
+    ref.coarse_coordinates=replace(ref.coarse_coordinates,valid_pixel_mask=ref.coarse_coordinates.valid_pixel_mask.to(device))
+    ref.fine_coordinates=replace(ref.fine_coordinates,valid_pixel_mask=ref.fine_coordinates.valid_pixel_mask.to(device))
+    mask=mask.to(device);builder=BucketBuilder()
+    first=builder.build(ref,mask,'normal')
+    for _ in range(20):
+        other=builder.build(ref,mask,'normal')
+        for key in ['representative_features','representative_anchors','representative_valid_mask','support_indices','support_offsets']:
+            assert torch.equal(getattr(first.representation,key),getattr(other.representation,key))

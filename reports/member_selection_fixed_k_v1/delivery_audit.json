@@ -1,0 +1,23 @@
+{
+  "pairs": 952,
+  "smoke_passed": true,
+  "check24_passed": true,
+  "cache_feasibility_passed": true,
+  "all_actual_K_equal": true,
+  "edge_containment": true,
+  "one_to_one": true,
+  "no_quantization": true,
+  "all_exact_objectives_above_B": true,
+  "infeasible": 0,
+  "solver_exceptions": 0,
+  "baseline_history_exact": true,
+  "shared_member_refinement_exact": true,
+  "all_final_RANSAC_independently_replayed": true,
+  "live_B_K_generation_included_in_benchmark": true,
+  "cache_replay_not_deployable": true,
+  "independent_normal_and_fixed_benchmark_processes": true,
+  "selection_GT_free": true,
+  "production_source_hash_unchanged": true,
+  "all_parameters_buffers_unchanged": true,
+  "tests": "333 passed, 1 skipped; 13 new tests"
+}

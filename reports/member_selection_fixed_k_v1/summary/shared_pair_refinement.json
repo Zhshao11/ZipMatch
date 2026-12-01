@@ -1,0 +1,111 @@
+{
+  "counts": {
+    "shared_pairs": 89018,
+    "shared_all_fields_exact": 89018
+  },
+  "target_delta_max_px": 0.0,
+  "target_delta_p90_px": 0.0,
+  "negative_edges_selected": 0,
+  "domain_cardinality_transition_hist": [
+    {
+      "normal": 1,
+      "fixed": 0,
+      "count": 8461
+    },
+    {
+      "normal": 1,
+      "fixed": 1,
+      "count": 6137
+    },
+    {
+      "normal": 1,
+      "fixed": 2,
+      "count": 7682
+    },
+    {
+      "normal": 1,
+      "fixed": 3,
+      "count": 3233
+    },
+    {
+      "normal": 1,
+      "fixed": 4,
+      "count": 1843
+    },
+    {
+      "normal": 2,
+      "fixed": 0,
+      "count": 8865
+    },
+    {
+      "normal": 2,
+      "fixed": 1,
+      "count": 5300
+    },
+    {
+      "normal": 2,
+      "fixed": 2,
+      "count": 10580
+    },
+    {
+      "normal": 2,
+      "fixed": 3,
+      "count": 6310
+    },
+    {
+      "normal": 2,
+      "fixed": 4,
+      "count": 7434
+    },
+    {
+      "normal": 3,
+      "fixed": 0,
+      "count": 1605
+    },
+    {
+      "normal": 3,
+      "fixed": 1,
+      "count": 927
+    },
+    {
+      "normal": 3,
+      "fixed": 2,
+      "count": 1489
+    },
+    {
+      "normal": 3,
+      "fixed": 3,
+      "count": 1723
+    },
+    {
+      "normal": 3,
+      "fixed": 4,
+      "count": 3535
+    },
+    {
+      "normal": 4,
+      "fixed": 0,
+      "count": 473
+    },
+    {
+      "normal": 4,
+      "fixed": 1,
+      "count": 328
+    },
+    {
+      "normal": 4,
+      "fixed": 2,
+      "count": 652
+    },
+    {
+      "normal": 4,
+      "fixed": 3,
+      "count": 561
+    },
+    {
+      "normal": 4,
+      "fixed": 4,
+      "count": 2480
+    }
+  ]
+}

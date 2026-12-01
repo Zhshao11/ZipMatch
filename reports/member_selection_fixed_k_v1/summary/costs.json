@@ -1,0 +1,84 @@
+{
+  "normal_B": {
+    "pairs": 24,
+    "measurements": 120,
+    "median_ms": 23.34320649970323,
+    "p90_ms": 24.603777064476162,
+    "peak_allocated_MiB": 40.4072265625,
+    "peak_process_rss_MiB": 1773.0546875,
+    "peak_process_highwater_rss_MiB": 1754.26953125,
+    "live_B_for_K_included": true,
+    "cached_replay_called_deployable": false
+  },
+  "fixed_K": {
+    "pairs": 24,
+    "measurements": 120,
+    "median_ms": 45.0252290465869,
+    "p90_ms": 58.33317749202252,
+    "peak_allocated_MiB": 40.41845703125,
+    "peak_process_rss_MiB": 1787.109375,
+    "peak_process_highwater_rss_MiB": 1776.5078125,
+    "live_B_for_K_included": true,
+    "cached_replay_called_deployable": false,
+    "separate_stage_stats": {
+      "normal_recovery_for_live_K_ms": {
+        "n": 24,
+        "mean": 2.8171794110676274,
+        "median": 2.663711493369192,
+        "p10": 2.071333641652018,
+        "p90": 3.5351276979781687,
+        "min": 2.015169942751527,
+        "max": 4.228738020174205
+      },
+      "edge_D2H_index_and_audit_ms": {
+        "n": 24,
+        "mean": 6.481722584188295,
+        "median": 3.1996499747037888,
+        "p10": 2.5104097556322813,
+        "p90": 4.2515192879363894,
+        "min": 2.104255952872336,
+        "max": 81.68188307899982
+      },
+      "selector_ms": {
+        "n": 24,
+        "mean": 21.050883743252296,
+        "median": 20.98469849443063,
+        "p10": 11.40193707542494,
+        "p90": 26.545370102394372,
+        "min": 7.085207034833729,
+        "max": 49.41914405208081
+      },
+      "selected_H2D_ms": {
+        "n": 24,
+        "mean": 0.28883829266609,
+        "median": 0.2591685042716563,
+        "p10": 0.21451645297929645,
+        "p90": 0.4083816776983439,
+        "min": 0.17938402015715837,
+        "max": 0.7586069405078888
+      },
+      "selector_python_peak_MiB": {
+        "n": 24,
+        "mean": 0.2493536869684855,
+        "median": 0.27725982666015625,
+        "p10": 0.14906692504882812,
+        "p90": 0.31071033477783205,
+        "min": 0.13489151000976562,
+        "max": 0.3942527770996094
+      }
+    }
+  },
+  "cached_audit": {
+    "wall_seconds": 72.99499800207559,
+    "scope": "historical logs read + validation + CPU exact solver; cached B/K NOT deployment; original cache full generation already historical",
+    "cached_solver_ms": {
+      "n": 952,
+      "mean": 23.074355772001855,
+      "median": 21.610404015518725,
+      "p10": 13.75674227019772,
+      "p90": 31.81432835990563,
+      "min": 4.511383944191039,
+      "max": 219.71335203852504
+    }
+  }
+}

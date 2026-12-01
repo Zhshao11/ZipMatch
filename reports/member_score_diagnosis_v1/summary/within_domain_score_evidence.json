@@ -1,0 +1,57 @@
+{
+  "coarse_good_bad_domains": 47216,
+  "domains_with_wrong_strict_higher": 40769,
+  "domains_with_same_row_wrong_strict_higher": 31395,
+  "domains_with_same_column_wrong_strict_higher": 31625,
+  "coarse_good_bad_comparisons": 1560666,
+  "wrong_strict_higher_comparisons": 327198,
+  "wrong_equal_comparisons": 26588,
+  "per_pair_mixed_domains": {
+    "n": 952,
+    "mean": 49.596638655462186,
+    "median": 47.0,
+    "p10": 22.0,
+    "p90": 81.0,
+    "min": 1.0,
+    "max": 137.0
+  },
+  "refined_label_disagreement_on_same_edge_across_methods": 0,
+  "actual_refined_replacement_preferences": {
+    "B->D": {
+      "eligible_domains": 1263,
+      "domains_with_strict_wrong_higher": 866,
+      "comparisons": 2383,
+      "strict_wrong_higher": 1132,
+      "equal_wrong": 142,
+      "lower_wrong": 1109,
+      "pairs_with_strict_wrong_higher": 528
+    },
+    "B->D_keep": {
+      "eligible_domains": 1176,
+      "domains_with_strict_wrong_higher": 858,
+      "comparisons": 2208,
+      "strict_wrong_higher": 1104,
+      "equal_wrong": 90,
+      "lower_wrong": 1014,
+      "pairs_with_strict_wrong_higher": 521
+    },
+    "D->G": {
+      "eligible_domains": 2453,
+      "domains_with_strict_wrong_higher": 236,
+      "comparisons": 6923,
+      "strict_wrong_higher": 348,
+      "equal_wrong": 294,
+      "lower_wrong": 6281,
+      "pairs_with_strict_wrong_higher": 195
+    },
+    "D_keep->G_keep": {
+      "eligible_domains": 2312,
+      "domains_with_strict_wrong_higher": 231,
+      "comparisons": 6524,
+      "strict_wrong_higher": 345,
+      "equal_wrong": 283,
+      "lower_wrong": 5896,
+      "pairs_with_strict_wrong_higher": 195
+    }
+  }
+}

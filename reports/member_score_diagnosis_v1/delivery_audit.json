@@ -1,0 +1,38 @@
+{
+  "pairs": 952,
+  "small_sample_gate_pairs": 24,
+  "independent_replay_pairs": 952,
+  "all_explicit_audits_passed": true,
+  "exact_objective_tolerance": 0,
+  "exact_G_Gkeep_ge_D_Dkeep_ge_B": true,
+  "fixed_K_and_D_domain_quotas": true,
+  "original_E_scores_B_G_caches_verified": true,
+  "default_B_context_on_off_exact_check24": true,
+  "frozen_state_unchanged": true,
+  "source_hashes_match": true,
+  "summary_source_matches_actual_replay": true,
+  "tests": {
+    "passed": 347,
+    "skipped": 1,
+    "newly_added": 14
+  },
+  "figures": [
+    "mechanism_summary.png",
+    "case_degradation_0014.png",
+    "case_improvement_0007.png",
+    "case_little_change_0008.png",
+    "case_tie_effect_0025.png"
+  ],
+  "implemented": true,
+  "unit_tested": true,
+  "full952_completed": true,
+  "not_verified": [
+    "Independent unused evaluation data",
+    "Upper-scene cluster identity",
+    "Any proposed score calibration or allocation improvement",
+    "Joint quota solving with shared endpoints (explicitly rejected)",
+    "Production latency or deployment benefit"
+  ],
+  "production_algorithm_changed": false,
+  "training_performed": false
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "label": "degradation",
+    "index": 14,
+    "pair_id": "osdataset/256/val/15"
+  },
+  {
+    "label": "improvement",
+    "index": 7,
+    "pair_id": "osdataset/256/val/8"
+  },
+  {
+    "label": "tie_effect",
+    "index": 25,
+    "pair_id": "osdataset/256/val/26"
+  },
+  {
+    "label": "little_change",
+    "index": 8,
+    "pair_id": "osdataset/256/val/9"
+  }
+]

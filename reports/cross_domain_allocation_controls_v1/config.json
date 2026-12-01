@@ -1,0 +1,71 @@
+{
+  "protocol": "ZipMatch-cross-domain-allocation-controls-v1",
+  "frozen_base": "c7e847ff36e861f617c9459bcf790759a6f1cf92",
+  "previous_running_revision": "5c087ee194398eac12906267edd22a44c4585751",
+  "previous_delivery_revision": "c7e847ff36e861f617c9459bcf790759a6f1cf92",
+  "previous_difference": "Only reports/member_score_diagnosis_v1 artifacts; no computing source changes",
+  "baseline_config": "configs/minimal_compress_recover_v1.json",
+  "frozen_source_sha256": {
+    "sglm/m1/minimal_bucket.py": "077a270a207967434d7b70c9fbd9f372759fa87271ad9bc70aba7e32159f2ff8",
+    "sglm/m1/recovery.py": "789c8280ace8acd8a40c30705f0f48e4d12287ee3f5f669e2a006c2c877b0bde",
+    "sglm/m1/minimal_pipeline.py": "c0c49e8d22430dc0c1f7e0bb85a101aeb132e5c7b8070daeafa6e3b5132f7839",
+    "scripts/minimal_compress_recover.py": "63a4f9f0e60d760ebde37dc5fa4e516f83261e77876690de44a202130acb0169",
+    "configs/minimal_compress_recover_v1.json": "ce839d765e0db06a83497e96c3cbf4178b9a508e31d698294c7116b9a894272e",
+    "tests/test_minimal_compress_recover.py": "57cc55b7040a9196fc2e1170e8b84980467ddda52e77a3a7e3c7f303f96d87f2",
+    "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+    "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+    "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+    "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+    "sglm/t02/data.py": "70142a56030672c359688fd8dfe25a36a59ad5cf520a2694673b9cad13f8dd74"
+  },
+  "history_root": "reports/member_score_diagnosis_v1",
+  "raw_history_root": "reports/b_loss_diagnosis_v1",
+  "fixed_k_history_root": "reports/member_selection_fixed_k_v1",
+  "paths": [
+    "B",
+    "D0",
+    "G0",
+    "C",
+    "H"
+  ],
+  "local_tie": "lexicographically smallest canonical original member-edge set",
+  "global_tie": "lexicographically larger k-vector in sorted original representative-member domain IDs; H stages fixed exact raw objective",
+  "coverage_grid": [
+    4,
+    4
+  ],
+  "coverage_formula": "clip(int(actual_coarse_member_xy / 255 * 4),0,3); 16 cells each side, frozen prior convention",
+  "centering": "all valid E_d edges; exact LCM integer V*LCM-k*sum*LCM/count; original scores sent downstream",
+  "H_solver": {
+    "time_limit_seconds": 60,
+    "threads": 1,
+    "seed": 20261125,
+    "mip_rel_gap": 0,
+    "mip_abs_gap": 0,
+    "feasibility_tolerance": 1e-07,
+    "solver": "SciPy bundled HiGHS",
+    "scipy_version": "1.15.3",
+    "highs_version": "1.8.0",
+    "integer_sum_safety_limit": 1125899906842624,
+    "lex_chunk_domains": 12,
+    "isolate_h_process": true
+  },
+  "seed": 20261125,
+  "threads": 4,
+  "bootstrap_resamples": 2000,
+  "timing": {
+    "warmup_pairs": [
+      0,
+      1,
+      2
+    ],
+    "repeats": 1,
+    "batch": 1,
+    "boundary": "CPU uint8+mask -> prep/hash/H2D -> live B including K+backend -> actual member coords/D2H -> local tables -> method allocation -> original localization/filter/final affine; excludes disk/model load/synthetic warp, protocol cache checks, GT, serialization",
+    "sync": "CUDA synchronize before/after measured blocks",
+    "description": "Instrumented mechanism-control cost, not production benchmark; C/H incur live B and D0 reference costs; no cache replay called deployment time"
+  }
+}

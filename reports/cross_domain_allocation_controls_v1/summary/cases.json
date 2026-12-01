@@ -1,0 +1,27 @@
+[
+  {
+    "label": "C_improvement",
+    "index": 1,
+    "pair_id": "osdataset/256/val/2"
+  },
+  {
+    "label": "C_degradation",
+    "index": 15,
+    "pair_id": "osdataset/256/val/16"
+  },
+  {
+    "label": "H_improvement",
+    "index": 34,
+    "pair_id": "osdataset/256/val/35"
+  },
+  {
+    "label": "H_degradation",
+    "index": 16,
+    "pair_id": "osdataset/256/val/17"
+  },
+  {
+    "label": "little_change",
+    "index": 8,
+    "pair_id": "osdataset/256/val/9"
+  }
+]

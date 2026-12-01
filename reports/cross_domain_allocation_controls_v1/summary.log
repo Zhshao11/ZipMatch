@@ -1,0 +1,141 @@
+replayed 100 wall 59.20634673500899
+replayed 200 wall 115.34844953310676
+replayed 300 wall 171.8552897570189
+replayed 400 wall 233.54354874801356
+replayed 500 wall 291.1831457320368
+replayed 600 wall 346.73358321608976
+replayed 700 wall 402.35078484006226
+replayed 800 wall 456.9040940180421
+replayed 900 wall 509.6771420070436
+[
+  {
+    "path": "B",
+    "SR3": 14.705882352941178,
+    "SR5": 30.567226890756306,
+    "solved": 952,
+    "failed": 0,
+    "rmse_median": 7.739318611841888,
+    "rmse_p90": 20.01613928503886,
+    "correct5": 51.15231092436975,
+    "post_points": 157.7174369747899,
+    "raw_score": 98.41607306985294,
+    "centered_score": 13.428104853847113,
+    "active_domains": 83.63235294117646,
+    "coarse_source_occupied": 15.444327731092438,
+    "coarse_target_occupied": 15.368697478991596,
+    "correct_source_occupied": 9.160714285714286,
+    "correct_target_occupied": 9.440126050420169,
+    "correct_source_hull": 0.49825745585107406,
+    "correct_target_hull": 0.4870505569677364
+  },
+  {
+    "path": "D0",
+    "SR3": 13.655462184873949,
+    "SR5": 28.676470588235293,
+    "solved": 952,
+    "failed": 0,
+    "rmse_median": 7.9952262653286965,
+    "rmse_p90": 19.76219980468484,
+    "correct5": 51.043067226890756,
+    "post_points": 157.7174369747899,
+    "raw_score": 98.66120256696429,
+    "centered_score": 13.673234350958458,
+    "active_domains": 83.63235294117646,
+    "coarse_source_occupied": 15.444327731092438,
+    "coarse_target_occupied": 15.368697478991596,
+    "correct_source_occupied": 9.090336134453782,
+    "correct_target_occupied": 9.368697478991596,
+    "correct_source_hull": 0.494584143638345,
+    "correct_target_hull": 0.48322757773104613
+  },
+  {
+    "path": "G0",
+    "SR3": 5.46218487394958,
+    "SR5": 12.920168067226893,
+    "solved": 952,
+    "failed": 0,
+    "rmse_median": 11.39181798504081,
+    "rmse_p90": 28.75795611770779,
+    "correct5": 46.34453781512605,
+    "post_points": 157.7174369747899,
+    "raw_score": 101.8974814535189,
+    "centered_score": 11.671164087095516,
+    "active_domains": 63.23529411764706,
+    "coarse_source_occupied": 14.228991596638656,
+    "coarse_target_occupied": 14.122899159663865,
+    "correct_source_occupied": 7.75,
+    "correct_target_occupied": 8.033613445378151,
+    "correct_source_hull": 0.3545433792564253,
+    "correct_target_hull": 0.34362751901423894
+  },
+  {
+    "path": "C",
+    "SR3": 14.390756302521007,
+    "SR5": 31.61764705882353,
+    "solved": 952,
+    "failed": 0,
+    "rmse_median": 7.0834705736201276,
+    "rmse_p90": 17.135962975384356,
+    "correct5": 56.64495798319328,
+    "post_points": 157.7174369747899,
+    "raw_score": 97.45323988970588,
+    "centered_score": 15.375187650907273,
+    "active_domains": 70.80672268907563,
+    "coarse_source_occupied": 14.871848739495798,
+    "coarse_target_occupied": 14.835084033613445,
+    "correct_source_occupied": 8.853991596638656,
+    "correct_target_occupied": 9.143907563025211,
+    "correct_source_hull": 0.5102595614317426,
+    "correct_target_hull": 0.49927126827269946
+  },
+  {
+    "path": "H",
+    "SR3": 5.88235294117647,
+    "SR5": 13.23529411764706,
+    "solved": 952,
+    "failed": 0,
+    "rmse_median": 11.264655135993316,
+    "rmse_p90": 26.60549995207696,
+    "correct5": 46.375,
+    "post_points": 157.7174369747899,
+    "raw_score": 101.81929490546219,
+    "centered_score": 11.776749057136996,
+    "active_domains": 64.93172268907563,
+    "coarse_source_occupied": 15.444327731092438,
+    "coarse_target_occupied": 15.368697478991596,
+    "correct_source_occupied": 8.123949579831933,
+    "correct_target_occupied": 8.423319327731093,
+    "correct_source_hull": 0.3840456694242718,
+    "correct_target_hull": 0.3718240369366002
+  }
+]
+{
+  "statuses": {
+    "optimal_mip": 816,
+    "optimal_G0_feasible": 133,
+    "worker_exception_D0_incumbent": 3
+  },
+  "primary_certified": 949,
+  "canonical_complete": 949,
+  "returned_D0": 3,
+  "initial_objective_unimproved": 3,
+  "exceptions": 3,
+  "solve_seconds": {
+    "n": 952,
+    "mean": 0.32946066301758203,
+    "median": 0.3155462969443761,
+    "p10": 0.26730769061250614,
+    "p90": 0.41032958147116005,
+    "min": 0.23992988502141088,
+    "max": 0.4857582440599799
+  },
+  "gap": {
+    "n": 952,
+    "mean": 8.834550493554532e-05,
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "min": 0.0,
+    "max": 0.03166713557785489
+  }
+}

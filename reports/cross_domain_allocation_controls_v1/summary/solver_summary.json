@@ -1,0 +1,30 @@
+{
+  "statuses": {
+    "optimal_mip": 816,
+    "optimal_G0_feasible": 133,
+    "worker_exception_D0_incumbent": 3
+  },
+  "primary_certified": 949,
+  "canonical_complete": 949,
+  "returned_D0": 3,
+  "initial_objective_unimproved": 3,
+  "exceptions": 3,
+  "solve_seconds": {
+    "n": 952,
+    "mean": 0.32946066301758203,
+    "median": 0.3155462969443761,
+    "p10": 0.26730769061250614,
+    "p90": 0.41032958147116005,
+    "min": 0.23992988502141088,
+    "max": 0.4857582440599799
+  },
+  "gap": {
+    "n": 952,
+    "mean": 8.834550493554532e-05,
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "min": 0.0,
+    "max": 0.03166713557785489
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "implemented": true,
+  "unit_tested": true,
+  "check24_completed": true,
+  "full952_completed": true,
+  "cost24_standalone_calls": 120,
+  "independent_replay_completed": true,
+  "tests": {
+    "passed": 362,
+    "skipped": 1,
+    "new_tests": 15
+  },
+  "exact_feasibility_and_original_score_tolerance": 0,
+  "default_B_unchanged": true,
+  "all_shared_edge_localization_exact": true,
+  "all_final_RANSAC_replays_exact": true,
+  "all_pair_K_unchanged": true,
+  "all_original_edges_scores_frozen": true,
+  "all_new_outputs_use_canonical_Mdk": true,
+  "raw_G0_ge_H_ge_D0_passed_pairs": 952,
+  "H_bilateral_coverage_passed_pairs": 952,
+  "H_solver_states": {
+    "optimal_mip": 816,
+    "optimal_G0_feasible": 133,
+    "worker_exception_D0_incumbent": 3
+  },
+  "H_exceptions": [
+    {
+      "index": 320,
+      "pair_id": "osdataset/256/val/321",
+      "status": "worker_exception_D0_incumbent",
+      "exception": {
+        "type": "ValueError",
+        "message": "H worker exit -6: free(): invalid pointer\n"
+      },
+      "upper": 367624,
+      "best": 358380,
+      "gap": 0.02579385010324237
+    },
+    {
+      "index": 398,
+      "pair_id": "osdataset/256/val/399",
+      "status": "worker_exception_D0_incumbent",
+      "exception": {
+        "type": "ValueError",
+        "message": "H worker exit -6: python: malloc.c:4302: _int_malloc: Assertion `(unsigned long) (size) >= (unsigned long) (nb)' failed.\n"
+      },
+      "upper": 145728,
+      "best": 141946,
+      "gap": 0.02664393501754188
+    },
+    {
+      "index": 544,
+      "pair_id": "osdataset/256/val/545",
+      "status": "worker_exception_D0_incumbent",
+      "exception": {
+        "type": "ValueError",
+        "message": "H worker exit -6: double free or corruption (!prev)\n"
+      },
+      "upper": 132008,
+      "best": 127956,
+      "gap": 0.03166713557785489
+    }
+  ],
+  "H_proven_optimal_pairs": 949,
+  "H_exact_feasible_pairs": 952,
+  "historical_D0_vs_D_changed_pairs": 0,
+  "historical_G0_vs_G_changed_pairs": 110,
+  "offline_GT_audit_total_seconds": 62.579935304122046,
+  "selection_uses_GT": false,
+  "default_production_changed": false,
+  "source_hashes_match_actual_running_revision": true,
+  "independent_replay_wall_seconds": 541.6551288070623,
+  "full952_wall_seconds": 700.6669645280344,
+  "unverified": [
+    "Independent unused generalization evaluation",
+    "Upper-level scene clustering",
+    "Root cause of three native HiGHS worker aborts",
+    "Independent exact rational MIP optimality proof",
+    "Production-ready H solver robustness",
+    "Production/deployment latency benefits",
+    "C+H or any new scoring/coverage/training method (intentionally not implemented)"
+  ]
+}

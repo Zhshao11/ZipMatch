@@ -1,0 +1,11 @@
+{
+  "attempted_running_revision": "16f28820ca1b4951371d9db5540641bee1eae38b",
+  "failure": "native abort: double free or corruption (!prev)",
+  "completed_pair_logs": 320,
+  "full_summary_produced": false,
+  "scientific_results_used": false,
+  "retained_remote_directory": "runs/cross_domain_allocation_controls_v1/incomplete_native_crash_16f2882_full952",
+  "change": "isolate each H native solver lifetime in a CPU subprocess; same mathematical model, precision, seed, limits, objectives and tie rules; startup/IPC counted",
+  "root_cause": "not localized; no claim that one specific library alone caused corruption",
+  "rerun": "24 gate and full952 start from scratch; no mixing old/new pair outputs"
+}

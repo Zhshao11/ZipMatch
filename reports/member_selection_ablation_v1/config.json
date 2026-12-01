@@ -1,0 +1,36 @@
+{
+  "protocol": "ZipMatch-member-selection-ablation-v1",
+  "frozen_base": "05272f889c9f682115981a9293f71f8597bb2c34",
+  "baseline_config": "configs/minimal_compress_recover_v1.json",
+  "frozen_source_sha256": {
+    "sglm/m1/minimal_bucket.py": "077a270a207967434d7b70c9fbd9f372759fa87271ad9bc70aba7e32159f2ff8",
+    "sglm/m1/recovery.py": "789c8280ace8acd8a40c30705f0f48e4d12287ee3f5f669e2a006c2c877b0bde",
+    "sglm/m1/minimal_pipeline.py": "c0c49e8d22430dc0c1f7e0bb85a101aeb132e5c7b8070daeafa6e3b5132f7839",
+    "scripts/minimal_compress_recover.py": "63a4f9f0e60d760ebde37dc5fa4e516f83261e77876690de44a202130acb0169",
+    "configs/minimal_compress_recover_v1.json": "ce839d765e0db06a83497e96c3cbf4178b9a508e31d698294c7116b9a894272e",
+    "tests/test_minimal_compress_recover.py": "57cc55b7040a9196fc2e1170e8b84980467ddda52e77a3a7e3c7f303f96d87f2",
+    "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+    "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+    "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+    "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+    "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+    "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+    "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+    "sglm/t02/data.py": "70142a56030672c359688fd8dfe25a36a59ad5cf520a2694673b9cad13f8dd74"
+  },
+  "history_root": "reports/b_loss_diagnosis_v1",
+  "paths": [
+    "mutual",
+    "hungarian",
+    "mutual_geometry",
+    "hungarian_geometry",
+    "oracle"
+  ],
+  "hungarian_objective": "global sum original raw member similarity on allowed S2 edges; dummy rejection weight 0; forbidden absent edges; sorted IDs deterministic scipy tie resolution",
+  "geometry_filter": "before shared refinement, existing full affine RANSAC on coarse member coordinates, existing settings/seed; failure rejects all; final RANSAC unchanged",
+  "budgets": "shared original P/F=1024; Hungarian may output more pairs than mutual; original S2/E/C fixed",
+  "oracle": "existing B_diag_member_selection: GT residual greedy, one-to-one, cap normal mutual actual S4 point count; diagnostic only",
+  "seed": 20261125,
+  "bootstrap_resamples": 2000,
+  "production_timing": false
+}

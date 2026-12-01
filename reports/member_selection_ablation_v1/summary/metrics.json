@@ -1,0 +1,264 @@
+{
+  "mutual": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 10.776615203548415,
+    "solved_median_rmse_px": 7.739318611841888,
+    "success_rate@1px": 0.007352941176470588,
+    "registration_failure_rate@1px": 0.9926470588235294,
+    "successful_mean_rmse@1px": 0.8208111429309681,
+    "success_rate@3px": 0.14705882352941177,
+    "registration_failure_rate@3px": 0.8529411764705882,
+    "successful_mean_rmse@3px": 2.0668033671397334,
+    "success_rate@5px": 0.30567226890756305,
+    "registration_failure_rate@5px": 0.694327731092437,
+    "successful_mean_rmse@5px": 3.1005560888209076,
+    "SR5_count": 291,
+    "solved_p90_rmse_px": 20.01613928503886,
+    "mean_points": 157.7174369747899,
+    "mean_GT5_points": 51.15231092436975,
+    "mean_GT5_purity": 0.30309711461299244,
+    "mean_GT3_hull": 0.37946566095161344,
+    "fit_status_counts": {
+      "estimated": 952
+    },
+    "paired_improved": 0,
+    "paired_worsened": 0,
+    "paired_delta": {
+      "delta_pp": 0.0,
+      "CI95_low": 0.0,
+      "CI95_high": 0.0,
+      "parents": 238,
+      "resamples": 2000
+    },
+    "point_count_distribution": {
+      "min": 34,
+      "median": 155.0,
+      "p90": 212.89999999999998,
+      "max": 317
+    }
+  },
+  "hungarian": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 11.401541495018137,
+    "solved_median_rmse_px": 9.796041289049644,
+    "success_rate@1px": 0.0010504201680672268,
+    "registration_failure_rate@1px": 0.9989495798319328,
+    "successful_mean_rmse@1px": 0.9018517762624263,
+    "success_rate@3px": 0.06722689075630252,
+    "registration_failure_rate@3px": 0.9327731092436975,
+    "successful_mean_rmse@3px": 2.1794814701658654,
+    "success_rate@5px": 0.14915966386554622,
+    "registration_failure_rate@5px": 0.8508403361344538,
+    "successful_mean_rmse@5px": 3.2214791035584147,
+    "SR5_count": 142,
+    "solved_p90_rmse_px": 19.407678376051486,
+    "mean_points": 330.343487394958,
+    "mean_GT5_points": 84.2951680672269,
+    "mean_GT5_purity": 0.24262833723911645,
+    "mean_GT3_hull": 0.3934496803863891,
+    "fit_status_counts": {
+      "estimated": 952
+    },
+    "paired_improved": 39,
+    "paired_worsened": 188,
+    "paired_delta": {
+      "delta_pp": -15.65126050420168,
+      "CI95_low": -18.69747899159664,
+      "CI95_high": -12.605042016806722,
+      "parents": 238,
+      "resamples": 2000
+    },
+    "point_count_distribution": {
+      "min": 96,
+      "median": 332.0,
+      "p90": 424.0,
+      "max": 578
+    }
+  },
+  "mutual_geometry": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 13.507460738031813,
+    "solved_median_rmse_px": 10.250363054638578,
+    "success_rate@1px": 0.0021008403361344537,
+    "registration_failure_rate@1px": 0.9978991596638656,
+    "successful_mean_rmse@1px": 0.6842052446887601,
+    "success_rate@3px": 0.06407563025210083,
+    "registration_failure_rate@3px": 0.9359243697478992,
+    "successful_mean_rmse@3px": 2.2131389052513173,
+    "success_rate@5px": 0.17016806722689076,
+    "registration_failure_rate@5px": 0.8298319327731092,
+    "successful_mean_rmse@5px": 3.454101782987295,
+    "SR5_count": 162,
+    "solved_p90_rmse_px": 24.70919080277479,
+    "mean_points": 42.015756302521005,
+    "mean_GT5_points": 24.51260504201681,
+    "mean_GT5_purity": 0.5302664482527049,
+    "mean_GT3_hull": 0.08991033875078278,
+    "fit_status_counts": {
+      "estimated": 952
+    },
+    "paired_improved": 35,
+    "paired_worsened": 164,
+    "paired_delta": {
+      "delta_pp": -13.550420168067227,
+      "CI95_low": -16.176470588235293,
+      "CI95_high": -10.819327731092438,
+      "parents": 238,
+      "resamples": 2000
+    },
+    "point_count_distribution": {
+      "min": 7,
+      "median": 36.0,
+      "p90": 70.0,
+      "max": 199
+    },
+    "preliminary_status_counts": {
+      "estimated": 952
+    },
+    "mean_filter_rejection_fraction": 0.7445038615348899,
+    "coarse_GT5_before_purity_micro": 0.27772116659007506,
+    "coarse_GT5_after_purity_micro": 0.52588814720368,
+    "coarse_GT5_count_before": 41699,
+    "coarse_GT5_count_after": 21035
+  },
+  "hungarian_geometry": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 12.95899490263985,
+    "solved_median_rmse_px": 11.533003446824164,
+    "success_rate@1px": 0.0,
+    "registration_failure_rate@1px": 1.0,
+    "successful_mean_rmse@1px": null,
+    "success_rate@3px": 0.01050420168067227,
+    "registration_failure_rate@3px": 0.9894957983193278,
+    "successful_mean_rmse@3px": 2.3374391131182835,
+    "success_rate@5px": 0.06722689075630252,
+    "registration_failure_rate@5px": 0.9327731092436975,
+    "successful_mean_rmse@5px": 3.778808776102183,
+    "SR5_count": 64,
+    "solved_p90_rmse_px": 20.95165657627872,
+    "mean_points": 94.54201680672269,
+    "mean_GT5_points": 44.260504201680675,
+    "mean_GT5_purity": 0.4332387963954765,
+    "mean_GT3_hull": 0.06906767771528034,
+    "fit_status_counts": {
+      "estimated": 952
+    },
+    "paired_improved": 23,
+    "paired_worsened": 250,
+    "paired_delta": {
+      "delta_pp": -23.844537815126053,
+      "CI95_low": -26.99579831932773,
+      "CI95_high": -20.903361344537817,
+      "parents": 238,
+      "resamples": 2000
+    },
+    "point_count_distribution": {
+      "min": 16,
+      "median": 82.0,
+      "p90": 158.89999999999998,
+      "max": 444
+    },
+    "preliminary_status_counts": {
+      "estimated": 952
+    },
+    "mean_filter_rejection_fraction": 0.7250541277436423,
+    "coarse_GT5_before_purity_micro": 0.18595045264192162,
+    "coarse_GT5_after_purity_micro": 0.36155059775121107,
+    "coarse_GT5_count_before": 58479,
+    "coarse_GT5_count_after": 32541
+  },
+  "oracle": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 3.7752524867660546,
+    "solved_median_rmse_px": 2.5139450034296735,
+    "success_rate@1px": 0.031512605042016806,
+    "registration_failure_rate@1px": 0.9684873949579832,
+    "successful_mean_rmse@1px": 0.8312138184092853,
+    "success_rate@3px": 0.6134453781512605,
+    "registration_failure_rate@3px": 0.38655462184873945,
+    "successful_mean_rmse@3px": 1.8941692151628506,
+    "success_rate@5px": 0.8182773109243697,
+    "registration_failure_rate@5px": 0.18172268907563027,
+    "successful_mean_rmse@5px": 2.368225482916608,
+    "SR5_count": 779,
+    "solved_p90_rmse_px": 7.3375630400117995,
+    "mean_points": 157.7174369747899,
+    "mean_GT5_points": 108.83088235294117,
+    "mean_GT5_purity": 0.6584792861294142,
+    "mean_GT3_hull": 0.563058901613652,
+    "fit_status_counts": {
+      "estimated": 952
+    },
+    "paired_improved": 502,
+    "paired_worsened": 14,
+    "paired_delta": {
+      "delta_pp": 51.26050420168067,
+      "CI95_low": 47.89915966386555,
+      "CI95_high": 54.4143907563025,
+      "parents": 238,
+      "resamples": 2000
+    },
+    "point_count_distribution": {
+      "min": 34,
+      "median": 155.0,
+      "p90": 212.89999999999998,
+      "max": 317
+    }
+  },
+  "hungarian_same_count": {
+    "image_pairs": 952,
+    "solved_pairs": 952,
+    "failed_pairs": 0,
+    "failure_rate": 0.0,
+    "solved_mean_rmse_px": 16.174357964967815,
+    "solved_median_rmse_px": 11.82111402635173,
+    "success_rate@1px": 0.0010504201680672268,
+    "registration_failure_rate@1px": 0.9989495798319328,
+    "successful_mean_rmse@1px": 0.940849437282585,
+    "success_rate@3px": 0.022058823529411766,
+    "registration_failure_rate@3px": 0.9779411764705882,
+    "successful_mean_rmse@3px": 2.178856086348191,
+    "success_rate@5px": 0.07563025210084033,
+    "registration_failure_rate@5px": 0.9243697478991597,
+    "successful_mean_rmse@5px": 3.4924748515530855,
+    "SR5_count": 72,
+    "solved_p90_rmse_px": 27.737662773912948,
+    "mean_points": 157.7174369747899,
+    "mean_GT5_points": 42.482142857142854,
+    "mean_GT5_purity": 0.24597739473808705,
+    "mean_GT3_hull": 0.1687469793959895,
+    "fit_status_counts": {
+      "estimated": 952
+    },
+    "paired_improved": 11,
+    "paired_worsened": 230,
+    "paired_delta": {
+      "delta_pp": -23.004201680672267,
+      "CI95_low": -25.630252100840334,
+      "CI95_high": -20.3781512605042,
+      "parents": 238,
+      "resamples": 2000
+    },
+    "point_count_distribution": {
+      "min": 34,
+      "median": 155.0,
+      "p90": 212.89999999999998,
+      "max": 317
+    }
+  }
+}

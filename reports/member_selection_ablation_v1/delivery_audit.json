@@ -1,0 +1,17 @@
+{
+  "fixed952_order": true,
+  "check24_passed": true,
+  "mutual_baseline_exact": true,
+  "S2_edges_fixed": true,
+  "hungarian_and_coarse_filter_replayed_exactly": true,
+  "all_final_RANSAC_replayed_exactly": true,
+  "oracle_cache_exact": true,
+  "no_assignments_outside_S2": true,
+  "all_PF_budgets_respected": true,
+  "production_files_unchanged": true,
+  "all_parameters_buffers_unchanged": true,
+  "tests": "314 passed, 1 skipped; 7 new tests",
+  "history_digest_table": "summary/audit.json",
+  "parent_group_bootstrap": 238,
+  "production_timing": false
+}

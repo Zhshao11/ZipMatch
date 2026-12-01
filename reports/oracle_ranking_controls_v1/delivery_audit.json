@@ -1,0 +1,18 @@
+{
+  "pairs": 952,
+  "check24_passed": true,
+  "all_four_exact_quotas": true,
+  "all_original_S2_edges_fixed": true,
+  "E0_original_B_exact": true,
+  "E2_original_Oracle_exact": true,
+  "all_member_quality_and_spatial_coverage_recomputed": true,
+  "all_final_RANSAC_replayed_exact": true,
+  "frozen_production_source_unchanged": true,
+  "all_parameters_buffers_unchanged": true,
+  "member_quality_scope": "pre-refinement; unique pairs and unique endpoints",
+  "GT_only_E1_E2_and_metrics": true,
+  "parent_groups": 238,
+  "bootstrap_resamples": 2000,
+  "tests": "320 passed, 1 skipped; 6 new tests",
+  "production_timing": false
+}

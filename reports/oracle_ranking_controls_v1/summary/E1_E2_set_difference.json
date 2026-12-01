@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "E1_only": 43919,
+    "E1_only_nominal_correct": 3005,
+    "E2_only": 43919,
+    "E2_only_nominal_correct": 1918,
+    "shared": 106228,
+    "shared_nominal_correct": 98164
+  },
+  "nominal_correct_endpoint_reuse_slots": {
+    "E1_source": 0,
+    "E1_target": 2743,
+    "E2_source": 0,
+    "E2_target": 0
+  },
+  "coarse_residual": {
+    "E1_only": {
+      "count": 43919,
+      "median": 5.167276040858217,
+      "p90": 6.898029785062498,
+      "mean": 5.445011907162762,
+      "pass5": 0.42245952776702567
+    },
+    "E2_only": {
+      "count": 43919,
+      "median": 11.858513583678477,
+      "p90": 19.88160716787212,
+      "mean": 12.701092464814252,
+      "pass5": 0.03718208520230424
+    },
+    "shared": {
+      "count": 106228,
+      "median": 3.196480429135277,
+      "p90": 4.534206636161442,
+      "mean": 3.1151211278948856,
+      "pass5": 0.9555390292578227
+    }
+  }
+}

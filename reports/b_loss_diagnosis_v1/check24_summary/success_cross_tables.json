@@ -1,0 +1,14 @@
+{
+  "3": {
+    "A1_success__B_success": 2,
+    "A1_success__B_failure": 6,
+    "A1_failure__B_success": 2,
+    "A1_failure__B_failure": 14
+  },
+  "5": {
+    "A1_success__B_success": 3,
+    "A1_success__B_failure": 9,
+    "A1_failure__B_success": 1,
+    "A1_failure__B_failure": 11
+  }
+}

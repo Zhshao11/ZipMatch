@@ -1,0 +1,32 @@
+{
+  "rejection_G_member_counts": {
+    "forward_no_match": 3333,
+    "other_forward_top1": 14327,
+    "production_decoded": 2384,
+    "reverse_not_mutual": 1432
+  },
+  "representative_raw_rank": {
+    "n": 21476,
+    "mean": 13.053315328739057,
+    "median": 4.0,
+    "p10": 1.0,
+    "p90": 39.0
+  },
+  "representative_probability_rank_with_no_match": {
+    "n": 21476,
+    "mean": 13.391506798286459,
+    "median": 5.0,
+    "p10": 1.0,
+    "p90": 39.0
+  },
+  "raw_rank1": 4869,
+  "raw_rank_le4": 10800,
+  "source_domain_target_count_hist": {
+    "2": 2781,
+    "1": 1523,
+    "3": 451,
+    "4": 1029
+  },
+  "source_domains_with_G": 5784,
+  "source_domains_multi_target": 4261
+}

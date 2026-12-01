@@ -1,0 +1,34 @@
+{
+  "3px/A1_success__B_failure": {
+    "support_not_decoded": 366,
+    "retained_geometry_not_success": 97
+  },
+  "5px/A1_success__B_failure": {
+    "support_not_decoded": 656,
+    "retained_geometry_not_success": 207
+  },
+  "3px/A1_failure__B_success": {
+    "support_not_decoded": 126,
+    "retained_geometry_success": 95
+  },
+  "5px/A1_success__B_success": {
+    "support_not_decoded": 279,
+    "retained_geometry_success": 151
+  },
+  "3px/A1_failure__B_failure": {
+    "support_not_decoded": 311,
+    "retained_geometry_not_success": 119
+  },
+  "5px/A1_failure__B_failure": {
+    "support_not_decoded": 479,
+    "retained_geometry_not_success": 173
+  },
+  "3px/A1_success__B_success": {
+    "support_not_decoded": 99,
+    "retained_geometry_success": 22
+  },
+  "5px/A1_failure__B_success": {
+    "support_not_decoded": 55,
+    "retained_geometry_success": 77
+  }
+}

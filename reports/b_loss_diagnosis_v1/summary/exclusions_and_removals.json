@@ -1,0 +1,10 @@
+{
+  "G": {
+    "target_invalid": 35477,
+    "included": 857239,
+    "target_cells_with_multiple_sources": 43463,
+    "excess_source_queries_sharing_target": 44808,
+    "outside_fov": 82132
+  },
+  "S3_S4_record_removals": {}
+}

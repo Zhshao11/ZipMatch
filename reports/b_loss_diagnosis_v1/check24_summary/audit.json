@@ -1,0 +1,223 @@
+{
+  "pairs": 24,
+  "all_passed": true,
+  "input_log_digest": "efe6dfe2230ab49f61337b01fc307235794c4e7587fe86985ec66a4a758c77fd",
+  "checks": [
+    {
+      "index": 2,
+      "pair_id": "osdataset/256/val/3",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 23,
+      "pair_id": "osdataset/256/val/24",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 103,
+      "pair_id": "osdataset/256/val/104",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 146,
+      "pair_id": "osdataset/256/val/147",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 172,
+      "pair_id": "osdataset/256/val/173",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 220,
+      "pair_id": "osdataset/256/val/221",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 243,
+      "pair_id": "osdataset/256/val/244",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 306,
+      "pair_id": "osdataset/256/val/307",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 313,
+      "pair_id": "osdataset/256/val/314",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 405,
+      "pair_id": "osdataset/256/val/406",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 426,
+      "pair_id": "osdataset/256/val/427",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 591,
+      "pair_id": "osdataset/256/val/592",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 644,
+      "pair_id": "osdataset/256/val/645",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 714,
+      "pair_id": "osdataset/256/val/715",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 725,
+      "pair_id": "osdataset/256/val/726",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 733,
+      "pair_id": "osdataset/256/val/734",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 755,
+      "pair_id": "osdataset/256/val/756",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 792,
+      "pair_id": "osdataset/256/val/793",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 819,
+      "pair_id": "osdataset/256/val/820",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 822,
+      "pair_id": "osdataset/256/val/823",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 843,
+      "pair_id": "osdataset/256/val/844",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 850,
+      "pair_id": "osdataset/256/val/851",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 905,
+      "pair_id": "osdataset/256/val/906",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    },
+    {
+      "index": 936,
+      "pair_id": "osdataset/256/val/937",
+      "sets_nested": true,
+      "history_counts_exact": true,
+      "local_replay_exact": true,
+      "budget_pass": true,
+      "all_geometry_replay_exact": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "A1": {
+    "3": {
+      "delta_percentage_points": 20.168067226890756,
+      "CI95_low": 17.1218487394958,
+      "CI95_high": 23.42436974789916,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    },
+    "5": {
+      "delta_percentage_points": 24.054621848739497,
+      "CI95_low": 20.69327731092437,
+      "CI95_high": 27.415966386554626,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    }
+  },
+  "B": {
+    "3": {
+      "delta_percentage_points": 0.0,
+      "CI95_low": 0.0,
+      "CI95_high": 0.0,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    },
+    "5": {
+      "delta_percentage_points": 0.0,
+      "CI95_low": 0.0,
+      "CI95_high": 0.0,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    }
+  },
+  "B_diag_member_selection": {
+    "3": {
+      "delta_percentage_points": 46.63865546218487,
+      "CI95_low": 43.17226890756303,
+      "CI95_high": 50.002626050420155,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    },
+    "5": {
+      "delta_percentage_points": 51.26050420168067,
+      "CI95_low": 47.89915966386555,
+      "CI95_high": 54.4143907563025,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    }
+  },
+  "B_diag_candidate_selection": {
+    "3": {
+      "delta_percentage_points": 21.743697478991596,
+      "CI95_low": 18.592436974789916,
+      "CI95_high": 25.10504201680672,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    },
+    "5": {
+      "delta_percentage_points": 31.512605042016805,
+      "CI95_low": 27.836134453781515,
+      "CI95_high": 34.97899159663865,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    }
+  },
+  "B_diag_candidate_and_member": {
+    "3": {
+      "delta_percentage_points": 64.81092436974791,
+      "CI95_low": 61.65966386554622,
+      "CI95_high": 67.96218487394958,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    },
+    "5": {
+      "delta_percentage_points": 58.82352941176471,
+      "CI95_low": 55.77731092436975,
+      "CI95_high": 61.97478991596639,
+      "parent_groups": 238,
+      "resamples": 2000,
+      "method": "paired cluster bootstrap by verified distributed 512 parent; not original satellite scene"
+    }
+  }
+}

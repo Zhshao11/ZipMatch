@@ -1,0 +1,450 @@
+[
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_failure",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 77
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_failure",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 186
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_failure",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 6
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_failure",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 27
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_failure",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 39
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_failure",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 149
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_failure",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 8
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_failure",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 97
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_success",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 3
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_success",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 1
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_success",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 3
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_success",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 7
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_failure__B_success",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 17
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_failure",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 18
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_failure",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 20
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_failure",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 20
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_failure",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 20
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_failure",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 58
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_failure",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 8
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_failure",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 79
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_success",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 4
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_success",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 2
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_success",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 4
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_success",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 7
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_success",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 12
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_success",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 4
+  },
+  {
+    "threshold_px": 3,
+    "group": "A1_success__B_success",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 76
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_failure",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 17
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_failure",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 73
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_failure",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 3
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_failure",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 25
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_failure",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 18
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_failure",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 107
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_failure",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 9
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_failure",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 123
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_success",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 2
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_success",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 3
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_success",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 4
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_success",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 10
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_success",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 2
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_failure__B_success",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 36
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_failure",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 6
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_failure",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 21
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_failure",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 14
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_failure",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 14
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_failure",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 58
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_failure",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 16
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_failure",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 157
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_success",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 1
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_success",
+    "member_success": false,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 2
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_success",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 1
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_success",
+    "member_success": false,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 5
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_success",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": false,
+    "pairs": 4
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_success",
+    "member_success": true,
+    "candidate_success": false,
+    "combined_success": true,
+    "pairs": 24
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_success",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": false,
+    "pairs": 6
+  },
+  {
+    "threshold_px": 5,
+    "group": "A1_success__B_success",
+    "member_success": true,
+    "candidate_success": true,
+    "combined_success": true,
+    "pairs": 191
+  }
+]

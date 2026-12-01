@@ -1,0 +1,40 @@
+{
+  "3px/A1_failure__B_failure": {
+    "retained_geometry_not_success": 7392,
+    "support_not_decoded": 16106
+  },
+  "5px/A1_failure__B_failure": {
+    "retained_geometry_not_success": 7238,
+    "support_not_decoded": 15884,
+    "retained_but_residual_above_threshold": 1
+  },
+  "3px/A1_success__B_failure": {
+    "support_not_decoded": 12914,
+    "retained_geometry_not_success": 5577,
+    "retained_refinement_worsened_beyond_threshold": 3,
+    "retained_but_residual_above_threshold": 2
+  },
+  "5px/A1_success__B_failure": {
+    "support_not_decoded": 21961,
+    "retained_geometry_not_success": 9991
+  },
+  "3px/A1_success__B_success": {
+    "retained_geometry_success": 4047,
+    "support_not_decoded": 7690,
+    "retained_but_residual_above_threshold": 1
+  },
+  "5px/A1_success__B_success": {
+    "retained_geometry_success": 11706,
+    "support_not_decoded": 21507,
+    "retained_refinement_worsened_beyond_threshold": 1
+  },
+  "5px/A1_failure__B_success": {
+    "support_not_decoded": 3391,
+    "retained_geometry_success": 1868,
+    "retained_but_residual_above_threshold": 1
+  },
+  "3px/A1_failure__B_success": {
+    "support_not_decoded": 1501,
+    "retained_geometry_success": 900
+  }
+}

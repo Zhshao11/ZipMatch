@@ -1,0 +1,23 @@
+{
+  "fixed952_order_verified": true,
+  "fixed24_off_on_exact": true,
+  "production_history_all952_exact": true,
+  "parameter_and_buffer_state_unchanged": true,
+  "frozen_production_source_sha_verified": true,
+  "all_stage_sets_nested": true,
+  "historical_nominal_counts_exact": true,
+  "all_G_denominator": 857239,
+  "all952_logs_independently_recomputed": true,
+  "all_predicted_geometry_replayed_exactly": true,
+  "actual_per_pair_auxiliary_budget_violations": 0,
+  "auxiliary_samples": 2856,
+  "parent_groups": 238,
+  "children_per_parent": 4,
+  "bootstrap_resamples": 2000,
+  "GT_only_offline": true,
+  "formal_production_timing": false,
+  "tests": "307 passed, 1 skipped; 12 new tests",
+  "data_images_distributed": false,
+  "check24_diagnostic_wall_seconds": 19.061368991970085,
+  "full952_diagnostic_wall_seconds": 714.2380340209929
+}

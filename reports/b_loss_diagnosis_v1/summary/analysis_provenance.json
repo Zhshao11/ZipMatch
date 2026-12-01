@@ -1,0 +1,174 @@
+{
+  "analysis_revision": "15980788f570867790b80457cdfe91042ea51dcb",
+  "source_sha256": {
+    "scripts/report_b_loss.py": "9ca1348cd31056751eba2bbc79a8292786c5207ebaefd5a4f9e71fb1c4e6f86d",
+    "sglm/b_loss_diagnosis.py": "3e25f5153ff689ef023a1b017754fd7bf6d7da84388dd83014202f590375585d",
+    "sglm/b_loss_offline.py": "92f12ec2d3a1ea8077f06489ba16e05b9669a90552c0db8ec83a44495e1415b7"
+  },
+  "input_provenance": {
+    "running_revision": "15980788f570867790b80457cdfe91042ea51dcb",
+    "frozen_base": "199fb54ca94bb90786d63a71a724c3d01ccb3205",
+    "config": {
+      "protocol": "ZipMatch-B-loss-diagnosis-v1",
+      "frozen_base": "199fb54ca94bb90786d63a71a724c3d01ccb3205",
+      "baseline_config": "configs/minimal_compress_recover_v1.json",
+      "history_root": "reports/minimal_compress_recover_v1",
+      "frozen_source_sha256": {
+        "sglm/m1/minimal_bucket.py": "077a270a207967434d7b70c9fbd9f372759fa87271ad9bc70aba7e32159f2ff8",
+        "sglm/m1/recovery.py": "789c8280ace8acd8a40c30705f0f48e4d12287ee3f5f669e2a006c2c877b0bde",
+        "sglm/m1/minimal_pipeline.py": "c0c49e8d22430dc0c1f7e0bb85a101aeb132e5c7b8070daeafa6e3b5132f7839",
+        "scripts/minimal_compress_recover.py": "63a4f9f0e60d760ebde37dc5fa4e516f83261e77876690de44a202130acb0169",
+        "configs/minimal_compress_recover_v1.json": "ce839d765e0db06a83497e96c3cbf4178b9a508e31d698294c7116b9a894272e",
+        "tests/test_minimal_compress_recover.py": "57cc55b7040a9196fc2e1170e8b84980467ddda52e77a3a7e3c7f303f96d87f2",
+        "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+        "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+        "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+        "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+        "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+        "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b",
+        "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+        "sglm/t02/data.py": "70142a56030672c359688fd8dfe25a36a59ad5cf520a2694673b9cad13f8dd74"
+      },
+      "seed": 20261125,
+      "residual_thresholds_px": [
+        3,
+        5
+      ],
+      "usable_A1_primary_px": 3,
+      "refinement_equality_epsilon_px": 1e-06,
+      "residual_bins_px": [
+        0,
+        3,
+        5,
+        8,
+        16,
+        32,
+        1000000000
+      ],
+      "gt_assisted": [
+        "B_diag_member_selection",
+        "B_diag_candidate_selection",
+        "B_diag_candidate_and_member"
+      ],
+      "parent_group_policy": "238 verified distributed 512 parent groups; fixed-seed cluster bootstrap 2000 resamples; original satellite scene grouping unknown",
+      "production_timing": false,
+      "combination_diagnosis": true,
+      "parent_metadata": "reports/metadata_finalize_v1/dataset_manifest_parent_status_v1.jsonl",
+      "parent_metadata_sha256": "6f8684b75394855c4812962ff046d91307a40de8eee1d2c244f92f436a470a7a",
+      "bootstrap_resamples": 2000
+    },
+    "config_sha256": "d717cce269292a45ec2fe60bf98d3e6f56d201d262bba9994dcfe5b11e85e886",
+    "source_sha256": {
+      "sglm/b_loss_diagnosis.py": "3e25f5153ff689ef023a1b017754fd7bf6d7da84388dd83014202f590375585d",
+      "sglm/b_loss_offline.py": "92f12ec2d3a1ea8077f06489ba16e05b9669a90552c0db8ec83a44495e1415b7",
+      "scripts/diagnose_b_loss.py": "989472416244b334bcf4fc2741ce22dbcb8964fcd4bdd830d4883af8fe0ac3fa",
+      "configs/b_loss_diagnosis_v1.json": "d717cce269292a45ec2fe60bf98d3e6f56d201d262bba9994dcfe5b11e85e886",
+      "scripts/report_b_loss.py": "9ca1348cd31056751eba2bbc79a8292786c5207ebaefd5a4f9e71fb1c4e6f86d",
+      "scripts/render_b_loss.py": "10fa53456b1c20d0e67663f3534174c9b568f600671edef00f54e6474c06745b",
+      "tests/test_b_loss_diagnosis.py": "f1c77e926dc1864148325732bd10ec1dc1075fb1d19305e45f88886620a6ada7",
+      "docs/B_LOSS_DIAGNOSIS_AUDIT_zh.md": "7e726fc1bfe02564b6215acf3e3bdc4ba6e6313ee6fbed45dae74cb83a9a5f72",
+      "docs/B_LOSS_DIAGNOSIS_zh.md": "56007aff8c8bd501c1b8e11d7d2046c62340ae8a47f3b54042cbcb80f14c5db1"
+    },
+    "baseline_config": {
+      "protocol": "ZipMatch-minimal-compress-recover-v1",
+      "actual_base_revision": "ebd1a47899aceb103228dca067fdd1053b8638d1",
+      "requested_references": {
+        "v2": "3a950243ace39094b974302693f55442ed1e3c90",
+        "m1": "c4dca1c5ce505a3e764a296e73b2930424233a37"
+      },
+      "source_root": "/mnt/sda/zhushihao/Semantically-Guided-Lightweight-Matching",
+      "data_root": "/mnt/sda/zhushihao/data/vis_sar/OSDataset2.0",
+      "checkpoint": "runs/t05_frozen_v1/checkpoint.pt",
+      "checkpoint_sha256": "f9ff3f377394514fce2dd72ef349d7a0a71a10d0b2d73a3bd59ce131e23efe90",
+      "validation_plan": "reports/t05_frozen_v1/validation_plan.json",
+      "validation_plan_sha256": "0b1c9033e3935bb8234126f852a3d39495cd59c3790bcd7e042d0a416b12ac51",
+      "subsets": "reports/t05_frozen_v1/subsets.json",
+      "subsets_sha256": "5caa7172b05f26532e37f9815d54aca7bd86d5941aa0f0eec1a9b95870fdfe02",
+      "historical_results": "reports/t05_results_v1/K1024_validation.json",
+      "seed": 20261125,
+      "threads": 4,
+      "precision": "BF16",
+      "input_size": 256,
+      "batch": 1,
+      "fixed_geometry": {
+        "probe_grid": [
+          16,
+          16
+        ],
+        "probe_rule": "fixed cell centers independent of fitted correspondences",
+        "success_thresholds_px": [
+          1,
+          3,
+          5
+        ],
+        "ransac_threshold_px": 3,
+        "ransac_min_inliers": 6,
+        "ransac_max_iterations": 5000,
+        "ransac_confidence": 0.999,
+        "minimum_match_score": 0.0
+      },
+      "bucket_hw": [
+        2,
+        2
+      ],
+      "recovery": {
+        "e_max": 1024,
+        "c_max": 16384,
+        "p_max": 1024,
+        "f_max": 1024,
+        "k_rep": 1,
+        "minimum_member_similarity": 0.0
+      },
+      "timing": {
+        "warmup": 3,
+        "repeats": 5,
+        "pairs": 24,
+        "rounds": 1,
+        "boundary": "CPU uint8 images+masks -> preprocessing/hash/H2D -> uncached native features -> representations/index/association -> members/recovery/refinement -> coordinateD2H/filter/full affine; excludes disk/model load/synthetic warp/GT",
+        "synchronization": "CUDA before/after full call; stages separate synchronized calls",
+        "modes": [
+          "normal",
+          "strict"
+        ],
+        "memory": "fresh process single model per path/mode; peak reset after each pair warmups; resident model/static indices/inputs/workspaces included; reserved separate"
+      },
+      "paths": {
+        "A0": "unchanged frozen B0Full predict; historical score",
+        "A1": "identity support -> common member mutual -> frozen LocalCorrelation; member-score geometry",
+        "B": "2x2 valid-only bucket support -> common member mutual -> frozen LocalCorrelation; member-score geometry",
+        "C": "same bucket/candidate domains as B -> anchors only without recovery/refinement; incomplete diagnostic"
+      },
+      "candidate_policy": "existing probability threshold .01, mutual/no-match; confidence-desc/IDs to admit E/C; canonical final source-member order; raw member dot similarity priority for P/F; no mixed score",
+      "frozen_source_sha256": {
+        "sglm/identity.py": "f8dbb91b822945ba63659fb11e177c150d5709b3c0fb6c9b9857bba2f82b3030",
+        "sglm/representation_matching.py": "638676431e6c36e34ac0976ccc00302959fde377ab66b69e62dfcee9ce0a26c6",
+        "sglm/identity_supervision.py": "f0b55603e78e15ca4e136843e5983de588f94eddbba20e638e8a0f4f5bbc5f01",
+        "sglm/t02/model.py": "598f7cc7c04477ca5b855532dd106c9ce4ccaec36608f62ea2e71f602d019e0a",
+        "sglm/t02/loss.py": "4e4491ab5f306f1e968375f0a3994a3aaadae610e5ab4ad7ad7683c7cf559abb",
+        "sglm/t05.py": "ec6783ab569ad619bec0c70467da482e96b36c835a1dcd63e4fb59ca7aba664f",
+        "sglm/model.py": "faf8bbebf0f0f89cd67136c61bb5cb8c5593b7935ad4a8e6443541678166220a",
+        "sglm/geometry.py": "6c977bf49c725ae576ba3490d066b00afd7ed7cb772ba3d5fa21442852944c95",
+        "sglm/evaluation.py": "cc543598f71e25e869fb56c2abe1e343c32a4e400a9271d8ffdbcbf121b4be8b"
+      },
+      "semantics": false,
+      "training": false
+    },
+    "torch": "2.11.0+cu128",
+    "numpy": "2.2.6",
+    "device": "NVIDIA GeForce RTX 5090",
+    "precision": "BF16 autocast",
+    "production_timing": false,
+    "GT_used_only_after_production_fit": true,
+    "parent_image_identifiers": "238 verified distributed 512 parent groups; fixed-seed cluster bootstrap 2000 resamples; original satellite scene grouping unknown",
+    "parent_metadata_sha256": "6f8684b75394855c4812962ff046d91307a40de8eee1d2c244f92f436a470a7a"
+  },
+  "command": [
+    "scripts/report_b_loss.py",
+    "--input",
+    "reports/b_loss_diagnosis_v1/full952",
+    "--output",
+    "reports/b_loss_diagnosis_v1/summary"
+  ],
+  "log_geometry_replay_tolerance": 0,
+  "residual_tolerance_px": 1e-10
+}

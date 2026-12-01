@@ -1,0 +1,32 @@
+{
+  "B_diag_member_selection": {
+    "pairs": 952,
+    "violations": 0,
+    "mean_domains": 83.63235294117646,
+    "mean_comparisons": 1321.373949579832,
+    "mean_refinement_points": 157.7174369747899,
+    "max_domains": 146,
+    "max_comparisons": 2312,
+    "max_refinement_points": 317
+  },
+  "B_diag_candidate_selection": {
+    "pairs": 952,
+    "violations": 0,
+    "mean_domains": 83.42436974789916,
+    "mean_comparisons": 1313.5504201680671,
+    "mean_refinement_points": 142.38340336134453,
+    "max_domains": 146,
+    "max_comparisons": 2300,
+    "max_refinement_points": 287
+  },
+  "B_diag_candidate_and_member": {
+    "pairs": 952,
+    "violations": 0,
+    "mean_domains": 83.42436974789916,
+    "mean_comparisons": 1313.5504201680671,
+    "mean_refinement_points": 157.7174369747899,
+    "max_domains": 146,
+    "max_comparisons": 2300,
+    "max_refinement_points": 317
+  }
+}

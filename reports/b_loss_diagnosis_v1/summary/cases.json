@@ -1,0 +1,26 @@
+[
+  {
+    "label": "A1_success_B_failure_candidate_helped",
+    "index": 3,
+    "pair_id": "osdataset/256/val/4",
+    "filename": "case_0003.png"
+  },
+  {
+    "label": "A1_success_B_failure_member_helped",
+    "index": 1,
+    "pair_id": "osdataset/256/val/2",
+    "filename": "case_0001.png"
+  },
+  {
+    "label": "A1_success_B_failure_neither_single_helped",
+    "index": 2,
+    "pair_id": "osdataset/256/val/3",
+    "filename": "case_0002.png"
+  },
+  {
+    "label": "B_success",
+    "index": 8,
+    "pair_id": "osdataset/256/val/9",
+    "filename": "case_0008.png"
+  }
+]

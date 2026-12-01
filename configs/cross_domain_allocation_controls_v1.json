@@ -50,7 +50,8 @@
     "scipy_version": "1.15.3",
     "highs_version": "1.8.0",
     "integer_sum_safety_limit": 1125899906842624,
-    "lex_chunk_domains": 12
+    "lex_chunk_domains": 12,
+    "isolate_h_process": true
   },
   "seed": 20261125,
   "threads": 4,

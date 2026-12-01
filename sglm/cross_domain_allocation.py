@@ -89,7 +89,7 @@ def _safe_integer_coefficients(tables):
     return divisor,bound
 
 
-def solve_coverage(tables, K, d_counts, g_counts, settings):
+def _solve_coverage_in_process(tables, K, d_counts, g_counts, settings):
     """Known D0 incumbent survives solver timeout/error, with explicit status.
 
     Primary integer objective, then exact-primary equality and lexicographic
@@ -231,6 +231,43 @@ def solve_coverage(tables, K, d_counts, g_counts, settings):
         upper=value(g_counts)
         return finish('solver_exception_feasible_incumbent')
 
+
+
+def solve_coverage(tables,K,d_counts,g_counts,settings):
+    """Per-pair native-library isolation, retaining an exact known incumbent.
+
+    Child startup/IPC is part of the 60s budget and measured module cost. No GPU
+    arrays, images, truth, localization or backend result enters this worker.
+    """
+    if not settings.get('isolate_h_process',False):
+        return _solve_coverage_in_process(tables,K,d_counts,g_counts,settings)
+    import json,os,subprocess,sys
+    begin=time.perf_counter()
+    data=dict(tables=tables,K=K,d_counts=list(d_counts),g_counts=list(g_counts),settings=settings)
+    env=dict(os.environ,OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',CUDA_VISIBLE_DEVICES='')
+    source,target=masks_for_counts(tables,d_counts)
+    value=lambda ks:sum(t['options'][k]['raw'] for t,k in zip(tables,ks))
+    try:
+        run=subprocess.run([sys.executable,'-m','sglm.cross_domain_allocation_worker'],input=json.dumps(data),
+                           capture_output=True,text=True,timeout=settings['time_limit_seconds'],env=env)
+        require(run.returncode==0,'H worker exit '+str(run.returncode)+': '+run.stderr[-2000:])
+        counts,audit=json.loads(run.stdout)
+        require(len(counts)==len(tables) and sum(counts)==K and all(k in t['options'] for t,k in zip(tables,counts)),'Worker cardinality/domain invalid')
+        sm,tm=masks_for_counts(tables,counts)
+        require(sm.bit_count()>=source.bit_count() and tm.bit_count()>=target.bit_count(),'Worker coverage invalid')
+        require(value(g_counts)>=value(counts)>=value(d_counts),'Worker raw score invalid')
+        audit.update(worker_isolated=True,worker_wall_seconds=audit['wall_seconds'],wall_seconds=time.perf_counter()-begin)
+        return counts,audit
+    except Exception as exc:
+        upper=value(g_counts);lower=value(d_counts)
+        return list(d_counts),dict(solver='SciPy bundled HiGHS isolated worker',settings=dict(settings),
+            source_lower_bound=source.bit_count(),target_lower_bound=target.bit_count(),
+            D0_objective_integer=lower,G0_upper_bound_integer=upper,primary_proven_optimal=False,
+            canonical_tie_complete=False,stages=[],exception=dict(type=type(exc).__name__,message=str(exc)),
+            status='worker_timeout_D0_incumbent' if isinstance(exc,subprocess.TimeoutExpired) else 'worker_exception_D0_incumbent',
+            counts=list(d_counts),best_feasible_objective_integer=lower,exact_verified=True,returned_D0=True,
+            initial_objective_unimproved=True,upper_bound_integer=upper,absolute_integer_gap=upper-lower,
+            relative_gap=(upper-lower)/max(1,abs(lower)),wall_seconds=time.perf_counter()-begin,worker_isolated=True)
 
 def solve_controls(edges,baseline,coordinates,settings):
     begin=time.perf_counter();data=build_tables(edges,baseline,coordinates);tables=data['tables'];ordered=data['ordered'];K=data['K'];exp=data['exponent'];scale=data['mean_lcm']

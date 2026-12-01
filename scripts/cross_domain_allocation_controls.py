@@ -99,7 +99,7 @@ def run(a):
     ds=AffinePairs256(p['data_root'],Path(p['source_root'])/p['validation_plan'],split='val',preload=False)
     require(len(ds)==952,'Expected frozen952 list')
     indices=json.loads((Path(p['source_root'])/p['subsets']).read_text())['timing_indices'] if a.command in ['check24','cost24'] else list(range(952))
-    source_names=['sglm/cross_domain_allocation.py','scripts/cross_domain_allocation_controls.py','tests/test_cross_domain_allocation.py','configs/cross_domain_allocation_controls_v1.json']
+    source_names=['sglm/cross_domain_allocation_worker.py','sglm/cross_domain_allocation.py','scripts/cross_domain_allocation_controls.py','tests/test_cross_domain_allocation.py','configs/cross_domain_allocation_controls_v1.json']
     provenance=dict(running_revision=revision,reference_delivery=spec['frozen_base'],previous_running_revision=spec['previous_running_revision'],previous_delivery_revision=spec['previous_delivery_revision'],previous_difference=spec['previous_difference'],
                     source_sha256={n:sha(n) for n in source_names},config_sha256=sha(a.config),config=spec,baseline_config=p,
                     torch=torch.__version__,scipy=scipy.__version__,highs=f'{h.HIGHS_VERSION_MAJOR}.{h.HIGHS_VERSION_MINOR}.{h.HIGHS_VERSION_PATCH}',device=torch.cuda.get_device_name(),precision='BF16 autocast',batch=1,threads=torch.get_num_threads(),opencv_threads=base.cv2.getNumThreads())

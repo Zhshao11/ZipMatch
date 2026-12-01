@@ -142,3 +142,24 @@ def test_new_module_is_not_imported_in_production():
     from pathlib import Path
     for path in ['sglm/m1/minimal_pipeline.py','sglm/m1/recovery.py','scripts/minimal_compress_recover.py']:
         assert 'cross_domain_allocation' not in Path(path).read_text()
+
+
+def test_native_worker_isolation_and_timeout_are_explicit(monkeypatch):
+    tables=[table({0:(0,0,0),1:(10,1,1),2:(19,1,1)}),table({0:(0,0,0),1:(1,2,2)})]
+    settings=dict(SETTINGS,isolate_h_process=True)
+    counts,a=solve_coverage(tables,2,[1,1],[2,0],settings)
+    assert counts==[1,1] and a['primary_proven_optimal'] and a['worker_isolated']
+    import subprocess
+    def timeout(*args,**kwargs):raise subprocess.TimeoutExpired('worker',60)
+    monkeypatch.setattr(subprocess,'run',timeout)
+    counts,a=solve_coverage(tables,2,[1,1],[2,0],settings)
+    assert counts==[1,1] and a['status']=='worker_timeout_D0_incumbent' and not a['primary_proven_optimal']
+
+
+def test_native_worker_crash_retains_D0_without_optimal_claim(monkeypatch):
+    from types import SimpleNamespace
+    import subprocess
+    tables=[table({0:(0,0,0),1:(10,1,1),2:(19,1,1)}),table({0:(0,0,0),1:(1,2,2)})]
+    monkeypatch.setattr(subprocess,'run',lambda *args,**kwargs:SimpleNamespace(returncode=-6,stderr='native crash'))
+    counts,a=solve_coverage(tables,2,[1,1],[2,0],dict(SETTINGS,isolate_h_process=True))
+    assert counts==[1,1] and a['status']=='worker_exception_D0_incumbent' and not a['primary_proven_optimal']

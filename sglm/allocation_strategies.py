@@ -149,10 +149,16 @@ def anchor_explorer(ordered,K,coordinates,competition,mode):
                           loss_vs_highest_remaining_raw=before_raw-r['score'],remaining_capacity_after=total_capacity-caps[d]+residual))
         selected.append(i);available.remove(i);blocked_s[d]|=src_bit[i];blocked_t[d]|=tgt_bit[i];total_capacity+=residual-caps[d];caps[d]=residual;domain_used[d]+=1;occupied_s.add(cells_s[i]);occupied_t.add(cells_t[i])
         min_s=np.minimum(min_s,np.square(xy_s-xy_s[i]).sum(1));min_t=np.minimum(min_t,np.square(xy_t-xy_t[i]).sum(1))
+    final_compatible=0
+    for i in sorted(available):
+        reason='final_endpoint_conflict' if (blocked_s[d_ids[i]]&src_bit[i] or blocked_t[d_ids[i]]&tgt_bit[i]) else 'budget_full'
+        final_compatible+=reason=='budget_full';reasons[reason]+=1
+        excluded.append(dict(edge_index=i,step=len(selected),reason=reason))
+    require(len(selected)+len(excluded)==N and len({x['edge_index'] for x in excluded})==len(excluded),'A candidate reason partition incomplete')
     counts=Counter(t['phase'] for t in trace)
     return sorted(selected),dict(kind='set-level feasibility-preserving greedy; not pure domain reweighting or global optimum',status='complete',
         anchor_budget=anchor_budget,explorer_budget=K-anchor_budget,actual_anchor=counts['Anchor'],actual_explorer=counts['Explorer'],
-        trace=trace,excluded=excluded,excluded_reason_counts=dict(reasons),unselected_without_conflict=len(available),fallbacks=fallbacks,
+        trace=trace,excluded=excluded,excluded_reason_counts=dict(reasons),unselected_without_conflict=final_compatible,fallbacks=fallbacks,
         capacity_avoidance_count=reasons['would_block_fixed_K'],conflict_backtracking=False,wall_seconds=time.perf_counter()-begin)
 
 

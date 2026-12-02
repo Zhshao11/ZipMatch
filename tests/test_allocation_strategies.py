@@ -78,6 +78,8 @@ def test_A_no_duplicate_source_target_and_exact_K():
         ids,a=anchor_explorer(ee,3,coords(ee),c,mode)
         assert len(ids)==len({ee[i]['source'] for i in ids})==len({ee[i]['target'] for i in ids})==3
         assert a['actual_anchor']+a['actual_explorer']==3
+        assert len(a['trace'])+len(a['excluded'])==len(ee)
+        assert len({x['edge_index'] for x in a['excluded']})==len(a['excluded'])
 
 
 def test_A_feasibility_guard_avoids_greedy_cardinality_dead_end():

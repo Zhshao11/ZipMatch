@@ -1,0 +1,80 @@
+[
+  {
+    "label": "Q_improvement",
+    "index": 16,
+    "pair_id": "osdataset/256/val/17",
+    "method": "Q"
+  },
+  {
+    "label": "Q_degradation",
+    "index": 3,
+    "pair_id": "osdataset/256/val/4",
+    "method": "Q"
+  },
+  {
+    "label": "E1_improvement",
+    "index": 2,
+    "pair_id": "osdataset/256/val/3",
+    "method": "E1"
+  },
+  {
+    "label": "E1_degradation",
+    "index": 4,
+    "pair_id": "osdataset/256/val/5",
+    "method": "E1"
+  },
+  {
+    "label": "E2_improvement",
+    "index": 12,
+    "pair_id": "osdataset/256/val/13",
+    "method": "E2"
+  },
+  {
+    "label": "E2_degradation",
+    "index": 1,
+    "pair_id": "osdataset/256/val/2",
+    "method": "E2"
+  },
+  {
+    "label": "E3_improvement",
+    "index": 5,
+    "pair_id": "osdataset/256/val/6",
+    "method": "E3"
+  },
+  {
+    "label": "E3_degradation",
+    "index": 18,
+    "pair_id": "osdataset/256/val/19",
+    "method": "E3"
+  },
+  {
+    "label": "A_anchor_improvement",
+    "index": 25,
+    "pair_id": "osdataset/256/val/26",
+    "method": "A_anchor"
+  },
+  {
+    "label": "A_anchor_degradation",
+    "index": 7,
+    "pair_id": "osdataset/256/val/8",
+    "method": "A_anchor"
+  },
+  {
+    "label": "A_anchor_explorer_improvement",
+    "index": 15,
+    "pair_id": "osdataset/256/val/16",
+    "method": "A_anchor_explorer"
+  },
+  {
+    "label": "A_anchor_explorer_degradation",
+    "index": 10,
+    "pair_id": "osdataset/256/val/11",
+    "method": "A_anchor_explorer"
+  },
+  {
+    "label": "little_change",
+    "index": 19,
+    "pair_id": "osdataset/256/val/20",
+    "method": "all"
+  }
+]

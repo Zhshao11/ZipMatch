@@ -1,0 +1,64 @@
+{
+  "implemented": true,
+  "unit_tested": true,
+  "check24_completed": true,
+  "full952_completed": true,
+  "cost24_standalone_calls": 240,
+  "independent_replay_completed": true,
+  "execution_tests": {
+    "passed": 376,
+    "skipped": 1,
+    "new": 14
+  },
+  "final_tests": {
+    "passed": 379,
+    "skipped": 1,
+    "new": 17,
+    "optional_Q_full": 3
+  },
+  "exact_original_scores_tolerance": 0,
+  "exact_selected_sets_tolerance": 0,
+  "all_K_equal": true,
+  "all_one_to_one": true,
+  "all_edges_original": true,
+  "fixed_Mdk_all_D0_G0_C_Q_E": true,
+  "default_B_unchanged": true,
+  "references_B_D0_G0_C_exact": true,
+  "shared_localization_exact_comparisons": 1163593,
+  "A_anchor_equal_B_selected_pairs": 952,
+  "A_candidate_reason_partitions_complete": true,
+  "A_phase_totals": {
+    "A_anchor:Anchor": 150147,
+    "A_anchor:Explorer": 0,
+    "A_anchor_explorer:Anchor": 74837,
+    "A_anchor_explorer:Explorer": 75310
+  },
+  "A_excluded_reasons": {
+    "endpoint_conflict": 1433289,
+    "budget_full": 774883,
+    "final_endpoint_conflict": 7430
+  },
+  "solver_exceptions": 0,
+  "timeouts": 0,
+  "selection_infeasible": 0,
+  "A_fallbacks": 0,
+  "A_capacity_avoidances": 0,
+  "GT_used_in_selection": false,
+  "GT_audit_total_seconds": 127.83861110698854,
+  "source_hashes_match_execution": true,
+  "main_run_wall_seconds": 981.5965710710007,
+  "independent_replay_wall_seconds": 778.440499417,
+  "intentionally_not_run": [
+    "Q_full full952/backend benchmark",
+    "Geo experiment",
+    "Training or C/Q/E/A combinations",
+    "Parameter/temperature/ratio search"
+  ],
+  "unverified": [
+    "Independent generalization evaluation",
+    "Upper-level original-scene dependence",
+    "Novelty or paper reproduction claims",
+    "A global optimality (greedy only)",
+    "Production deployment latency benefit"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "incomplete_attempt": "897281816e72725a83a7b13a7175c00a4c8a5761",
+  "final_main_running_revision": "c545b98ff4010e43b98c642cd7751db7b6d4ed98",
+  "reason": "Complete final candidate classification after A last accepted edge: endpoint conflict vs exhausted budget",
+  "selection_formula_changed": false,
+  "parameter_changed": false,
+  "old_attempt_used_for_main_results": false,
+  "retained_remote": "runs/cross-domain-allocation-strategies-v1/incomplete_pre_trace_completion_8972818_full952",
+  "rerun": "Fresh24 and fresh952, no spliced pairs",
+  "optional_Q_full": "Added as isolated module/CLI/3 tests after main execution commit; never imported/run by main ten-method experiment"
+}

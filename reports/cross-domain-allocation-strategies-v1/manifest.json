@@ -4142,8 +4142,8 @@
       "sha256": "95da5650af10f4c891bb7a6e9a6b68ab662ebb45c8792ddba071dd9df3cebee8"
     },
     "write_report.py": {
-      "bytes": 14928,
-      "sha256": "4a79387bb051e69425e7069c47eb3750ca9a547d4d79961edf7377af6711ab6f"
+      "bytes": 16289,
+      "sha256": "0a0b311f931d4ad78462044959f0362caf2b09ccb05b08f7a45235d3a04171cb"
     }
   },
   "exclusions": [
